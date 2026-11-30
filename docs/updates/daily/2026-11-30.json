@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-30",
+  "hours": 24,
+  "generated_at": "2026-11-30T16:17:00Z",
+  "commit_count": 1,
+  "article_count": 1,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/lifestyle/familiar-foods/index.mdx",
+      "title": "Привычные продукты в Сербии: чем заменить и где купить",
+      "live_url": "https://rslive.ru/lifestyle/familiar-foods/",
+      "summaries": [
+        "Добавили онлайн-каталог белградского магазина Prva ruska kuhinja для проверки ассортимента, цен и остатков, сведения о местном производстве полуфабрикатов и дополнительный адрес с рекомендацией уточнить работу магазина перед поездкой."
+      ]
+    }
+  ]
+}
