@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "hours": 24,
+  "generated_at": "2026-12-03T17:48:00+01:00",
+  "commit_count": 1,
+  "article_count": 2,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/arrival/bank/apibanka/index.mdx",
+      "title": "API Banka",
+      "live_url": "https://rslive.ru/arrival/bank/apibanka/",
+      "summaries": [
+        "Добавили ссылки на банковские анкеты, подробный разбор полей июльской версии 2026 года и учебный пример, объяснили EBS, KYC, налоговое и валютное резидентство, FATCA и порядок подачи заявления в ноябре."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/bank/posted/index.mdx",
+      "title": "Банка Поштанска штедионица",
+      "live_url": "https://rslive.ru/arrival/bank/posted/",
+      "summaries": [
+        "Добавили разбор анкет для динарского счёта, интернет-карты и предпринимателя, учебные примеры и порядок подготовки данных для валютного перевода и конверсии; объяснили, какие формы необходимо уточнять в отделении."
+      ]
+    }
+  ]
+}
