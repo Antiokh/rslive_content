@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-03",
+  "hours": 24,
+  "generated_at": "2026-12-03T10:16:13.640Z",
+  "commit_count": 1,
+  "article_count": 3,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/about/index.mdx",
+      "title": "О проекте RSLive",
+      "live_url": "https://rslive.ru/about/",
+      "summaries": [
+        "Добавили в хронологию проекта оптимизацию полной офлайн-копии: благодаря сжатию статей и собственных карт её расчётный размер уменьшился примерно со 120 до 43 МиБ."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/about/index.mdx",
+      "title": "About RSLive",
+      "live_url": "https://rslive.ru/en/about/",
+      "summaries": [
+        "Added the offline storage improvement to the project timeline: compressing articles and RSLive's own maps reduced the estimated full offline copy from about 120 to 43 MiB."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/about/index.mdx",
+      "title": "О RSLive",
+      "live_url": "https://rslive.ru/sr/about/",
+      "summaries": [
+        "У хронологију пројекта додали смо смањење процењене величине целе офлајн копије са око 120 на 43 МиБ, захваљујући компресији чланака и сопствених мапа RSLive."
+      ]
+    }
+  ]
+}
