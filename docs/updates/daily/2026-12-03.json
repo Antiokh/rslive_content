@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "hours": 24,
+  "generated_at": "2026-12-03T16:50:00Z",
+  "commit_count": 1,
+  "article_count": 2,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/adaptation/russians/russian-house/index.mdx",
+      "title": "Русский дом в Белграде",
+      "live_url": "https://rslive.ru/adaptation/russians/russian-house/",
+      "summaries": [
+        "Добавили сведения о библиотеке Русского дома: каталоги на официальном сайте, часы работы, телефон и электронную почту, вопросы для уточнения записи и выдачи книг."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/culture/books/index.mdx",
+      "title": "Книги, библиотеки и книжная жизнь в Сербии",
+      "live_url": "https://rslive.ru/lifestyle/culture/books/",
+      "summaries": [
+        "Уточнили, как найти книги и связаться с библиотекой Русского дома; отделили прежние сведения о взносе и залоге от неподтверждённых текущих условий записи. Добавили отдел русскоязычных и других иностранных книг в Суботице с контактами, уточнили наличие русских книг в Нови-Саде."
+      ]
+    }
+  ]
+}
