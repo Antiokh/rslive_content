@@ -1,10 +1,18 @@
 {
   "date": "2026-12-03",
   "hours": 24,
-  "generated_at": "2026-12-03T16:50:00Z",
-  "commit_count": 1,
-  "article_count": 2,
+  "generated_at": "2026-12-03T17:51:00+01:00",
+  "commit_count": 2,
+  "article_count": 3,
   "articles": [
+    {
+      "repo_path": "src/content/docs/gov/law/lgbt/index.mdx",
+      "title": "ЛГБТ в Сербии: права, семья, переезд и безопасность",
+      "live_url": "https://rslive.ru/gov/law/lgbt/",
+      "summaries": [
+        "Добавили актуальную правовую справку об однополых отношениях, браке и наследовании, основаниях проживания, документах трансгендерных людей, защите от дискриминации и профильной помощи; отдельно приведены датированные исследования общественного мнения и мониторинг инцидентов."
+      ]
+    },
     {
       "repo_path": "src/content/docs/adaptation/russians/russian-house/index.mdx",
       "title": "Русский дом в Белграде",
