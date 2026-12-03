@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "hours": 24,
+  "generated_at": "2026-12-03T18:38:00Z",
+  "commit_count": 1,
+  "article_count": 2,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/sremski-karlovci/index.mdx",
+      "title": "Сремски-Карловци: что посмотреть за день",
+      "live_url": "https://rslive.ru/lifestyle/travel/sremski-karlovci/",
+      "summaries": [
+        "Собрали прогулки на несколько часов и целый день, официальный путеводитель с картой, музеи, опубликованные цены и транспорт."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/fruska-gora-hiking/index.mdx",
+      "title": "Фрушка-гора: пешие маршруты",
+      "live_url": "https://rslive.ru/lifestyle/travel/fruska-gora-hiking/",
+      "summaries": [
+        "Собрали все 23 рекомендованных кольца с длиной, набором высоты, ориентирами старта, оценкой нагрузки, транспортом и ссылкой на официальные GPX/KMZ."
+      ]
+    }
+  ]
+}
