@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-03",
+  "hours": 24,
+  "generated_at": "2026-12-03T18:38:00Z",
+  "commit_count": 1,
+  "article_count": 1,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/lifestyle/fun/indoor-pools/index.mdx",
+      "title": "Спортивные и крытые бассейны Белграда",
+      "live_url": "https://rslive.ru/lifestyle/fun/indoor-pools/",
+      "summaries": [
+        "Добавили каталог спортивных и крытых бассейнов Белграда: сравнение чаш, сеансов, билетов, абонементов, детских занятий и FitPass, отдельный раздел сезонных объектов и бассейнов с неподтверждённым свободным входом."
+      ]
+    }
+  ]
+}
