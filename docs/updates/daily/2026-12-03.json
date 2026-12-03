@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-03",
+  "hours": 24,
+  "generated_at": "2026-12-03T18:45:00Z",
+  "commit_count": 1,
+  "article_count": 1,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/lifestyle/culture/slava/index.mdx",
+      "title": "Слава — главный праздник",
+      "live_url": "https://rslive.ru/lifestyle/culture/slava/",
+      "summaries": [
+        "Расширили календарь Слав с сербскими названиями и правилами поста, описали обряды и наследование, добавили этикет гостя, подарки и поздравления; уточнили историю традиции и право на выходной."
+      ]
+    }
+  ]
+}
