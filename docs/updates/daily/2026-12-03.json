@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "hours": 24,
+  "generated_at": "2026-12-03T16:50:00Z",
+  "commit_count": 1,
+  "article_count": 2,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/arrival/bank/alta/index.mdx",
+      "title": "Alta Banka",
+      "live_url": "https://rslive.ru/arrival/bank/alta/",
+      "summaries": [
+        "Обновили статус страховых выплат и записи в Poštanska štedionica, добавили отдельный срок подачи требований в суд."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/bank/alta/refund/index.mdx",
+      "title": "Как вернуть деньги из ALTA banka после отзыва лицензии",
+      "live_url": "https://rslive.ru/arrival/bank/alta/refund/",
+      "summaries": [
+        "Уточнили запись на выплату, получение справок и доверенности, рекламации со сроком ответа 15 рабочих дней, действия при незавершённом переводе и порядок рассмотрения кредиторских требований."
+      ]
+    }
+  ]
+}
