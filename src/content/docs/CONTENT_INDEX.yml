@@ -1704,6 +1704,17 @@ pages:
       - "the request is about: A map and restaurant lists for different national cuisines in Belgrade."
       - "information is needed about “National cuisines in Belgrade”"
     anchors: []
+  - url: "/en/nicholas-ii-monument/"
+    title: "Monument to Nicholas II"
+    locale: "en"
+    description: "Why Belgrade commemorates the Russian emperor: support for Serbia in the First World War, the rescue of the Serbian army and the disputed ultimatum to the Allies."
+    keywords: ["Nicholas II monument Belgrade", "Nicholas II Serbia", "Albanian Golgotha", "Serbian army evacuation", "First World War", "Spomenik caru Nikolaju II"]
+    tags: ["английский", "Nicholas II monument Belgrade", "Nicholas II Serbia", "Albanian Golgotha", "Serbian army evacuation", "First World War", "Spomenik caru Nikolaju II"]
+    aliases: []
+    link_when:
+      - "the request is about: Why Belgrade commemorates the Russian emperor: support for Serbia in the First World War, the rescue of the Serbian army and the disputed ultimatum to the Allies."
+      - "information is needed about “Monument to Nicholas II”"
+    anchors: []
   - url: "/en/non-smoking-venues/"
     title: "Non-smoking venues in Belgrade"
     locale: "en"
@@ -4186,6 +4197,17 @@ pages:
     link_when:
       - "упит је о теми: Каталог извора RSLive-а и упутство за предлагање нових извора."
       - "потребне су информације о теми „Извори“"
+    anchors: []
+  - url: "/sr/spomenik-nikolaju-ii/"
+    title: "Споменик цару Николају II"
+    locale: "sr"
+    description: "Зашто се у Београду поштује руски цар: помоћ Србији у Првом светском рату, спасавање војске и спор о царевом ултиматуму савезницима."
+    keywords: ["Споменик цару Николају II", "Николај II Србија", "Албанска голгота", "евакуација српске војске", "Први светски рат", "Spomenik caru Nikolaju II"]
+    tags: ["сербский", "Споменик цару Николају II", "Николај II Србија", "Албанска голгота", "евакуација српске војске", "Први светски рат", "Spomenik caru Nikolaju II"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Зашто се у Београду поштује руски цар: помоћ Србији у Првом светском рату, спасавање војске и спор о царевом ултиматуму савезницима."
+      - "потребне су информације о теми „Споменик цару Николају II“"
     anchors: []
   - url: "/sr/sudski-tumaci/"
     title: "Судски тумачи за руски језик"
