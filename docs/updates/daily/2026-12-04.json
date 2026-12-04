@@ -2,8 +2,8 @@
   "date": "2026-12-04",
   "hours": 24,
   "generated_at": "2026-12-04T22:09:00+01:00",
-  "commit_count": 5,
-  "article_count": 6,
+  "commit_count": 6,
+  "article_count": 10,
   "articles": [
     {
       "repo_path": "src/content/docs/lifestyle/history/index.mdx",
@@ -51,6 +51,38 @@
       "live_url": "https://rslive.ru/lifestyle/history/nicholas-ii/",
       "summaries": [
         "Добавили отдельную статью о памятнике Николаю II в Белграде: дипломатическая переписка 1914 года, помощь России, эвакуация сербской армии, вклад союзников и проверка версии об ультиматуме с источниками на шести языках."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/inheritance/index.mdx",
+      "title": "Наследство в Сербии",
+      "live_url": "https://rslive.ru/gov/law/inheritance/",
+      "summaries": [
+        "Добавили порядок наследования в Сербии, правила для граждан России, наследственные долги, отказ от наследства и налоги."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/russian-inheritance/index.mdx",
+      "title": "Наследство в России из Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/russian-inheritance/",
+      "summaries": [
+        "Добавили инструкцию принятия наследства в России без личной поездки: заявление, доверенность, шестимесячный срок и проверка долгов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/russian-procedures/index.mdx",
+      "title": "Российские документы и административные процедуры из Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/russian-procedures/",
+      "summaries": [
+        "Добавили актуальную процедуру снятия с регистрации в России из-за рубежа, навигацию по российским документам ЗАГС, гражданству и воинскому учёту, восстановление Госуслуг, эксперимент по цифровым услугам и экстренную консульскую помощь."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/civil-disputes/index.mdx",
+      "title": "Гражданские споры и взыскание долгов в Сербии",
+      "live_url": "https://rslive.ru/gov/law/civil-disputes/",
+      "summaries": [
+        "Добавили практическую навигацию по гражданским спорам, иску, судебным расходам, обжалованию, медиации и судебным исполнителям."
       ]
     }
   ]
