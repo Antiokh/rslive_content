@@ -2,8 +2,8 @@
   "date": "2026-12-04",
   "hours": 24,
   "generated_at": "2026-12-04T22:09:00+01:00",
-  "commit_count": 5,
-  "article_count": 6,
+  "commit_count": 6,
+  "article_count": 8,
   "articles": [
     {
       "repo_path": "src/content/docs/lifestyle/history/index.mdx",
@@ -51,6 +51,22 @@
       "live_url": "https://rslive.ru/lifestyle/history/nicholas-ii/",
       "summaries": [
         "Добавили отдельную статью о памятнике Николаю II в Белграде: дипломатическая переписка 1914 года, помощь России, эвакуация сербской армии, вклад союзников и проверка версии об ультиматуме с источниками на шести языках."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/nicholas-ii-monument/index.mdx",
+      "title": "Monument to Nicholas II",
+      "live_url": "https://rslive.ru/en/nicholas-ii-monument/",
+      "summaries": [
+        "Added a full English article on the Nicholas II monument in Belgrade, Russian assistance to Serbia during the First World War, the evacuation of the Serbian army and the disputed ultimatum account, with 19 references."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/spomenik-nikolaju-ii/index.mdx",
+      "title": "Споменик цару Николају II",
+      "live_url": "https://rslive.ru/sr/spomenik-nikolaju-ii/",
+      "summaries": [
+        "Додали смо чланак на српском о споменику цару Николају II у Београду, руској помоћи Србији у Првом светском рату, евакуацији српске војске и спорној причи о ултиматуму савезницима, са 19 референци."
       ]
     }
   ]
