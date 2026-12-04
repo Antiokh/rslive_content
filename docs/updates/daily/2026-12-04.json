@@ -2,8 +2,8 @@
   "date": "2026-12-04",
   "hours": 24,
   "generated_at": "2026-12-04T22:09:00+01:00",
-  "commit_count": 6,
-  "article_count": 8,
+  "commit_count": 7,
+  "article_count": 14,
   "articles": [
     {
       "repo_path": "src/content/docs/lifestyle/history/index.mdx",
@@ -67,6 +67,54 @@
       "live_url": "https://rslive.ru/sr/spomenik-nikolaju-ii/",
       "summaries": [
         "Додали смо чланак на српском о споменику цару Николају II у Београду, руској помоћи Србији у Првом светском рату, евакуацији српске војске и спорној причи о ултиматуму савезницима, са 19 референци."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/contracts/index.mdx",
+      "title": "Договоры и исковая давность в Сербии",
+      "live_url": "https://rslive.ru/gov/law/contracts/",
+      "summaries": [
+        "Добавили правила заключения и исполнения договоров, претензий, неустойки и сроки исковой давности с примерами судебной практики."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/damages/index.mdx",
+      "title": "Возмещение ущерба и морального вреда в Сербии",
+      "live_url": "https://rslive.ru/gov/law/damages/",
+      "summaries": [
+        "Добавили основания возмещения имущественного и неимущественного вреда, доказательства, упущенную выгоду, страховые случаи и сроки."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/doo/closure/index.mdx",
+      "title": "Ликвидация D.O.O., банкротство и ответственность директора",
+      "live_url": "https://rslive.ru/arrival/business/doo/closure/",
+      "summaries": [
+        "Добавили порядок добровольной ликвидации D.O.O., сроки APR, различие с банкротством и принудительной ликвидацией, ответственность участников и директора."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/copyright/index.mdx",
+      "title": "Авторские права, программный код и лицензии в Сербии",
+      "live_url": "https://rslive.ru/gov/law/copyright/",
+      "summaries": [
+        "Добавили правила авторского права, распределения прав на заказные произведения и код, депонирования, лицензий и защиты от нарушений."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/trademarks-patents/index.mdx",
+      "title": "Товарные знаки, патенты и промышленный дизайн в Сербии",
+      "live_url": "https://rslive.ru/gov/law/trademarks-patents/",
+      "summaries": [
+        "Добавили порядок поиска и регистрации товарных знаков, патентов и промышленного дизайна, сроки защиты и официальные реестры."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/reputation/index.mdx",
+      "title": "Честь, достоинство и деловая репутация в Сербии",
+      "live_url": "https://rslive.ru/gov/law/reputation/",
+      "summaries": [
+        "Добавили защиту чести и деловой репутации, различие между критикой и ложными сведениями, право на ответ и исправление, судебную практику."
       ]
     }
   ]
