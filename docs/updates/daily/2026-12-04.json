@@ -1,16 +1,17 @@
 {
   "date": "2026-12-04",
   "hours": 24,
-  "generated_at": "2026-12-04T22:09:00+01:00",
-  "commit_count": 6,
-  "article_count": 8,
+  "generated_at": "2026-12-04T23:40:53+01:00",
+  "commit_count": 7,
+  "article_count": 14,
   "articles": [
     {
       "repo_path": "src/content/docs/lifestyle/history/index.mdx",
       "title": "История Сербии",
       "live_url": "https://rslive.ru/lifestyle/history/",
       "summaries": [
-        "Добавили краткий обзор основных этапов истории Сербии от древности до современной республики, перенесли и дополнили хронологию, пояснили различие между историческими событиями и национальной памятью и добавили ссылки на подробные материалы и историческую карту."
+        "Добавили краткий обзор основных этапов истории Сербии от древности до современной республики, перенесли и дополнили хронологию, пояснили различие между историческими событиями и национальной памятью и добавили ссылки на подробные материалы и историческую карту.",
+        "Исправили авторство здания Военного музея в Белграде: проект принадлежит Николаю Васильеву, а не Василию Баумгартену."
       ]
     },
     {
@@ -67,6 +68,54 @@
       "live_url": "https://rslive.ru/sr/spomenik-nikolaju-ii/",
       "summaries": [
         "Додали смо чланак на српском о споменику цару Николају II у Београду, руској помоћи Србији у Првом светском рату, евакуацији српске војске и спорној причи о ултиматуму савезницима, са 19 референци."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/history/russian-architecture/index.mdx",
+      "title": "Русская архитектура Белграда",
+      "live_url": "https://rslive.ru/lifestyle/history/russian-architecture/",
+      "summaries": [
+        "Добавили статью о русских архитекторах межвоенного Белграда, авторстве государственных, культурных и церковных зданий и маршрутах для знакомства с наследием."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/russian-architecture-belgrade/index.mdx",
+      "title": "Russian architecture in Belgrade",
+      "live_url": "https://rslive.ru/en/russian-architecture-belgrade/",
+      "summaries": [
+        "Added an article on Russian émigré architects in interwar Belgrade, the authorship of public and cultural buildings, and walking routes."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/ruska-arhitektura-beograda/index.mdx",
+      "title": "Руска архитектура Београда",
+      "live_url": "https://rslive.ru/sr/ruska-arhitektura-beograda/",
+      "summaries": [
+        "Додали смо чланак о руским архитектама у међуратном Београду, ауторству јавних и културних здања и маршрутама за шетњу."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/history/white-emigration/index.mdx",
+      "title": "Белая эмиграция",
+      "live_url": "https://rslive.ru/lifestyle/history/white-emigration/",
+      "summaries": [
+        "Добавили историю русских беженцев в Сербии и Югославии после 1917 года: переселение, статистику, Нансеновские паспорта, образование, культуру, церковь, судьбу общины после 1944 года и архивный поиск."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/white-emigration/index.mdx",
+      "title": "White emigration",
+      "live_url": "https://rslive.ru/en/white-emigration/",
+      "summaries": [
+        "Added a historical article on Russian refugees in Serbia and Yugoslavia after 1917, including migration statistics, Nansen passports, education, culture, religious life, the community after 1944 and archival research."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/bela-emigracija/index.mdx",
+      "title": "Бела емиграција",
+      "live_url": "https://rslive.ru/sr/bela-emigracija/",
+      "summaries": [
+        "Додали смо историју руских избеглица у Србији и Југославији после 1917. године: миграције, статистику, Нансенове пасоше, образовање, културу, цркву, судбину заједнице после 1944. године и архивску грађу."
       ]
     }
   ]
