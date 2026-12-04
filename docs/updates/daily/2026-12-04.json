@@ -2,8 +2,8 @@
   "date": "2026-12-04",
   "hours": 24,
   "generated_at": "2026-12-04T15:34:00+01:00",
-  "commit_count": 4,
-  "article_count": 5,
+  "commit_count": 5,
+  "article_count": 9,
   "articles": [
     {
       "repo_path": "src/content/docs/lifestyle/history/index.mdx",
@@ -43,6 +43,38 @@
       "live_url": "https://rslive.ru/lifestyle/culture/books/",
       "summaries": [
         "Добавили официальные правила библиотеки Русского дома: документы, стоимость абонемента, условия возврата залога, штрафы, ограничения выдачи и возможность разового посещения читального зала без годового взноса."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/inheritance/index.mdx",
+      "title": "Наследство в Сербии",
+      "live_url": "https://rslive.ru/gov/law/inheritance/",
+      "summaries": [
+        "Добавили порядок наследования в Сербии, правила для граждан России, наследственные долги, отказ от наследства и налоги."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/russian-inheritance/index.mdx",
+      "title": "Наследство в России из Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/russian-inheritance/",
+      "summaries": [
+        "Добавили инструкцию принятия наследства в России без личной поездки: заявление, доверенность, шестимесячный срок и проверка долгов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/russian-procedures/index.mdx",
+      "title": "Российские документы и административные процедуры из Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/russian-procedures/",
+      "summaries": [
+        "Добавили актуальную процедуру снятия с регистрации в России из-за рубежа, навигацию по российским документам ЗАГС, гражданству и воинскому учёту, восстановление Госуслуг, эксперимент по цифровым услугам и экстренную консульскую помощь."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/civil-disputes/index.mdx",
+      "title": "Гражданские споры и взыскание долгов в Сербии",
+      "live_url": "https://rslive.ru/gov/law/civil-disputes/",
+      "summaries": [
+        "Добавили практическую навигацию по гражданским спорам, иску, судебным расходам, обжалованию, медиации и судебным исполнителям."
       ]
     }
   ]
