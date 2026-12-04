@@ -2,8 +2,8 @@
   "date": "2026-12-04",
   "hours": 24,
   "generated_at": "2026-12-04T15:34:00+01:00",
-  "commit_count": 4,
-  "article_count": 5,
+  "commit_count": 5,
+  "article_count": 11,
   "articles": [
     {
       "repo_path": "src/content/docs/lifestyle/history/index.mdx",
@@ -43,6 +43,54 @@
       "live_url": "https://rslive.ru/lifestyle/culture/books/",
       "summaries": [
         "Добавили официальные правила библиотеки Русского дома: документы, стоимость абонемента, условия возврата залога, штрафы, ограничения выдачи и возможность разового посещения читального зала без годового взноса."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/doo/index.mdx",
+      "title": "Открытие общества с ограниченной ответственностью (D.O.O.)",
+      "live_url": "https://rslive.ru/arrival/business/doo/",
+      "summaries": [
+        "Уточнили обязательную электронную регистрацию D.O.O., подачу через представителя из-за рубежа и договор с директором вне трудовых отношений."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/index.mdx",
+      "title": "Государство и бюрократия",
+      "live_url": "https://rslive.ru/gov/",
+      "summaries": [
+        "Добавили сроки задержания подозреваемого, права потерпевшего, порядок сообщения о преступлении и обжалования отказа прокуратуры."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/lawyer/index.mdx",
+      "title": "Юристы и адвокаты",
+      "live_url": "https://rslive.ru/gov/lawyer/",
+      "summaries": [
+        "Разграничили государственную бесплатную юридическую помощь, обязательную защиту и назначение защитника при недостатке средств."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/index.mdx",
+      "title": "Законы Республики Сербия",
+      "live_url": "https://rslive.ru/gov/law/",
+      "summaries": [
+        "Добавили защиту от дискриминации по гражданству, национальности и языку, порядок подачи жалобы и пример решения Поверенного."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/embassy/index.mdx",
+      "title": "Посольство России в Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/embassy/",
+      "summaries": [
+        "Добавили добровольный консульский учёт и оформление свидетельства на возвращение в Россию при отсутствии действующего паспорта."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/family/index.mdx",
+      "title": "Брак и семейные документы в Сербии",
+      "live_url": "https://rslive.ru/gov/family/",
+      "summaries": [
+        "Добавили порядок регистрации смерти иностранца, организацию похорон и кремации, документы для перевозки тела или праха за границу."
       ]
     }
   ]
