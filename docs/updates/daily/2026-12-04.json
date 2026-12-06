@@ -2,8 +2,8 @@
   "date": "2026-12-04",
   "hours": 24,
   "generated_at": "2026-12-04T22:09:00+01:00",
-  "commit_count": 6,
-  "article_count": 8,
+  "commit_count": 7,
+  "article_count": 14,
   "articles": [
     {
       "repo_path": "src/content/docs/lifestyle/history/index.mdx",
@@ -67,6 +67,54 @@
       "live_url": "https://rslive.ru/sr/spomenik-nikolaju-ii/",
       "summaries": [
         "Додали смо чланак на српском о споменику цару Николају II у Београду, руској помоћи Србији у Првом светском рату, евакуацији српске војске и спорној причи о ултиматуму савезницима, са 19 референци."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/boravak/refusal/index.mdx",
+      "title": "Отказ в РВП и ПМЖ, прекращение проживания и возвращение",
+      "live_url": "https://rslive.ru/arrival/boravak/refusal/",
+      "summaries": [
+        "Добавили порядок обжалования миграционных решений, различия между отказом, прекращением разрешения, возвращением и запретом на въезд."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/misdemeanors/index.mdx",
+      "title": "Правонарушения и штрафы в Сербии",
+      "live_url": "https://rslive.ru/gov/law/misdemeanors/",
+      "summaries": [
+        "Добавили инструкцию по штрафным предписаниям, судебному рассмотрению правонарушений, срокам и последствиям неуплаты."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/personal-data/index.mdx",
+      "title": "Защита персональных данных в Сербии",
+      "live_url": "https://rslive.ru/gov/law/personal-data/",
+      "summaries": [
+        "Добавили порядок запроса, исправления и удаления персональных данных, проверки правового основания обработки и подачи жалобы Поверенному."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/family/cross-border/index.mdx",
+      "title": "Международные семейные споры и дети",
+      "live_url": "https://rslive.ru/gov/family/cross-border/",
+      "summaries": [
+        "Добавили правила международных семейных споров, смены места проживания ребёнка, процедуры возвращения детей и взыскания алиментов за рубежом."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/courts/foreign-decisions/index.mdx",
+      "title": "Признание и исполнение иностранных судебных решений",
+      "live_url": "https://rslive.ru/gov/courts/foreign-decisions/",
+      "summaries": [
+        "Добавили порядок признания и исполнения иностранных решений в обеих странах, условия договора 1962 года и комплект документов суда Белграда."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/extradition/index.mdx",
+      "title": "Экстрадиция и международный розыск в Сербии",
+      "live_url": "https://rslive.ru/gov/law/extradition/",
+      "summaries": [
+        "Добавили справку об экстрадиции, уведомлениях Интерпола, праве на защиту и различии между уголовной и миграционной процедурами."
       ]
     }
   ]
