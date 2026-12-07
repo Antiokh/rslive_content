@@ -2,8 +2,8 @@
   "date": "2026-12-07",
   "hours": 24,
   "generated_at": "2026-12-07T19:09:00+01:00",
-  "commit_count": 1,
-  "article_count": 7,
+  "commit_count": 2,
+  "article_count": 10,
   "articles": [
     {
       "repo_path": "src/content/docs/adaptation/russians/embassy/index.mdx",
@@ -59,6 +59,30 @@
       "live_url": "https://rslive.ru/adaptation/russians/ksors/",
       "summaries": [
         "Приём общества «Мир без границ» в КСОРС, работа Центра правовой поддержки и планы выездных консультаций на 2027 год."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/about/petar/index.mdx",
+      "title": "Петар Отишич (о маскоте)",
+      "live_url": "https://rslive.ru/about/petar/",
+      "summaries": [
+        "Восстановили отдельную статью об истории маскота: от детских книг и эмигрантского мема до Хрюши, Хрюна Моржова, политической сатиры и появления Петра Отишича в Сербии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/pig-peter/index.mdx",
+      "title": "Pig Peter and the RSLive mascot",
+      "live_url": "https://rslive.ru/en/pig-peter/",
+      "summaries": [
+        "Restored the full history of the mascot, including the emigration meme, children's television, political satire and the character's adaptation to Serbia, with historical references and compact stickers."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/prase-petar/index.mdx",
+      "title": "Прасе Петар и маскота RSLive",
+      "live_url": "https://rslive.ru/sr/prase-petar/",
+      "summaries": [
+        "Вратили смо целу причу о маскоти: од књига за децу и емигрантског мема до телевизијске политичке сатире и новог живота у Србији, са изворима и стикерима."
       ]
     }
   ]
