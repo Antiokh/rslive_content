@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-07",
+  "hours": 24,
+  "generated_at": "2026-12-07T19:09:00+01:00",
+  "commit_count": 1,
+  "article_count": 8,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/adaptation/russians/embassy/index.mdx",
+      "title": "Посольство России в Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/embassy/",
+      "summaries": [
+        "Добавили порядок электронной очереди, подтверждение заявки, сроки выбора слота, совместимые услуги и предупреждение о мошенничестве."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/legal/index.mdx",
+      "title": "Легализация документов",
+      "live_url": "https://rslive.ru/move/legal/",
+      "summaries": [
+        "Добавили разъяснение о возможности заверить копию российского свидетельства ЗАГС вместо заказа нового, с оговорками о тарифе и требованиях получателя."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/notary/index.mdx",
+      "title": "Нотариус в Сербии: заверение документов и доверенности",
+      "live_url": "https://rslive.ru/gov/notary/",
+      "summaries": [
+        "Дополнено разъяснение о доверенностях для России: согласование текста с получателем и риск практических отказов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/russian-house/index.mdx",
+      "title": "Русский дом в Белграде",
+      "live_url": "https://rslive.ru/adaptation/russians/russian-house/",
+      "summaries": [
+        "Добавили анонс российских электронных госуслуг, СНИЛС, электронной подписи, консультаций Социального фонда и мини-грантов с отделением планов от доступных услуг."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/social/index.mdx",
+      "title": "Меры социальной поддержки",
+      "live_url": "https://rslive.ru/integration/social/",
+      "summaries": [
+        "Добавили порядок обращения за индивидуальным консульским выездом к маломобильным пенсионерам и сведения о планируемых консультациях СФР."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/passport/index.mdx",
+      "title": "Гражданство и паспорт",
+      "live_url": "https://rslive.ru/integration/passport/",
+      "summaries": [
+        "Добавили предупреждение о риске безгражданства, двухлетнем предварительном подтверждении приёма и действиях до выхода из прежнего гражданства."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/count/index.mdx",
+      "title": "Демография диаспоры",
+      "live_url": "https://rslive.ru/adaptation/russians/count/",
+      "summaries": [
+        "Добавили датированные оценки численности соотечественников, отдельно от официальной миграционной статистики."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/ksors/index.mdx",
+      "title": "КСОРС Сербии и входящие организации",
+      "live_url": "https://rslive.ru/adaptation/russians/ksors/",
+      "summaries": [
+        "Актуализировали сведения о составе КСОРС, работе Центра правовой поддержки, выездах и планах на 2027 год."
+      ]
+    }
+  ]
+}
