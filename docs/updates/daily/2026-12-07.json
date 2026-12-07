@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-07",
+  "hours": 24,
+  "generated_at": "2026-12-07T19:09:00+01:00",
+  "commit_count": 1,
+  "article_count": 7,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/adaptation/russians/embassy/index.mdx",
+      "title": "Посольство России в Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/embassy/",
+      "summaries": [
+        "Как записаться в консульство, подтвердить заявку, выбрать время приёма и добавить услуги. Как распознать мошенников, представляющихся сотрудниками посольства."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/legal/index.mdx",
+      "title": "Легализация документов",
+      "live_url": "https://rslive.ru/move/legal/",
+      "summaries": [
+        "Когда вместо нового свидетельства ЗАГС можно использовать заверенную копию и сколько стоит заверение."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/notary/index.mdx",
+      "title": "Нотариус в Сербии: заверение документов и доверенности",
+      "live_url": "https://rslive.ru/gov/notary/",
+      "summaries": [
+        "Как подготовить доверенность для России и согласовать её текст с получателем."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/russian-house/index.mdx",
+      "title": "Русский дом в Белграде",
+      "live_url": "https://rslive.ru/adaptation/russians/russian-house/",
+      "summaries": [
+        "Планы Русского дома по выдаче электронной подписи, регистрации СНИЛС, консультациям Социального фонда и финансированию небольших проектов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/social/index.mdx",
+      "title": "Меры социальной поддержки",
+      "live_url": "https://rslive.ru/integration/social/",
+      "summaries": [
+        "Как пригласить сотрудника консульства к пенсионеру, который не может приехать в Белград."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/passport/index.mdx",
+      "title": "Гражданство и паспорт",
+      "live_url": "https://rslive.ru/integration/passport/",
+      "summaries": [
+        "Как получить справку о будущем приёме в гражданство Сербии и избежать длительного периода без гражданства."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/ksors/index.mdx",
+      "title": "КСОРС Сербии и входящие организации",
+      "live_url": "https://rslive.ru/adaptation/russians/ksors/",
+      "summaries": [
+        "Приём общества «Мир без границ» в КСОРС, работа Центра правовой поддержки и планы выездных консультаций на 2027 год."
+      ]
+    }
+  ]
+}
