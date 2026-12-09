@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-09T14:30:00+01:00",
   "commit_count": 4,
-  "article_count": 50,
+  "article_count": 49,
   "articles": [
     {
       "repo_path": "src/content/docs/arrival/bank/posted/index.mdx",
@@ -408,14 +408,6 @@
       "live_url": "https://rslive.ru/arrival/business/leasing/",
       "summaries": [
         "Сравнили финансовый лизинг, аренду, кредит и покупку, условия для нового бизнеса, расходы, страхование и выкуп."
-      ]
-    },
-    {
-      "repo_path": "src/content/docs/arrival/business/prvsdoo/index.mdx",
-      "title": "ИП или ООО? Плюсы, минусы и особенности",
-      "live_url": "https://rslive.ru/arrival/business/prvsdoo/",
-      "summaries": [
-        "Добавили переход к специальной процедуре преобразования ИП в общество с правопреемством."
       ]
     },
     {
