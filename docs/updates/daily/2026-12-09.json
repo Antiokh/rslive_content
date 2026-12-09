@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-09",
+  "hours": 24,
+  "generated_at": "2026-12-09T14:30:00+01:00",
+  "commit_count": 1,
+  "article_count": 16,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/arrival/bank/posted/index.mdx",
+      "title": "Банка Поштанска штедионица",
+      "live_url": "https://rslive.ru/arrival/bank/posted/",
+      "summaries": [
+        "Уточнили доступность бизнес-счёта для граждан РФ, добавили опыт подтверждения платежей в PŠ BIZNIS, открытия дополнительного счёта, входящего SEPA и выплаты зарплаты на нерезидентский счёт."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/bank/raiffeisen/index.mdx",
+      "title": "Raiffeisen Banka",
+      "live_url": "https://rslive.ru/arrival/bank/raiffeisen/",
+      "summaries": [
+        "Уточнили редкие индивидуальные одобрения новых бизнес-счетов для граждан РФ и описали исторический порядок перевода валюты на счёт бизнес-карты."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/accounting/index.mdx",
+      "title": "Как выбрать и сменить бухгалтера в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/accounting/",
+      "summaries": [
+        "Добавили инструкцию по проверке исполнителя в реестре APR, контролю отчётности и передаче документов при смене бухгалтера."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/acquiring/index.mdx",
+      "title": "Эквайринг и приём платежей",
+      "live_url": "https://rslive.ru/arrival/business/acquiring/",
+      "summaries": [
+        "Уточнили практическую доступность банков для российских предпринимателей и различие между эквайрингом и фискализацией."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/address/index.mdx",
+      "title": "Юридический адрес бизнеса в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/address/",
+      "summaries": [
+        "Объяснили выбор адреса ИП и D.O.O., домашний адрес, аренду, виртуальный офис, вывеску и порядок смены адреса с учётом практики МУП."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/close/index.mdx",
+      "title": "Закрытие предпринимателя",
+      "live_url": "https://rslive.ru/arrival/business/close/",
+      "summaries": [
+        "Добавили случаи оставшихся пеней после ошибочных начислений, банковского обслуживания при заморозке и вопросов МУП при приостановленной деятельности."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/doo/index.mdx",
+      "title": "Открытие общества с ограниченной ответственностью (D.O.O.)",
+      "live_url": "https://rslive.ru/arrival/business/doo/",
+      "summaries": [
+        "Исправили сроки регистрации бенефициаров, добавили ежегодную верификацию и проверку внешнего бухгалтера."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/fiscalization/index.mdx",
+      "title": "Фискализация бизнеса в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/fiscalization/",
+      "summaries": [
+        "Добавили инструкцию по определению обязанности фискализации, PGJO, выбору кассы, получению элемента безопасности и подключению эквайринга."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/foreign-payment-services/index.mdx",
+      "title": "Payoneer, PayPal и зарубежные платёжные сервисы для бизнеса",
+      "live_url": "https://rslive.ru/arrival/business/foreign-payment-services/",
+      "summaries": [
+        "Объяснили ограничения НБС, проверку платёжного сервиса и хранение документов по иностранным платежам и комиссиям."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/index.mdx",
+      "title": "Бизнес в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/",
+      "summaries": [
+        "Добавили маршрут подготовки бизнеса и ссылки на новые инструкции по адресу, помещениям, бухгалтерии, фискализации, иностранным платежам и налоговым проверкам."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/inflow/index.mdx",
+      "title": "Приём платежей от юрлиц",
+      "live_url": "https://rslive.ru/arrival/business/inflow/",
+      "summaries": [
+        "Исправили назначение KPO и правила фискализации, уточнили доступность банков, добавили опыт проверки оборота, комиссий посредников и внесения наличной выручки."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/premises/index.mdx",
+      "title": "Подготовка помещения к открытию бизнеса",
+      "live_url": "https://rslive.ru/arrival/business/premises/",
+      "summaries": [
+        "Добавили чек-лист по аренде, отраслевым условиям, пожарной безопасности, охране труда, вывеске и подготовке к инспекции."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/register/index.mdx",
+      "title": "Регистрация бизнеса в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/register/",
+      "summaries": [
+        "Добавили ссылки на инструкции по адресу, помещениям, фискализации и бухгалтерскому обслуживанию."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/taxes/business/audit/index.mdx",
+      "title": "Налоговая проверка бизнеса в Сербии",
+      "live_url": "https://rslive.ru/gov/taxes/business/audit/",
+      "summaries": [
+        "Добавили инструкцию по подготовке KPO, инвойсов, выписок и документов о конвертации, комиссиях и исправлении ошибочных начислений."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/taxes/business/index.mdx",
+      "title": "Налоги бизнеса",
+      "live_url": "https://rslive.ru/gov/taxes/business/",
+      "summaries": [
+        "Добавили инструкцию по подготовке к налоговой проверке в навигацию раздела."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/taxes/personal/annual-income/index.mdx",
+      "title": "Годовой налог на доход",
+      "live_url": "https://rslive.ru/gov/taxes/personal/annual-income/",
+      "summaries": [
+        "Уточнили включение облагаемого дохода ИП в годовую базу независимо от перевода средств на личный счёт."
+      ]
+    }
+  ]
+}
