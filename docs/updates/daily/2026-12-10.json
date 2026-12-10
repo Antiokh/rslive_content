@@ -2,8 +2,8 @@
   "date": "2026-12-10",
   "hours": 24,
   "generated_at": "2026-12-10T16:10:18+01:00",
-  "commit_count": 3,
-  "article_count": 9,
+  "commit_count": 4,
+  "article_count": 11,
   "articles": [
     {
       "repo_path": "src/content/docs/children/index.mdx",
@@ -75,6 +75,22 @@
       "live_url": "https://rslive.ru/sr/about/stickers/",
       "summaries": [
         "Појаснили смо везу маскоте са ликом из мема у причи о настанку стикерпака."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/residence-permits/index.mdx",
+      "title": "Residence permits and immigration status in Serbia",
+      "live_url": "https://rslive.ru/en/residence-permits/",
+      "summaries": [
+        "Added an English guide to Serbian immigration statuses, Russian residence terminology and the rights and practical opportunities associated with short stays, temporary residence, permanent residence and citizenship."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/boravak-stranaca/index.mdx",
+      "title": "Привремени боравак, стално настањење и статус странаца у Србији",
+      "live_url": "https://rslive.ru/sr/boravak-stranaca/",
+      "summaries": [
+        "Додали смо водич на српском о боравишним статусима странаца, руској миграционој терминологији и поређењу права и практичних могућности у зависности од статуса."
       ]
     }
   ]
