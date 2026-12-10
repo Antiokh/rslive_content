@@ -1795,6 +1795,16 @@ pages:
       - "the request is about: The pig mascot sticker pack: where to install it, how the illustrations are used on RSLive and how technical sticker names work."
       - "information is needed about “RSLive stickers”"
     anchors: []
+  - url: "/en/apartment-handover/"
+    title: "Taking possession of and returning a rented apartment"
+    locale: "en"
+    description: "Written lease, handover record, inventory, meters, utility bills, repairs, landlord visits and deposit return."
+    tags: ["английский"]
+    aliases: []
+    link_when:
+      - "the request is about: Written lease, handover record, inventory, meters, utility bills, repairs, landlord visits and deposit return."
+      - "information is needed about “Taking possession of and returning a rented apartment”"
+    anchors: []
   - url: "/en/ark-business-alta-map/"
     title: "Ark Business: map of businesses listed after ALTA banka"
     locale: "en"
@@ -1868,6 +1878,16 @@ pages:
       - "the request is about: Step-by-step guide for moving from a single permit based on samozapošljavanje to local employment: NSZ consent, PPZ, CROSO, B2B transition, Test samostalnosti and work already performed."
       - "information is needed about “From self-employment to employment in Serbia”"
     anchors: []
+  - url: "/en/familiar-foods-and-alternatives/"
+    title: "Foods familiar to Russians: alternatives and where to buy them in Serbia"
+    locale: "en"
+    description: "Tvorog, buckwheat, herring, Borodinsky bread, black tea, condensed milk, kvass, pelmeni and other foods: local alternatives and shops."
+    tags: ["английский"]
+    aliases: []
+    link_when:
+      - "the request is about: Tvorog, buckwheat, herring, Borodinsky bread, black tea, condensed milk, kvass, pelmeni and other foods: local alternatives and shops."
+      - "information is needed about “Foods familiar to Russians: alternatives and where to buy them in Serbia”"
+    anchors: []
   - url: "/en/familiar-foods-belgrade/"
     title: "Russian and Eastern European groceries in Belgrade"
     locale: "en"
@@ -1887,6 +1907,17 @@ pages:
     link_when:
       - "the request is about: Map: First Basic Court in Belgrade."
       - "information is needed about “First Basic Court in Belgrade”"
+    anchors: []
+  - url: "/en/foreign-diploma-recognition/"
+    title: "Professional recognition (nostrification) of foreign diplomas"
+    locale: "en"
+    description: "Professional recognition of foreign higher education qualifications, ENIC/NARIC, documents, fees, deadlines, professional examinations and licences for health professionals."
+    keywords: ["diploma recognition", "nostrification", "Qualifications Agency", "ENIC/NARIC", "professional examination", "health professionals"]
+    tags: ["английский", "diploma recognition", "nostrification", "Qualifications Agency", "ENIC/NARIC", "professional examination", "health professionals"]
+    aliases: []
+    link_when:
+      - "the request is about: Professional recognition of foreign higher education qualifications, ENIC/NARIC, documents, fees, deadlines, professional examinations and licences for health professionals."
+      - "information is needed about “Professional recognition (nostrification) of foreign diplomas”"
     anchors: []
   - url: "/en/foreigner-residence-registration/"
     title: "How to register a foreigner's stay through eUprava"
@@ -1911,6 +1942,26 @@ pages:
       - "the request is about: Map: Foreigners offices: addresses and contacts."
       - "information is needed about “Foreigners offices: addresses and contacts”"
     anchors: []
+  - url: "/en/kd2025/"
+    title: "KD 2025: replacement of business activity codes in 2027"
+    locale: "en"
+    description: "Transition from KD 2010 to KD 2025, automatic APR alignment, free correction, deadlines and risk of increases in the lump-sum tax base."
+    tags: ["английский"]
+    aliases: []
+    link_when:
+      - "the request is about: Transition from KD 2010 to KD 2025, automatic APR alignment, free correction, deadlines and risk of increases in the lump-sum tax base."
+      - "information is needed about “KD 2025: replacement of business activity codes in 2027”"
+    anchors: []
+  - url: "/en/labour-law-serbia-russia/"
+    title: "Labour law in Serbia and Russia: key differences"
+    locale: "en"
+    description: "Comparing probation, fixed-term contracts, earnings, overtime, leave, maternity leave and termination in Serbia and Russia."
+    tags: ["английский"]
+    aliases: []
+    link_when:
+      - "the request is about: Comparing probation, fixed-term contracts, earnings, overtime, leave, maternity leave and termination in Serbia and Russia."
+      - "information is needed about “Labour law in Serbia and Russia: key differences”"
+    anchors: []
   - url: "/en/little-russia/"
     title: "Little Russia"
     locale: "en"
@@ -1930,6 +1981,26 @@ pages:
     link_when:
       - "the request is about: Directory of maps and map resources for Serbia."
       - "information is needed about “Maps of Serbia”"
+    anchors: []
+  - url: "/en/marriage-and-family-documents/"
+    title: "Marriage and family documents in Serbia"
+    locale: "en"
+    description: "Marriage to a foreign national, registration of foreign marriages, recognition of divorce, marital agreements, domestic violence protection and the Child Maintenance Fund."
+    tags: ["английский"]
+    aliases: []
+    link_when:
+      - "the request is about: Marriage to a foreign national, registration of foreign marriages, recognition of divorce, marital agreements, domestic violence protection and the Child Maintenance Fund."
+      - "information is needed about “Marriage and family documents in Serbia”"
+    anchors: []
+  - url: "/en/myths-about-life-in-serbia/"
+    title: "Myths about life in Serbia: what is true and what is exaggerated?"
+    locale: "en"
+    description: "Claims made by Russian newcomers about water, air, delivery, smoking, prices, groceries and everyday life in Serbia, compared with the evidence."
+    tags: ["английский"]
+    aliases: []
+    link_when:
+      - "the request is about: Claims made by Russian newcomers about water, air, delivery, smoking, prices, groceries and everyday life in Serbia, compared with the evidence."
+      - "information is needed about “Myths about life in Serbia: what is true and what is exaggerated?”"
     anchors: []
   - url: "/en/national-cuisines-belgrade/"
     title: "National cuisines in Belgrade"
@@ -1965,6 +2036,16 @@ pages:
       - "the request is about: Map: Non-smoking venues in Belgrade."
       - "information is needed about “Non-smoking venues in Belgrade”"
     anchors: []
+  - url: "/en/photographing-people/"
+    title: "Photographing people in Serbia: law, children, social media and case law"
+    locale: "en"
+    description: "When photography and publication without consent are permitted, protection of children, case law and remedies for privacy violations."
+    tags: ["английский"]
+    aliases: []
+    link_when:
+      - "the request is about: When photography and publication without consent are permitted, protection of children, case law and remedies for privacy violations."
+      - "information is needed about “Photographing people in Serbia: law, children, social media and case law”"
+    anchors: []
   - url: "/en/pig-peter/"
     title: "Pig Peter and the RSLive mascot"
     locale: "en"
@@ -1976,6 +2057,16 @@ pages:
       - "нужно объяснить связь Поросёнка Петра с эмиграционным мемом"
       - "the request is about: Where the Pig Peter meme came from, how it became associated with emigration and why a pig appears in the RSLive logo."
       - "information is needed about “Pig Peter and the RSLive mascot”"
+    anchors: []
+  - url: "/en/pros-and-cons-of-life-in-serbia/"
+    title: "Pros and cons of life in Serbia: experiences of Russian newcomers"
+    locale: "en"
+    description: "How Russian newcomers view life in Serbia: residence, housing, earnings, language, healthcare, bureaucracy and community."
+    tags: ["английский"]
+    aliases: []
+    link_when:
+      - "the request is about: How Russian newcomers view life in Serbia: residence, housing, earnings, language, healthcare, bureaucracy and community."
+      - "information is needed about “Pros and cons of life in Serbia: experiences of Russian newcomers”"
     anchors: []
   - url: "/en/rental-blacklist/"
     title: "Rental blacklist"
@@ -2043,6 +2134,16 @@ pages:
       - "the request is about: Map: Russian embassy in Serbia: addresses and maps."
       - "information is needed about “Russian embassy in Serbia: addresses and maps”"
     anchors: []
+  - url: "/en/russian-masljanica/"
+    title: "Russian Masljanica in Belgrade"
+    locale: "en"
+    description: "Russian folk festival at Ada Ciganlija on 14 March 2027, 11:30–16:00. Folk games, songs, theatre, pancakes and workshops. Free admission."
+    tags: ["английский"]
+    aliases: []
+    link_when:
+      - "the request is about: Russian folk festival at Ada Ciganlija on 14 March 2027, 11:30–16:00. Folk games, songs, theatre, pancakes and workshops. Free admission."
+      - "information is needed about “Russian Masljanica in Belgrade”"
+    anchors: []
   - url: "/en/russian-places-serbia/"
     title: "Russian-speaking places in Serbia"
     locale: "en"
@@ -2107,6 +2208,26 @@ pages:
       - "the request is about: Legal status, powers, elections, leadership, financing and projects of the National Council of the Russian National Minority in Serbia."
       - "information is needed about “National Council of the Russian National Minority”"
     anchors: []
+  - url: "/en/russians-in-serbia/representatives/"
+    title: "Official representatives and organisations of Russians in Serbia"
+    locale: "en"
+    description: "The Russian Embassy, KSORS, National Council of the Russian National Minority, Russian Party and Russian Diaspora association: roles, representatives and contacts."
+    tags: ["английский"]
+    aliases: []
+    link_when:
+      - "the request is about: The Russian Embassy, KSORS, National Council of the Russian National Minority, Russian Party and Russian Diaspora association: roles, representatives and contacts."
+      - "information is needed about “Official representatives and organisations of Russians in Serbia”"
+    anchors: []
+  - url: "/en/russians-in-serbia/russian-diaspora/"
+    title: "Russian Diaspora in Serbia: documents, membership fees and public records"
+    locale: "en"
+    description: "Registration, membership fees, volunteering, finances, leadership and public records of the association RUSKA DIJASPORA U SRBIJI."
+    tags: ["английский"]
+    aliases: []
+    link_when:
+      - "the request is about: Registration, membership fees, volunteering, finances, leadership and public records of the association RUSKA DIJASPORA U SRBIJI."
+      - "information is needed about “Russian Diaspora in Serbia: documents, membership fees and public records”"
+    anchors: []
   - url: "/en/russians-in-serbia/russian-house/"
     title: "Russian House in Belgrade"
     locale: "en"
@@ -2133,6 +2254,16 @@ pages:
       - "the request is about: EU sanctions against Russia compared with Serbian law and practice: banking, payments, trade, export controls, transport, energy and migration."
       - "information is needed about “Sanctions against Russia and restrictions affecting Russian citizens in Serbia”"
     anchors: []
+  - url: "/en/school-language-adaptation/"
+    title: "Languages and children's adaptation at school"
+    locale: "en"
+    description: "Serbian as a foreign language, language support for pupils, Russian as a second foreign language and school adaptation experiences."
+    tags: ["английский"]
+    aliases: []
+    link_when:
+      - "the request is about: Serbian as a foreign language, language support for pupils, Russian as a second foreign language and school adaptation experiences."
+      - "information is needed about “Languages and children's adaptation at school”"
+    anchors: []
   - url: "/en/serbian-spa-resorts/"
     title: "Serbian spas and thermal resorts"
     locale: "en"
@@ -2152,6 +2283,16 @@ pages:
     link_when:
       - "the request is about: RSLive's directory of information sources and how to suggest a new resource."
       - "information is needed about “Sources”"
+    anchors: []
+  - url: "/en/traffic-rules-serbia-russia/"
+    title: "Traffic rules in Serbia and Russia: key differences"
+    locale: "en"
+    description: "Comparison of traffic signals, probationary driving licences, insurance, mandatory equipment, winter tyres, speed and pedestrian rules in Serbia and Russia."
+    tags: ["английский"]
+    aliases: []
+    link_when:
+      - "the request is about: Comparison of traffic signals, probationary driving licences, insurance, mandatory equipment, winter tyres, speed and pedestrian rules in Serbia and Russia."
+      - "information is needed about “Traffic rules in Serbia and Russia: key differences”"
     anchors: []
   - url: "/en/travel/"
     title: "Travelling in Serbia"
@@ -4258,6 +4399,17 @@ pages:
       - "упит је о теми: Разлика између привременог боравка, сталног настањења, јединствене дозволе и држављанства, руска миграциона терминологија и поређење права."
       - "потребне су информације о теми „Привремени боравак, стално настањење и статус странаца у Србији“"
     anchors: []
+  - url: "/sr/brak-i-porodicni-dokumenti/"
+    title: "Брак и породични документи у Србији"
+    locale: "sr"
+    description: "Закључење брака са странцем, упис брака из иностранства, признање развода, брачни уговор, заштита од насиља и Алиментациони фонд."
+    keywords: ["брак са странцем", "матична књига венчаних", "страна судска одлука", "брачни уговор", "Алиментациони фонд"]
+    tags: ["сербский", "брак са странцем", "матична књига венчаних", "страна судска одлука", "брачни уговор", "Алиментациони фонд"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Закључење брака са странцем, упис брака из иностранства, признање развода, брачни уговор, заштита од насиља и Алиментациони фонд."
+      - "потребне су информације о теми „Брак и породични документи у Србији“"
+    anchors: []
   - url: "/sr/crna-lista-stanova/"
     title: "Црна листа станова"
     locale: "sr"
@@ -4267,6 +4419,17 @@ pages:
     link_when:
       - "упит је о теми: Мапа: Црна листа станова."
       - "потребне су информације о теми „Црна листа станова“"
+    anchors: []
+  - url: "/sr/fotografisanje-ljudi/"
+    title: "Фотографисање људи у Србији: закон, деца, друштвене мреже и судска пракса"
+    locale: "sr"
+    description: "Када је дозвољено фотографисање и објављивање снимака без пристанка, заштита деце, судска пракса и поступак у случају повреде приватности."
+    keywords: ["фотографисање људи", "право на приватност", "заштита података о личности", "деца", "друштвене мреже", "судска пракса"]
+    tags: ["сербский", "фотографисање људи", "право на приватност", "заштита података о личности", "деца", "друштвене мреже", "судска пракса"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Када је дозвољено фотографисање и објављивање снимака без пристанка, заштита деце, судска пракса и поступак у случају повреде приватности."
+      - "потребне су информације о теми „Фотографисање људи у Србији: закон, деца, друштвене мреже и судска пракса“"
     anchors: []
   - url: "/sr/imenik-ruskojezicnih-biznisa/"
     title: "Именик рускојезичних бизниса у Србији"
@@ -4279,6 +4442,28 @@ pages:
       - "читаоцу на српском треба списак рускојезичних предузећа, продавница или услуга"
       - "упит је о теми: Редакцијски именик рускојезичних кафића, продавница, услуга, козметичких и образовних пројеката и активности у Србији."
       - "потребне су информације о теми „Именик рускојезичних бизниса у Србији“"
+    anchors: []
+  - url: "/sr/jezici-i-prilagodjavanje-u-skoli/"
+    title: "Језици и прилагођавање детета у школи"
+    locale: "sr"
+    description: "Српски као страни језик, језичка подршка ученицима, руски као други страни језик и искуство прилагођавања у школи."
+    keywords: ["српски као страни језик", "руски језик у школи", "страни ученици", "прилагођавање у школи"]
+    tags: ["сербский", "српски као страни језик", "руски језик у школи", "страни ученици", "прилагођавање у школи"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Српски као страни језик, језичка подршка ученицима, руски као други страни језик и искуство прилагођавања у школи."
+      - "потребне су информације о теми „Језици и прилагођавање детета у школи“"
+    anchors: []
+  - url: "/sr/kd2025/"
+    title: "КД 2025: замена шифара делатности у 2027. години"
+    locale: "sr"
+    description: "Прелазак са КД 2010 на КД 2025, аутоматско усклађивање АПР-а, бесплатна корекција, рокови и ризик раста паушалне основице."
+    keywords: ["КД 2025", "шифра делатности", "АПР", "паушал", "пореска основица", "2027"]
+    tags: ["сербский", "КД 2025", "шифра делатности", "АПР", "паушал", "пореска основица", "2027"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Прелазак са КД 2010 на КД 2025, аутоматско усклађивање АПР-а, бесплатна корекција, рокови и ризик раста паушалне основице."
+      - "потребне су информације о теми „КД 2025: замена шифара делатности у 2027. години“"
     anchors: []
   - url: "/sr/kovceg-biznis-alta-mapa/"
     title: "„Ковчег Бизнес“: мапа предузећа после ALTA banka"
@@ -4311,6 +4496,17 @@ pages:
     link_when:
       - "упит је о теми: Каталог мапа и картографских извора за Србију."
       - "потребне су информације о теми „Мапе Србије“"
+    anchors: []
+  - url: "/sr/mitovi-o-zivotu-u-srbiji/"
+    title: "Митови о животу у Србији: шта је тачно, а шта преувеличано?"
+    locale: "sr"
+    description: "Шта руски досељеници говоре о води, ваздуху, достави, пушењу, ценама, намирницама и животу у Србији, и шта показују подаци."
+    keywords: ["митови о Србији", "живот у Србији", "Србија очима Руса", "руски досељеници"]
+    tags: ["сербский", "митови о Србији", "живот у Србији", "Србија очима Руса", "руски досељеници"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Шта руски досељеници говоре о води, ваздуху, достави, пушењу, ценама, намирницама и животу у Србији, и шта показују подаци."
+      - "потребне су информације о теми „Митови о животу у Србији: шта је тачно, а шта преувеличано?“"
     anchors: []
   - url: "/sr/nacionalne-kuhinje-beograda/"
     title: "Националне кухиње Београда"
@@ -4357,6 +4553,17 @@ pages:
       - "упит је о теми: Одакле потиче мем Прасе Петар, како је постао симбол емиграције и зашто је на логотипу RSLive прасе."
       - "потребне су информације о теми „Прасе Петар и маскота RSLive“"
     anchors: []
+  - url: "/sr/prednosti-i-mane-zivota-u-srbiji/"
+    title: "Предности и мане живота у Србији: искуства руских досељеника"
+    locale: "sr"
+    description: "Како руски досељеници виде живот у Србији: боравак, становање, зараде, језик, здравство, бирократија и заједница."
+    keywords: ["Србија очима Руса", "живот у Србији", "предности и мане", "руски досељеници"]
+    tags: ["сербский", "Србија очима Руса", "живот у Србији", "предности и мане", "руски досељеници"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Како руски досељеници виде живот у Србији: боравак, становање, зараде, језик, здравство, бирократија и заједница."
+      - "потребне су информације о теми „Предности и мане живота у Србији: искуства руских досељеника“"
+    anchors: []
   - url: "/sr/prijava-boravista-stranca/"
     title: "Како пријавити боравиште странца преко еУправе"
     locale: "sr"
@@ -4369,6 +4576,28 @@ pages:
       - "нужно отправить хозяину квартиры инструкцию по регистрации иностранца"
       - "упит је о теми: Самостално упутство за власника стана или куће: eID, ConsentID, квалификовани електронски сертификат и електронска пријава боравишта странца преко портала еУправа."
       - "потребне су информације о теми „Како пријавити боравиште странца преко еУправе“"
+    anchors: []
+  - url: "/sr/primopredaja-stana/"
+    title: "Примопредаја и враћање изнајмљеног стана"
+    locale: "sr"
+    description: "Писани уговор о закупу, примопредајни записник, инвентар, бројила, комунални рачуни, поправке, посете власника и враћање депозита."
+    keywords: ["закуп стана", "примопредајни записник", "депозит", "стање бројила", "исељење"]
+    tags: ["сербский", "закуп стана", "примопредајни записник", "депозит", "стање бројила", "исељење"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Писани уговор о закупу, примопредајни записник, инвентар, бројила, комунални рачуни, поправке, посете власника и враћање депозита."
+      - "потребне су информације о теми „Примопредаја и враћање изнајмљеног стана“"
+    anchors: []
+  - url: "/sr/priznavanje-stranih-diploma/"
+    title: "Професионално признавање (нострификација) стране дипломе"
+    locale: "sr"
+    description: "Професионално признавање стране високошколске исправе, ENIC/NARIC, документа, такса, рокови, стручни испит и лиценце здравствених радника."
+    keywords: ["нострификација дипломе", "признавање стране дипломе", "Агенција за квалификације", "ENIC/NARIC", "стручни испит", "здравствени радници"]
+    tags: ["сербский", "нострификација дипломе", "признавање стране дипломе", "Агенција за квалификације", "ENIC/NARIC", "стручни испит", "здравствени радници"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Професионално признавање стране високошколске исправе, ENIC/NARIC, документа, такса, рокови, стручни испит и лиценце здравствених радника."
+      - "потребне су информације о теми „Професионално признавање (нострификација) стране дипломе“"
     anchors: []
   - url: "/sr/prodavnice-ruskih-proizvoda/"
     title: "Руске и источноевропске намирнице у Београду"
@@ -4412,6 +4641,17 @@ pages:
     link_when:
       - "упит је о теми: Маршрути кроз градове, историјске споменике, националне паркове и регионе Србије: планирање путовања и практични савети."
       - "потребне су информације о теми „Путовања по Србији“"
+    anchors: []
+  - url: "/sr/radno-pravo-srbije-i-rusije/"
+    title: "Радно право Србије и Русије: главне разлике"
+    locale: "sr"
+    description: "Поређење радног права Србије и Русије: пробни рад, уговор на одређено време, зарада, прековремени рад, одмор, породиљско одсуство и отказ."
+    keywords: ["радно право", "Закон о раду", "Русија", "пробни рад", "прековремени рад", "годишњи одмор"]
+    tags: ["сербский", "радно право", "Закон о раду", "Русија", "пробни рад", "прековремени рад", "годишњи одмор"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Поређење радног права Србије и Русије: пробни рад, уговор на одређено време, зарада, прековремени рад, одмор, породиљско одсуство и отказ."
+      - "потребне су информације о теми „Радно право Србије и Русије: главне разлике“"
     anchors: []
   - url: "/sr/rusi-u-srbiji/"
     title: "Руси у Србији"
@@ -4464,6 +4704,27 @@ pages:
       - "упит је о теми: Правни статус, овлашћења, избори, руководство, финансирање и пројекти Националног савета руске националне мањине у Србији."
       - "потребне су информације о теми „Национални савет руске националне мањине“"
     anchors: []
+  - url: "/sr/rusi-u-srbiji/predstavnici/"
+    title: "Званични представници и организације Руса у Србији"
+    locale: "sr"
+    description: "Амбасада Русије, КСОРС, Национални савет руске националне мањине, Руска странка и Руска дијаспора: представници, улоге и контакти."
+    tags: ["сербский"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Амбасада Русије, КСОРС, Национални савет руске националне мањине, Руска странка и Руска дијаспора: представници, улоге и контакти."
+      - "потребне су информације о теми „Званични представници и организације Руса у Србији“"
+    anchors: []
+  - url: "/sr/rusi-u-srbiji/ruska-dijaspora/"
+    title: "„Руска дијаспора у Србији“: документа, чланарина и јавни подаци"
+    locale: "sr"
+    description: "Удружење RUSKA DIJASPORA U SRBIJI: регистрација, чланарина, волонтирање, финансије, руководство и јавни извори."
+    keywords: ["Руска дијаспора у Србији", "RUSKA DIJASPORA U SRBIJI", "russian.rs", "волонтирање", "чланарина", "Леонид Стеценко"]
+    tags: ["сербский", "Руска дијаспора у Србији", "RUSKA DIJASPORA U SRBIJI", "russian.rs", "волонтирање", "чланарина", "Леонид Стеценко"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Удружење RUSKA DIJASPORA U SRBIJI: регистрација, чланарина, волонтирање, финансије, руководство и јавни извори."
+      - "потребне су информације о теми „„Руска дијаспора у Србији“: документа, чланарина и јавни подаци“"
+    anchors: []
   - url: "/sr/rusi-u-srbiji/ruski-dom/"
     title: "Руски дом у Београду"
     locale: "sr"
@@ -4490,6 +4751,17 @@ pages:
       - "упит је о теми: Поређење санкција ЕУ против Русије са прописима и праксом Србије: банке, плаћања, трговина, контрола извоза, транспорт, енергетика и миграције."
       - "потребне су информације о теми „Санкције против Русије и ограничења за руске држављане у Србији“"
     anchors: []
+  - url: "/sr/ruska-masljanica/"
+    title: "Руска Масљаница у Београду"
+    locale: "sr"
+    description: "Руски народни фестивал на Ади Циганлији 14. марта 2027. године, од 11:30 до 16:00. Народне игре, песме, представа, палачинке и радионице. Улаз је слободан."
+    keywords: ["Масљаница", "Масленица", "руски народни празник", "Ада Циганлија", "Maslenica u Beogradu"]
+    tags: ["сербский", "Масљаница", "Масленица", "руски народни празник", "Ада Циганлија", "Maslenica u Beogradu"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Руски народни фестивал на Ади Циганлији 14. марта 2027. године, од 11:30 до 16:00. Народне игре, песме, представа, палачинке и радионице. Улаз је слободан."
+      - "потребне су информације о теми „Руска Масљаница у Београду“"
+    anchors: []
   - url: "/sr/ruska-mesta-u-srbiji/"
     title: "Руска и рускојезична места у Србији"
     locale: "sr"
@@ -4502,6 +4774,17 @@ pages:
       - "потребна је српска верзија редакцијске мапе руских места RSLive-а"
       - "упит је о теми: Редакцијска мапа RSLive-а са рускојезичним кафићима, ресторанима, баровима и продавницама у Србији и местима повезаним са рускојезичном заједницом."
       - "потребне су информације о теми „Руска и рускојезична места у Србији“"
+    anchors: []
+  - url: "/sr/ruske-namirnice-i-zamene/"
+    title: "Намирнице на које су Руси навикли: замене и места куповине у Србији"
+    locale: "sr"
+    description: "Творог, хељда, харинга, бородински хлеб, црни чај, кондензовано млеко, квас, пељмени и друге намирнице: домаће замене и места куповине."
+    keywords: ["руске намирнице", "руски производи", "творог", "хељда", "пељмени", "руске продавнице"]
+    tags: ["сербский", "руске намирнице", "руски производи", "творог", "хељда", "пељмени", "руске продавнице"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Творог, хељда, харинга, бородински хлеб, црни чај, кондензовано млеко, квас, пељмени и друге намирнице: домаће замене и места куповине."
+      - "потребне су информације о теми „Намирнице на које су Руси навикли: замене и места куповине у Србији“"
     anchors: []
   - url: "/sr/rusko-kulturno-nasledje/"
     title: "Руска душа: руско културно наслеђе у Србији"
@@ -4524,6 +4807,17 @@ pages:
       - "читаоцу на српском треба мапа рускојезичних предузећа, продавница и услуга у Србији"
       - "упит је о теми: Редакцијска мапа RSLive-а: рускојезични кафићи, продавнице, услуге, образовање, лепота и забава у Србији, са филтерима по делатности."
       - "потребне су информације о теми „Мапа рускојезичних бизниса у Србији“"
+    anchors: []
+  - url: "/sr/saobracajni-propisi-srbija-rusija/"
+    title: "Саобраћајни прописи Србије и Русије: главне разлике"
+    locale: "sr"
+    description: "Поређење саобраћајних правила Србије и Русије: семафори, пробна дозвола, осигурање, обавезна опрема, зимски пнеуматици, брзина и пешаци."
+    keywords: ["саобраћајни прописи", "Србија и Русија", "пробна дозвола", "зелена стрелица", "зимски пнеуматици"]
+    tags: ["сербский", "саобраћајни прописи", "Србија и Русија", "пробна дозвола", "зелена стрелица", "зимски пнеуматици"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Поређење саобраћајних правила Србије и Русије: семафори, пробна дозвола, осигурање, обавезна опрема, зимски пнеуматици, брзина и пешаци."
+      - "потребне су информације о теми „Саобраћајни прописи Србије и Русије: главне разлике“"
     anchors: []
   - url: "/sr/sources/"
     title: "Извори"
