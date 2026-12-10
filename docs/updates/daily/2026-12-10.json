@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-10T16:10:18+01:00",
   "commit_count": 5,
-  "article_count": 26,
+  "article_count": 40,
   "articles": [
     {
       "repo_path": "src/content/docs/children/index.mdx",
@@ -211,6 +211,118 @@
       "live_url": "https://rslive.ru/arrival/boravak/volontiranje/russian-diaspora/",
       "summaries": [
         "Свернули описание публичного конфликта в раскрывающийся блок, сохранив материалы и источники."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/russian-masljanica/index.mdx",
+      "title": "Russian Masljanica in Belgrade",
+      "live_url": "https://rslive.ru/en/russian-masljanica/",
+      "summaries": [
+        "Added the English edition of the folk festival guide, including the programme, venue and traditions."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/apartment-handover/index.mdx",
+      "title": "Taking possession of and returning a rented apartment",
+      "live_url": "https://rslive.ru/en/apartment-handover/",
+      "summaries": [
+        "Added a joint guide for landlords and tenants on contracts, handover records, bills, repairs and deposits."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/traffic-rules-serbia-russia/index.mdx",
+      "title": "Traffic rules in Serbia and Russia: key differences",
+      "live_url": "https://rslive.ru/en/traffic-rules-serbia-russia/",
+      "summaries": [
+        "Added a comparison of 19 traffic situations and the relevant legal sources."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/school-language-adaptation/index.mdx",
+      "title": "Languages and children's adaptation at school",
+      "live_url": "https://rslive.ru/en/school-language-adaptation/",
+      "summaries": [
+        "Added a guide to language support for foreign pupils and Russian as a foreign language."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/labour-law-serbia-russia/index.mdx",
+      "title": "Labour law in Serbia and Russia: key differences",
+      "live_url": "https://rslive.ru/en/labour-law-serbia-russia/",
+      "summaries": [
+        "Added a comparison of employment contracts, probation, earnings, holidays, overtime and legal protection."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/myths-about-life-in-serbia/index.mdx",
+      "title": "Myths about life in Serbia: what is true and what is exaggerated?",
+      "live_url": "https://rslive.ru/en/myths-about-life-in-serbia/",
+      "summaries": [
+        "Added an evidence-based review of common claims about everyday life in Serbia."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/pros-and-cons-of-life-in-serbia/index.mdx",
+      "title": "Pros and cons of life in Serbia: experiences of Russian newcomers",
+      "live_url": "https://rslive.ru/en/pros-and-cons-of-life-in-serbia/",
+      "summaries": [
+        "Added a review of Russian newcomers' experiences and the advantages and disadvantages of life in Serbia."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/marriage-and-family-documents/index.mdx",
+      "title": "Marriage and family documents in Serbia",
+      "live_url": "https://rslive.ru/en/marriage-and-family-documents/",
+      "summaries": [
+        "Added a guide to marriage, foreign family documents, divorce recognition, domestic violence protection and the Child Maintenance Fund."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/familiar-foods-and-alternatives/index.mdx",
+      "title": "Foods familiar to Russians: alternatives and where to buy them in Serbia",
+      "live_url": "https://rslive.ru/en/familiar-foods-and-alternatives/",
+      "summaries": [
+        "Added a guide to familiar Russian foods, local alternatives, shops and a map."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/photographing-people/index.mdx",
+      "title": "Photographing people in Serbia: law, children, social media and case law",
+      "live_url": "https://rslive.ru/en/photographing-people/",
+      "summaries": [
+        "Added a guide to photography, publication, privacy, children and four examples from case law."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/kd2025/index.mdx",
+      "title": "KD 2025: replacement of business activity codes in 2027",
+      "live_url": "https://rslive.ru/en/kd2025/",
+      "summaries": [
+        "Added guidance on the transition to KD 2025, free corrections and the 2027 lump-sum tax base."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/russians-in-serbia/representatives/index.mdx",
+      "title": "Official representatives and organisations of Russians in Serbia",
+      "live_url": "https://rslive.ru/en/russians-in-serbia/representatives/",
+      "summaries": [
+        "Added an overview of Russian institutions, representatives and contacts in Serbia."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/russians-in-serbia/russian-diaspora/index.mdx",
+      "title": "Russian Diaspora in Serbia: documents, membership fees and public records",
+      "live_url": "https://rslive.ru/en/russians-in-serbia/russian-diaspora/",
+      "summaries": [
+        "Added an overview of the association's registration, membership, finances, governance and public records."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/foreign-diploma-recognition/index.mdx",
+      "title": "Professional recognition (nostrification) of foreign diplomas",
+      "live_url": "https://rslive.ru/en/foreign-diploma-recognition/",
+      "summaries": [
+        "Added professional recognition procedures, payment details, deadlines and special requirements for health professionals."
       ]
     }
   ]
