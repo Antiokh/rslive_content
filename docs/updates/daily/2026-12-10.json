@@ -1,9 +1,9 @@
 {
   "date": "2026-12-10",
   "hours": 24,
-  "generated_at": "2026-12-10T13:01:00+01:00",
-  "commit_count": 1,
-  "article_count": 1,
+  "generated_at": "2026-12-10T15:44:00+01:00",
+  "commit_count": 2,
+  "article_count": 3,
   "articles": [
     {
       "repo_path": "src/content/docs/children/index.mdx",
@@ -11,6 +11,22 @@
       "live_url": "https://rslive.ru/children/",
       "summaries": [
         "Добавили каталог deti.rs для поиска нянь, помощников по дому и детских специалистов в Белграде и Нови-Саде."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/russians-in-serbia/demographics/index.mdx",
+      "title": "Demographics of Russians in Serbia",
+      "live_url": "https://rslive.ru/en/russians-in-serbia/demographics/",
+      "summaries": [
+        "Added official Ministry of the Interior figures for admissions to Serbian citizenship in 2022–2025, including the number of people, adults, minors, decisions and legal grounds, with an explanation of differences from the migration profiles."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/rusi-u-srbiji/demografija/index.mdx",
+      "title": "Демографија Руса у Србији",
+      "live_url": "https://rslive.ru/sr/rusi-u-srbiji/demografija/",
+      "summaries": [
+        "Додали смо званичне податке МУП-а о пријему у држављанство Србије од 2022. до 2025. године, са бројем лица, пунолетних и малолетних, решења и прегледом правних основа, уз објашњење разлика у односу на миграционе профиле."
       ]
     }
   ]
