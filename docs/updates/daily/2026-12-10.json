@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "hours": 24,
+  "generated_at": "2026-12-10T13:01:00+01:00",
+  "commit_count": 1,
+  "article_count": 1,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/children/index.mdx",
+      "title": "Дети",
+      "live_url": "https://rslive.ru/children/",
+      "summaries": [
+        "Добавили каталог deti.rs для поиска нянь, помощников по дому и детских специалистов в Белграде и Нови-Саде."
+      ]
+    }
+  ]
+}
