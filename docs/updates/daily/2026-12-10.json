@@ -1,9 +1,9 @@
 {
   "date": "2026-12-10",
   "hours": 24,
-  "generated_at": "2026-12-10T15:44:00+01:00",
-  "commit_count": 2,
-  "article_count": 3,
+  "generated_at": "2026-12-10T15:50:00+01:00",
+  "commit_count": 3,
+  "article_count": 6,
   "articles": [
     {
       "repo_path": "src/content/docs/children/index.mdx",
@@ -27,6 +27,30 @@
       "live_url": "https://rslive.ru/sr/rusi-u-srbiji/demografija/",
       "summaries": [
         "Додали смо званичне податке МУП-а о пријему у држављанство Србије од 2022. до 2025. године, са бројем лица, пунолетних и малолетних, решења и прегледом правних основа, уз објашњење разлика у односу на миграционе профиле."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/residence-permits/index.mdx",
+      "title": "Residence permits and immigration status in Serbia",
+      "live_url": "https://rslive.ru/en/residence-permits/",
+      "summaries": [
+        "Added an English guide to Serbian immigration statuses, Russian residence terminology and the rights and practical opportunities associated with short stays, temporary residence, permanent residence and citizenship."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/boravak-stranaca/index.mdx",
+      "title": "Привремени боравак, стално настањење и статус странаца у Србији",
+      "live_url": "https://rslive.ru/sr/boravak-stranaca/",
+      "summaries": [
+        "Додали смо водич на српском о боравишним статусима странаца, руској миграционој терминологији и поређењу права и практичних могућности у зависности од статуса."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/visa/index.mdx",
+      "title": "Визы и документы",
+      "live_url": "https://rslive.ru/move/visa/",
+      "summaries": [
+        "Уточнили сравнительную таблицу краткосрочного пребывания, РВП, ПМЖ и гражданства: условия работы, страхования, банковских услуг, отсутствия в стране и правовой защиты."
       ]
     }
   ]
