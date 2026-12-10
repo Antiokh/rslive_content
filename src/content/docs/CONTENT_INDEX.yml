@@ -1968,13 +1968,13 @@ pages:
   - url: "/en/pig-peter/"
     title: "Pig Peter and the RSLive mascot"
     locale: "en"
-    description: "Where the Pig Peter meme came from, how it became associated with emigration and why the character appears in the RSLive identity."
+    description: "Where the Pig Peter meme came from, how it became associated with emigration and why a pig appears in the RSLive logo."
     tags: ["английский", "маскот", "мем", "эмиграция"]
     aliases: ["Petar Otišić"]
     link_when:
       - "англоязычному читателю нужен контекст маскота RSLive"
       - "нужно объяснить связь Поросёнка Петра с эмиграционным мемом"
-      - "the request is about: Where the Pig Peter meme came from, how it became associated with emigration and why the character appears in the RSLive identity."
+      - "the request is about: Where the Pig Peter meme came from, how it became associated with emigration and why a pig appears in the RSLive logo."
       - "information is needed about “Pig Peter and the RSLive mascot”"
     anchors: []
   - url: "/en/rental-blacklist/"
@@ -4324,13 +4324,13 @@ pages:
   - url: "/sr/prase-petar/"
     title: "Прасе Петар и маскота RSLive"
     locale: "sr"
-    description: "Одакле потиче мем Прасе Петар, како је постао симбол емиграције и зашто је RSLive од њега направио маскоту Петра Отишића."
+    description: "Одакле потиче мем Прасе Петар, како је постао симбол емиграције и зашто је на логотипу RSLive прасе."
     tags: ["сербский", "культура"]
     aliases: ["Поросёнок Пётр на сербском", "Prase Petar", "Petar Otišić"]
     link_when:
       - "сербскому читателю нужно объяснить маскота RSLive"
       - "нужен культурный контекст логотипа RSLive"
-      - "упит је о теми: Одакле потиче мем Прасе Петар, како је постао симбол емиграције и зашто је RSLive од њега направио маскоту Петра Отишића."
+      - "упит је о теми: Одакле потиче мем Прасе Петар, како је постао симбол емиграције и зашто је на логотипу RSLive прасе."
       - "потребне су информације о теми „Прасе Петар и маскота RSLive“"
     anchors: []
   - url: "/sr/prijava-boravista-stranca/"
