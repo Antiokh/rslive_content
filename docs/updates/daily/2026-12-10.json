@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-10T16:10:18+01:00",
   "commit_count": 5,
-  "article_count": 17,
+  "article_count": 22,
   "articles": [
     {
       "repo_path": "src/content/docs/children/index.mdx",
@@ -139,6 +139,46 @@
       "live_url": "https://rslive.ru/sr/mitovi-o-zivotu-u-srbiji/",
       "summaries": [
         "Додали смо српску верзију чланка о распрострањеним тврдњама међу руским досељеницима и подацима о свакодневном животу у Србији."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/prednosti-i-mane-zivota-u-srbiji/index.mdx",
+      "title": "Предности и мане живота у Србији: искуства руских досељеника",
+      "live_url": "https://rslive.ru/sr/prednosti-i-mane-zivota-u-srbiji/",
+      "summaries": [
+        "Додали смо српску верзију прегледа искустава руских досељеника, са интерактивним тестом од 22 питања."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/brak-i-porodicni-dokumenti/index.mdx",
+      "title": "Брак и породични документи у Србији",
+      "live_url": "https://rslive.ru/sr/brak-i-porodicni-dokumenti/",
+      "summaries": [
+        "Додали смо упутство о склапању и упису брака, признавању стране одлуке о разводу, заштити од насиља и Алиментационом фонду."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/ruske-namirnice-i-zamene/index.mdx",
+      "title": "Намирнице на које су Руси навикли: замене и места куповине у Србији",
+      "live_url": "https://rslive.ru/sr/ruske-namirnice-i-zamene/",
+      "summaries": [
+        "Додали смо преглед руских намирница, домаћих замена, продавница и мапу."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/fotografisanje-ljudi/index.mdx",
+      "title": "Фотографисање људи у Србији: закон, деца, друштвене мреже и судска пракса",
+      "live_url": "https://rslive.ru/sr/fotografisanje-ljudi/",
+      "summaries": [
+        "Додали смо објашњење правних правила о снимању и објављивању фотографија, заштити деце и четири примера судске праксе."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/kd2025/index.mdx",
+      "title": "КД 2025: замена шифара делатности у 2027. години",
+      "live_url": "https://rslive.ru/sr/kd2025/",
+      "summaries": [
+        "Додали смо упутство о службеном усклађивању шифара, бесплатној корекцији и провери паушалне основице за 2027. годину."
       ]
     }
   ]
