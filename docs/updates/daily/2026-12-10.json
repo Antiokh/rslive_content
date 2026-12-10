@@ -2,8 +2,8 @@
   "date": "2026-12-10",
   "hours": 24,
   "generated_at": "2026-12-10T16:10:18+01:00",
-  "commit_count": 5,
-  "article_count": 40,
+  "commit_count": 6,
+  "article_count": 42,
   "articles": [
     {
       "repo_path": "src/content/docs/children/index.mdx",
@@ -323,6 +323,22 @@
       "live_url": "https://rslive.ru/en/foreign-diploma-recognition/",
       "summaries": [
         "Added professional recognition procedures, payment details, deadlines and special requirements for health professionals."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/visa/index.mdx",
+      "title": "Визы и документы",
+      "live_url": "https://rslive.ru/move/visa/",
+      "summaries": [
+        "Уточнили условия бесплатного высшего образования для иностранцев: специальные стипендиальные программы и исключения из общего порядка оплаты обучения."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/edu/university/index.mdx",
+      "title": "Высшее образование в Сербии",
+      "live_url": "https://rslive.ru/edu/university/",
+      "summaries": [
+        "Добавили условия российского стипендиального отбора, порядок продления и статистику за 2026 год, а также возможность бюджетного обучения для представителей сербского меньшинства из соседних стран."
       ]
     }
   ]
