@@ -2,8 +2,8 @@
   "date": "2026-12-10",
   "hours": 24,
   "generated_at": "2026-12-10T16:10:18+01:00",
-  "commit_count": 4,
-  "article_count": 11,
+  "commit_count": 5,
+  "article_count": 17,
   "articles": [
     {
       "repo_path": "src/content/docs/children/index.mdx",
@@ -91,6 +91,54 @@
       "live_url": "https://rslive.ru/sr/boravak-stranaca/",
       "summaries": [
         "Додали смо водич на српском о боравишним статусима странаца, руској миграционој терминологији и поређењу права и практичних могућности у зависности од статуса."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/ruska-masljanica/index.mdx",
+      "title": "Руска Масљаница у Београду",
+      "live_url": "https://rslive.ru/sr/ruska-masljanica/",
+      "summaries": [
+        "Додали смо српски превод водича о руском народном фестивалу, програму, месту одржавања и традицији."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/primopredaja-stana/index.mdx",
+      "title": "Примопредаја и враћање изнајмљеног стана",
+      "live_url": "https://rslive.ru/sr/primopredaja-stana/",
+      "summaries": [
+        "Додали смо водич за закуподавце и закупце о уговору, записнику, рачунима, поправкама и депозиту."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/saobracajni-propisi-srbija-rusija/index.mdx",
+      "title": "Саобраћајни прописи Србије и Русије: главне разлике",
+      "live_url": "https://rslive.ru/sr/saobracajni-propisi-srbija-rusija/",
+      "summaries": [
+        "Додали смо упоредни преглед 19 ситуација у саобраћају, са правним изворима и објашњењима."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/jezici-i-prilagodjavanje-u-skoli/index.mdx",
+      "title": "Језици и прилагођавање детета у школи",
+      "live_url": "https://rslive.ru/sr/jezici-i-prilagodjavanje-u-skoli/",
+      "summaries": [
+        "Додали смо водич о језичкој подршци страним ученицима и учењу руског у српским школама."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/radno-pravo-srbije-i-rusije/index.mdx",
+      "title": "Радно право Србије и Русије: главне разлике",
+      "live_url": "https://rslive.ru/sr/radno-pravo-srbije-i-rusije/",
+      "summaries": [
+        "Додали смо упоредни водич о уговору о раду, пробном раду, заради, одморима и роковима заштите."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/mitovi-o-zivotu-u-srbiji/index.mdx",
+      "title": "Митови о животу у Србији: шта је тачно, а шта преувеличано?",
+      "live_url": "https://rslive.ru/sr/mitovi-o-zivotu-u-srbiji/",
+      "summaries": [
+        "Додали смо српску верзију чланка о распрострањеним тврдњама међу руским досељеницима и подацима о свакодневном животу у Србији."
       ]
     }
   ]
