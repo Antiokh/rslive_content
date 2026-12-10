@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-10T16:10:18+01:00",
   "commit_count": 5,
-  "article_count": 22,
+  "article_count": 25,
   "articles": [
     {
       "repo_path": "src/content/docs/children/index.mdx",
@@ -179,6 +179,30 @@
       "live_url": "https://rslive.ru/sr/kd2025/",
       "summaries": [
         "Додали смо упутство о службеном усклађивању шифара, бесплатној корекцији и провери паушалне основице за 2027. годину."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/rusi-u-srbiji/predstavnici/index.mdx",
+      "title": "Званични представници и организације Руса у Србији",
+      "live_url": "https://rslive.ru/sr/rusi-u-srbiji/predstavnici/",
+      "summaries": [
+        "Додали смо преглед институција, представника и контаката руских организација у Србији."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/rusi-u-srbiji/ruska-dijaspora/index.mdx",
+      "title": "„Руска дијаспора у Србији“: документа, чланарина и јавни подаци",
+      "live_url": "https://rslive.ru/sr/rusi-u-srbiji/ruska-dijaspora/",
+      "summaries": [
+        "Додали смо преглед регистрације, чланства, финансијских података, управљања и јавних извора о удружењу."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/priznavanje-stranih-diploma/index.mdx",
+      "title": "Професионално признавање (нострификација) стране дипломе",
+      "live_url": "https://rslive.ru/sr/priznavanje-stranih-diploma/",
+      "summaries": [
+        "Додали смо поступак професионалног признавања страних диплома, уплатницу, рокове и посебне услове за здравствене раднике."
       ]
     }
   ]
