@@ -1987,6 +1987,18 @@ pages:
       - "the request is about: Map: Rental blacklist."
       - "information is needed about “Rental blacklist”"
     anchors: []
+  - url: "/en/residence-permits/"
+    title: "Residence permits and immigration status in Serbia"
+    locale: "en"
+    description: "Temporary residence, permanent residence, single residence and work permit, Russian RVP and VNZh terminology, and a comparison of rights and practical opportunities."
+    keywords: ["temporary residence Serbia", "permanent residence Serbia", "single permit", "RVP", "VNZh", "PMZh", "privremeni boravak", "stalno nastanjenje"]
+    tags: ["английский", "temporary residence Serbia", "permanent residence Serbia", "single permit", "RVP", "VNZh", "PMZh", "privremeni boravak", "stalno nastanjenje"]
+    aliases: ["Serbian residence status", "Russian residence terminology"]
+    link_when:
+      - "the reader needs to distinguish Serbian temporary residence, permanent residence and citizenship"
+      - "the request is about: Temporary residence, permanent residence, single residence and work permit, Russian RVP and VNZh terminology, and a comparison of rights and practical opportunities."
+      - "information is needed about “Residence permits and immigration status in Serbia”"
+    anchors: []
   - url: "/en/russian-business-directory/"
     title: "Directory of Russian-speaking businesses in Serbia"
     locale: "en"
@@ -4233,6 +4245,18 @@ pages:
       - "потребно је објаснити бели картон и домаћину и странцу"
       - "упит је о теми: Како се пријављује боравиште странца у Србији: полиција, еУправа и еТуриста, електронска потврда, папирни бели картон и поновна пријава после новог уласка."
       - "потребне су информације о теми „Бели картон: пријава боравишта странца у Србији“"
+    anchors: []
+  - url: "/sr/boravak-stranaca/"
+    title: "Привремени боравак, стално настањење и статус странаца у Србији"
+    locale: "sr"
+    description: "Разлика између привременог боравка, сталног настањења, јединствене дозволе и држављанства, руска миграциона терминологија и поређење права."
+    keywords: ["привремени боравак", "стално настањење", "јединствена дозвола", "држављанство", "РВП", "ВНЖ", "ПМЖ", "privremeni boravak", "stalno nastanjenje"]
+    tags: ["сербский", "привремени боравак", "стално настањење", "јединствена дозвола", "држављанство", "РВП", "ВНЖ", "ПМЖ", "privremeni boravak", "stalno nastanjenje"]
+    aliases: ["boravak stranaca u Srbiji", "руска миграциона терминологија"]
+    link_when:
+      - "потребно је разликовати привремени боравак, стално настањење и држављанство"
+      - "упит је о теми: Разлика између привременог боравка, сталног настањења, јединствене дозволе и држављанства, руска миграциона терминологија и поређење права."
+      - "потребне су информације о теми „Привремени боравак, стално настањење и статус странаца у Србији“"
     anchors: []
   - url: "/sr/crna-lista-stanova/"
     title: "Црна листа станова"
