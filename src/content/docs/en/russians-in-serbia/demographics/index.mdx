@@ -2,7 +2,7 @@
 title: "Demographics of Russians in Serbia"
 description: "Temporary residence, permanent residence, citizenship and geographic distribution of Russian citizens and residents who identify as Russian in Serbia."
 ogSticker: calculation
-sourceCheckedAt: 2026-08-08
+sourceCheckedAt: 2026-12-10
 live: "https://rslive.ru/en/russians-in-serbia/demographics/"
 linking:
   tags:
@@ -66,12 +66,12 @@ The report states that the displayed 2025 residence data were generated on **25 
 
 ## Acquisition of Serbian citizenship
 
-The annual migration profiles published a separate number for former Russian citizens who acquired Serbian citizenship through 2024:
+The annual migration profiles published a separate number of people admitted to Serbian citizenship whose previous citizenship was that of the Russian Federation through 2024:
 
 <DataChart
   type="bar"
   x="Year"
-  title="Serbian citizenship acquired by former Russian citizens"
+  title="Admission to Serbian citizenship: migration profiles (2011–2024)"
   locale="en-US"
   tableOpen={false}
   series={[{ key: 'Citizenship', format: 'integer' }]}
@@ -94,7 +94,56 @@ The annual migration profiles published a separate number for former Russian cit
   `}
 />
 
-The 2025 Migration Profile does **not** publish Russia as a separate row in the citizenship table; Russia is included in “Other”. A Russia-specific 2025 citizenship number therefore cannot be derived from that report without another official source.[^1][^2]
+The 2025 Migration Profile does **not** publish Russia as a separate row in the citizenship table; Russia is included in “Other”. The chart based on the migration profiles therefore ends in 2024. Separate official figures for 2022–2025 from the Ministry of the Interior are presented below.[^1][^2][^4]
+
+### Official Ministry of the Interior data (2022–2025)
+
+In its response to a request for access to information of public importance, Serbia's Ministry of the Interior (MUP) reported the number of people **whose previous citizenship was that of the Russian Federation** and who were covered by decisions admitting them to Serbian citizenship in 2022–2025. These figures count people covered by admission decisions, not passports issued.[^4]
+
+| Year | People | Adults | Minors | Decisions |
+| --- | ---: | ---: | ---: | ---: |
+| 2022 | 267 | 225 | 42 | 233 |
+| 2023 | 531 | 389 | 142 | 453 |
+| 2024 | 188 | 98 | 90 | 130 |
+| 2025 | 188 | 129 | 59 | 154 |
+| **Total** | **1,174** | **841** | **333** | **970** |
+
+<DataChart
+  type="bar"
+  x="Year"
+  title="Admission to Serbian citizenship: people with previous Russian citizenship — MUP"
+  locale="en-US"
+  sourceLabel="Serbian Ministry of the Interior, response No. 204-2482/26-R of 19 October 2026"
+  sourcePeriod="2022–2025"
+  tableOpen={false}
+  series={[{ key: 'People', format: 'integer' }]}
+  data={`
+    ["Year" "People"]
+    {{2022}{267}}
+    {{2023}{531}}
+    {{2024}{188}}
+    {{2025}{188}}
+  `}
+/>
+
+#### Legal grounds for admission to citizenship
+
+The Ministry also provided a breakdown by grounds under the Serbian Citizenship Act. All figures in this table count **people, not decisions**.[^4]
+
+| Ground | 2022 | 2023 | 2024 | 2025 |
+| --- | ---: | ---: | ---: | ---: |
+| Admission of foreigners (Arts. 14, 17, 19(2) and 20) | 186 | 314 | 84 | 79 |
+| Admission in the state interest of Serbia (Art. 19) | 49 | 90 | 92 | 109 |
+| Membership of the Serbian people (Art. 23(1)) | 28 | 121 | 12 | — |
+| Admission of emigrants (Art. 18) | 3 | 6 | — | — |
+| Reacquisition of citizenship (Art. 34) | 1 | — | — | — |
+| **Total** | **267** | **531** | **188** | **188** |
+
+A dash indicates that the Ministry did not provide a numerical value for that category in the corresponding year.
+
+**Why the figures differ from the chart above.** The migration profiles report 275, 532 and 191 people in 2022, 2023 and 2024 respectively; the Ministry's response gives 267, 531 and 188. The available documents do not explain these differences. The two series are therefore presented separately rather than combined.[^1][^2][^4]
+
+The data do not establish whether these people retained Russian citizenship after admission to Serbian citizenship. The reference to **previous citizenship** should not be interpreted as confirmation that they renounced or lost it.
 
 ## Geographic distribution
 
@@ -132,3 +181,4 @@ A Serbian citizen of Russian ancestry may appear in the census category but not 
 [^1]: [Migration Profile of the Republic of Serbia for 2025, Commissariat for Refugees and Migration](https://kirs.gov.rs/media/uploads/Migracioni%20profil%202025%20_final.pdf), especially tables 6, 10, 12 and 14.
 [^2]: [Migration Profile of the Republic of Serbia for 2024](https://kirs.gov.rs/media/uploads/Migracioni%20profil%20Republike%20Srbije%20za%202024-%20godinu.pdf).
 [^3]: [Statistical Office of the Republic of Serbia — 2022 Census](https://popis2022.stat.gov.rs/).
+[^4]: Ministry of the Interior of the Republic of Serbia (MUP), Police Directorate, Administrative Affairs Directorate, Department for Citizenship, Supervision and Records: official response to a request for access to information of public importance, dated 19 October 2026, No. 204-2482/26-R (03.9.2). Received by email on 4 November 2026. The scanned document has not been published.
