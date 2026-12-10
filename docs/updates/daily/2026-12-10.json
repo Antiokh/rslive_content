@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-10T16:10:18+01:00",
   "commit_count": 5,
-  "article_count": 25,
+  "article_count": 26,
   "articles": [
     {
       "repo_path": "src/content/docs/children/index.mdx",
@@ -203,6 +203,14 @@
       "live_url": "https://rslive.ru/sr/priznavanje-stranih-diploma/",
       "summaries": [
         "Додали смо поступак професионалног признавања страних диплома, уплатницу, рокове и посебне услове за здравствене раднике."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/boravak/volontiranje/russian-diaspora/index.mdx",
+      "title": "«Русская диаспора в Сербии»: документы, взносы и публичные данные",
+      "live_url": "https://rslive.ru/arrival/boravak/volontiranje/russian-diaspora/",
+      "summaries": [
+        "Свернули описание публичного конфликта в раскрывающийся блок, сохранив материалы и источники."
       ]
     }
   ]
