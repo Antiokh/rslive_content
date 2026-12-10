@@ -1,9 +1,9 @@
 {
   "date": "2026-12-10",
   "hours": 24,
-  "generated_at": "2026-12-10T15:50:00+01:00",
-  "commit_count": 3,
-  "article_count": 6,
+  "generated_at": "2026-12-10T16:10:18+01:00",
+  "commit_count": 4,
+  "article_count": 11,
   "articles": [
     {
       "repo_path": "src/content/docs/children/index.mdx",
@@ -30,6 +30,54 @@
       ]
     },
     {
+      "repo_path": "src/content/docs/about/petar/index.mdx",
+      "title": "Петар Отишич (о маскоте)",
+      "live_url": "https://rslive.ru/about/petar/",
+      "summaries": [
+        "Уточнили историю маскота: в легенде проекта Петар Отишич — сын Поросёнка Петра, отдельный персонаж энциклопедии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/pig-peter/index.mdx",
+      "title": "Pig Peter and the RSLive mascot",
+      "live_url": "https://rslive.ru/en/pig-peter/",
+      "summaries": [
+        "Clarified the mascot's fictional backstory: Petar Otišić is Pig Peter's son and a separate character created for the encyclopaedia."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/prase-petar/index.mdx",
+      "title": "Прасе Петар и маскота RSLive",
+      "live_url": "https://rslive.ru/sr/prase-petar/",
+      "summaries": [
+        "Појаснили смо причу о маскоти: Петар Отишић је син Прасета Петра и засебан лик наше енциклопедије."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/about/stickers/index.mdx",
+      "title": "Стикеры RSLive",
+      "live_url": "https://rslive.ru/about/stickers/",
+      "summaries": [
+        "Уточнили связь маскота и героя мема в истории стикерпака."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/about/stickers/index.mdx",
+      "title": "RSLive stickers",
+      "live_url": "https://rslive.ru/en/about/stickers/",
+      "summaries": [
+        "Clarified the relationship between the mascot and the original meme character in the sticker pack's backstory."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/about/stickers/index.mdx",
+      "title": "RSLive стикери",
+      "live_url": "https://rslive.ru/sr/about/stickers/",
+      "summaries": [
+        "Појаснили смо везу маскоте са ликом из мема у причи о настанку стикерпака."
+      ]
+    },
+    {
       "repo_path": "src/content/docs/en/residence-permits/index.mdx",
       "title": "Residence permits and immigration status in Serbia",
       "live_url": "https://rslive.ru/en/residence-permits/",
@@ -43,14 +91,6 @@
       "live_url": "https://rslive.ru/sr/boravak-stranaca/",
       "summaries": [
         "Додали смо водич на српском о боравишним статусима странаца, руској миграционој терминологији и поређењу права и практичних могућности у зависности од статуса."
-      ]
-    },
-    {
-      "repo_path": "src/content/docs/move/visa/index.mdx",
-      "title": "Визы и документы",
-      "live_url": "https://rslive.ru/move/visa/",
-      "summaries": [
-        "Уточнили сравнительную таблицу краткосрочного пребывания, РВП, ПМЖ и гражданства: условия работы, страхования, банковских услуг, отсутствия в стране и правовой защиты."
       ]
     }
   ]
