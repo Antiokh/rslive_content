@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 56,
+  "article_count": 58,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -457,6 +457,22 @@
       "live_url": "https://rslive.ru/arrival/post/domestic/",
       "summaries": [
         "Добавили справочник внутренних курьерских отправлений: сопоставимые тарифы пяти операторов, постаматы, объявленная ценность, наложенный платёж, рекламации и компенсации по закону."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/serbian-food/index.mdx",
+      "title": "Сербская еда: что заказывать и как читать меню",
+      "live_url": "https://rslive.ru/lifestyle/serbian-food/",
+      "summaries": [
+        "Добавили справочник по веганской, вегетарианской и постной еде: маркировка, состав, аллергены, магазины и полезные фразы."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/shops/index.mdx",
+      "title": "Покупка товаров первой необходимости",
+      "live_url": "https://rslive.ru/arrival/shops/",
+      "summaries": [
+        "Добавили Fix Price: ассортимент, поиск магазинов и условия доставки через Glovo."
       ]
     }
   ]
