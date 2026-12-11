@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 44,
+  "article_count": 45,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -359,6 +359,14 @@
       "live_url": "https://rslive.ru/adaptation/ebs_jmbg_pib/",
       "summaries": [
         "Пояснили смену регистрационного кода EBS с 66 на 06 при получении постоянного проживания и необходимость связать записи в разных реестрах."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/cef/index.mdx",
+      "title": "ЭЦП, картицы, читач, челик",
+      "live_url": "https://rslive.ru/adaptation/cef/",
+      "summaries": [
+        "Уточнили чтение и печать данных биометрических карт иностранцев, актуальные версии Čelik и Baš Čelik, поддержку ОС, ограничения электронных сертификатов и опубликованные услуги копирниц."
       ]
     }
   ]
