@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 31,
+  "article_count": 33,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -255,6 +255,22 @@
       "live_url": "https://rslive.ru/gov/law/phishing/",
       "summaries": [
         "Создали инструкцию по распознаванию фишинга, проверке счетов, блокировке карты, восстановлению доступа и обращениям в банк, CERT и полицию."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/visarun/index.mdx",
+      "title": "Визаран",
+      "live_url": "https://rslive.ru/arrival/visarun/",
+      "summaries": [
+        "Добавили проверку КПП по гражданству, типу транспорта, очередям и сведениям обеих сторон; разъяснили ограничения на венгерской и боснийской границах."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/travel/index.mdx",
+      "title": "Как добраться до Сербии",
+      "live_url": "https://rslive.ru/move/travel/",
+      "summaries": [
+        "Добавили ссылки на карту и камеры AMSS, порядок проверки допуска на КПП перед автомобильной поездкой."
       ]
     }
   ]
