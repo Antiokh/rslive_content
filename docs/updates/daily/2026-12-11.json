@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 66,
+  "article_count": 67,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -541,6 +541,14 @@
       "live_url": "https://rslive.ru/lifestyle/travel/fortresses/",
       "summaries": [
         "Добавили крепость Ужице с зимним графиком, условиями посещения и картой; уточнили ночное закрытие части Верхнего города Белградской крепости."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/belgrade-viewpoints/index.mdx",
+      "title": "Панорамы Белграда: смотровые площадки и Авала",
+      "live_url": "https://rslive.ru/lifestyle/travel/belgrade-viewpoints/",
+      "summaries": [
+        "Добавили обзор панорам Белграда и Авалы: открытые точки, террасы, цены и часы башен, транспорт и карты."
       ]
     }
   ]
