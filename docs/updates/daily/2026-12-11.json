@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 63,
+  "article_count": 65,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -517,6 +517,22 @@
       "live_url": "https://rslive.ru/lifestyle/ecology/pollen/",
       "summaries": [
         "Добавили календарь пыльцы, мониторинг SEPA, меры уменьшения контакта с аллергенами и порядок сообщения о зарослях амброзии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/outdoor-rules/index.mdx",
+      "title": "Отдых на природе: костры, палатки, кемпинг и сбор грибов",
+      "live_url": "https://rslive.ru/lifestyle/travel/outdoor-rules/",
+      "summaries": [
+        "Добавили правила костров, кемпинга и сбора грибов, порядок проверки территории и ссылки на управляющих и кемпинги."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/ecology/recycling/index.mdx",
+      "title": "Сортировка и переработка отходов",
+      "live_url": "https://rslive.ru/lifestyle/ecology/recycling/",
+      "summaries": [
+        "Разъяснили различие между возвратной тарой, рекломатами и планируемой депозитной системой одноразовой упаковки."
       ]
     }
   ]
