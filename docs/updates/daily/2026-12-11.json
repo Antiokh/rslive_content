@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 71,
+  "article_count": 72,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -572,7 +572,8 @@
       "title": "Путешествия по Сербии",
       "live_url": "https://rslive.ru/lifestyle/travel/",
       "summaries": [
-        "Добавили маршрут Вратны и Неготина в подборку региональных поездок."
+        "Добавили маршрут Вратны и Неготина в подборку региональных поездок.",
+        "Добавили сезонное направление поездок по лавандовым полям."
       ]
     },
     {
@@ -581,6 +582,14 @@
       "live_url": "https://rslive.ru/lifestyle/travel/wine-regions/",
       "summaries": [
         "Связали винные погреба Неготинской-Краины с природным маршрутом Вратны."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/lavender-fields/index.mdx",
+      "title": "Лавандовые поля Сербии: сезон, посещение и фотосессии",
+      "live_url": "https://rslive.ru/lifestyle/travel/lavender-fields/",
+      "summaries": [
+        "Добавили сезонный справочник по лавандовым полям: где согласовать посещение, как проверить цветение, добраться и подготовиться к сбору или фотосессии."
       ]
     }
   ]
