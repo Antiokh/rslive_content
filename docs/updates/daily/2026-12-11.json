@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 42,
+  "article_count": 44,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -343,6 +343,22 @@
       "live_url": "https://rslive.ru/arrival/nostrifikacija/translator/",
       "summaries": [
         "Разъяснили различие обычного и судебного перевода, требования к гражданству, образованию, опыту и порядок назначения через конкурс Минюста."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/stalni/index.mdx",
+      "title": "Постоянное проживание",
+      "live_url": "https://rslive.ru/integration/stalni/",
+      "summaries": [
+        "Добавили чек-лист обновления EBS после ПМЖ: работа, страховка, APR, налоговая, банк, электронные сервисы, недвижимость, транспорт и договоры, с разграничением сроков и ручных проверок."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/ebs_jmbg_pib/index.mdx",
+      "title": "JMBG, EBS и PIB",
+      "live_url": "https://rslive.ru/adaptation/ebs_jmbg_pib/",
+      "summaries": [
+        "Пояснили смену регистрационного кода EBS с 66 на 06 при получении постоянного проживания и необходимость связать записи в разных реестрах."
       ]
     }
   ]
