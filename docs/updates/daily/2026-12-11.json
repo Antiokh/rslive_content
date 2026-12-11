@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 39,
+  "article_count": 40,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -319,6 +319,14 @@
       "live_url": "https://rslive.ru/map/prevodioci/",
       "summaries": [
         "Актуализировали нормативное вознаграждение судебных переводчиков с 23 мая 2026 года: 1 500 RSD за авторскую страницу по всем четырём категориям письменного перевода и 3 000 RSD за начатый час устного перевода; пояснили отличие от окончательной цены частного заказа."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/lawyer/professional-admission/index.mdx",
+      "title": "Работа юристом и адвокатом в Сербии",
+      "live_url": "https://rslive.ru/gov/lawyer/professional-admission/",
+      "summaries": [
+        "Создали инструкцию для иностранных юристов и адвокатов: корпоративная работа, реестры A/B, условия допуска, стаж и экзамены по новым правилам 2026 года."
       ]
     }
   ]
