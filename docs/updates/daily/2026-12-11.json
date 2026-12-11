@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 49,
+  "article_count": 50,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -401,6 +401,14 @@
       "live_url": "https://rslive.ru/gov/taxes/",
       "summaries": [
         "Добавили ePlati в навигацию по государственным платежам и разграничили оплату пошлин и налоговый учёт."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/ombudsman/index.mdx",
+      "title": "Защитник граждан: жалоба на государственный орган",
+      "live_url": "https://rslive.ru/gov/ombudsman/",
+      "summaries": [
+        "Разграничили портал Ko si bre ti, жалобы омбудсману, сообщения о преступлении, обращения в антикоррупционное агентство и защиту информаторов; пояснили ограничения анонимности."
       ]
     }
   ]
