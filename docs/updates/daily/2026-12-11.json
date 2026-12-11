@@ -2,8 +2,8 @@
   "date": "2026-12-11",
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
-  "commit_count": 4,
-  "article_count": 5,
+  "commit_count": 5,
+  "article_count": 7,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -43,6 +43,22 @@
       "live_url": "https://rslive.ru/move/visa/other-countries/",
       "summaries": [
         "Добавили условия и этапы подачи на японскую визу из Сербии, требования к действующему ВНЖ, сроки, удержание паспорта и порядок проверки документов и сборов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/med/hiv-sti-testing/index.mdx",
+      "title": "Тестирование на ВИЧ и ИППП",
+      "live_url": "https://rslive.ru/med/hiv-sti-testing/",
+      "summaries": [
+        "Добавили кабинеты бесплатного тестирования, условия для иностранцев, перечень анализов, получение результата и срочную маршрутизацию по PEP."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/med/index.mdx",
+      "title": "Медицина и экстренная помощь",
+      "live_url": "https://rslive.ru/med/",
+      "summaries": [
+        "Добавили переход к инструкции о тестировании на ВИЧ и ИППП."
       ]
     }
   ]
