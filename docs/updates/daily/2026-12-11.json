@@ -2,8 +2,8 @@
   "date": "2026-12-11",
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
-  "commit_count": 7,
-  "article_count": 10,
+  "commit_count": 8,
+  "article_count": 11,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -83,7 +83,16 @@
       "title": "Финансовые вопросы",
       "live_url": "https://rslive.ru/move/finance/",
       "summaries": [
-        "Уточнили прекращение переводов KoronaPay в Сербию, статус PostCash и ограничения подтверждения других каналов; убрали неподтверждённые текущие лимиты C2C."
+        "Уточнили прекращение переводов KoronaPay в Сербию, статус PostCash и ограничения подтверждения других каналов; убрали неподтверждённые текущие лимиты C2C.",
+        "Добавили сопоставление комиссий SCT четырёх банков для физлиц и двух тарифов бизнеса, расчёты для трёх сумм и оговорки о SCT Inst, нерезидентах и фактической доступности."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/bank/raiffeisen/index.mdx",
+      "title": "Raiffeisen Banka",
+      "live_url": "https://rslive.ru/arrival/bank/raiffeisen/",
+      "summaries": [
+        "Сверили тариф Standard от 14.07.2026 для входящих и исходящих SCT; добавили ссылку на сравнение банков."
       ]
     }
   ]
