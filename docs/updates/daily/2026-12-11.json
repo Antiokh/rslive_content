@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 59,
+  "article_count": 60,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -481,6 +481,14 @@
       "live_url": "https://rslive.ru/drive/cost-of-ownership/",
       "summaries": [
         "Добавили расчёт годового бюджета автомобиля: регистрация, налог, страхование, топливо, парковка, обслуживание и полная стоимость владения с примерами."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/drive/toll-roads/index.mdx",
+      "title": "Платные дороги Сербии и соседних стран: TAG и Toll4All",
+      "live_url": "https://rslive.ru/drive/toll-roads/",
+      "summaries": [
+        "Добавили инструкцию по оплате автомагистралей, категориям автомобилей, покупке и активации TAG, совместимости Toll4All и действиям при неоплате."
       ]
     }
   ]
