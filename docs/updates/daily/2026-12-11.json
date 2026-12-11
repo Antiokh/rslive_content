@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 47,
+  "article_count": 48,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -384,6 +384,14 @@
       "live_url": "https://rslive.ru/adaptation/russians/registration-account/",
       "summaries": [
         "Создали инструкцию по снятию с регистрации по приказу МВД № 553, уведомлению о длительном выезде, воинскому учёту постоянно проживающих за рубежом и обжалованию отказов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/prevoz/index.mdx",
+      "title": "Общественный транспорт в Белграде и Нови-Саде",
+      "live_url": "https://rslive.ru/arrival/prevoz/",
+      "summaries": [
+        "Добавили порядок жалоб на городской транспорт Белграда: официальный 11011, общественная платформа Zajedno na putu, данные для обращения, пример на сербском и контроль кондиционирования."
       ]
     }
   ]
