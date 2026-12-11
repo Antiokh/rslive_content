@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 65,
+  "article_count": 66,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -533,6 +533,14 @@
       "live_url": "https://rslive.ru/lifestyle/ecology/recycling/",
       "summaries": [
         "Разъяснили различие между возвратной тарой, рекломатами и планируемой депозитной системой одноразовой упаковки."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/fortresses/index.mdx",
+      "title": "Крепости Сербии: куда ехать и с чем совмещать",
+      "live_url": "https://rslive.ru/lifestyle/travel/fortresses/",
+      "summaries": [
+        "Добавили крепость Ужице с зимним графиком, условиями посещения и картой; уточнили ночное закрытие части Верхнего города Белградской крепости."
       ]
     }
   ]
