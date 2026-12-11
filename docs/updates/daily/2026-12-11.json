@@ -2,8 +2,8 @@
   "date": "2026-12-11",
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
-  "commit_count": 2,
-  "article_count": 3,
+  "commit_count": 3,
+  "article_count": 4,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -27,6 +27,14 @@
       "live_url": "https://rslive.ru/gov/law/drones/",
       "summaries": [
         "Добавили инструкцию по ввозу и полётам дронов, разрешениям для иностранного аппарата и аэросъёмки, переходу на новый режим в 2027 году."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/drive/register_auto/index.mdx",
+      "title": "Регистрация автомобиля",
+      "live_url": "https://rslive.ru/drive/register_auto/",
+      "summaries": [
+        "Объяснили переход на цифровой техосмотр CISTEP, условный статус запуска и правила повторного осмотра в течение семи рабочих дней."
       ]
     }
   ]
