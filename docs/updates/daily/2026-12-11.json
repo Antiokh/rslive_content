@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 19,
+  "article_count": 23,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -157,6 +157,38 @@
       "live_url": "https://rslive.ru/integration/euprava/",
       "summaries": [
         "Объяснили получение счетов и уведомлений через ePoštar в eSanduče и отличие получения от договорной отправки."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/register/index.mdx",
+      "title": "Регистрация бизнеса в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/register/",
+      "summaries": [
+        "Уточнили переход APR на вход через eID с 15 мая 2026 года и отдельные требования к электронной подписи."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/eid/index.mdx",
+      "title": "Портал eID",
+      "live_url": "https://rslive.ru/adaptation/eid/",
+      "summaries": [
+        "Объяснили вход в электронные сервисы APR через eID и отличие авторизации от подписания заявки."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/taxes/eporezi/index.mdx",
+      "title": "Портал ePorezi",
+      "live_url": "https://rslive.ru/gov/taxes/eporezi/",
+      "summaries": [
+        "Добавили подробный порядок выдачи и отзыва полномочий бухгалтеру онлайн и через PEP, выбор объёма доступа и проверку идентификаторов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/accounting/index.mdx",
+      "title": "Как выбрать и сменить бухгалтера в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/accounting/",
+      "summaries": [
+        "Разъяснили выдачу персонального доступа сотрудникам бухгалтерской компании и его отзыв при смене исполнителя."
       ]
     }
   ]
