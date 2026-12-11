@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 48,
+  "article_count": 49,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -158,7 +158,8 @@
       "title": "Портал eUprava (сербские Госуслуги)",
       "live_url": "https://rslive.ru/integration/euprava/",
       "summaries": [
-        "Объяснили получение счетов и уведомлений через ePoštar в eSanduče и отличие получения от договорной отправки."
+        "Объяснили получение счетов и уведомлений через ePoštar в eSanduče и отличие получения от договорной отправки.",
+        "Добавили порядок оплаты через ePlati, электронное подтверждение платежа и запланированную автоматизацию через JENP с 1 января 2027 года."
       ]
     },
     {
@@ -392,6 +393,14 @@
       "live_url": "https://rslive.ru/arrival/prevoz/",
       "summaries": [
         "Добавили порядок жалоб на городской транспорт Белграда: официальный 11011, общественная платформа Zajedno na putu, данные для обращения, пример на сербском и контроль кондиционирования."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/taxes/index.mdx",
+      "title": "Налоги и пошлины",
+      "live_url": "https://rslive.ru/gov/taxes/",
+      "summaries": [
+        "Добавили ePlati в навигацию по государственным платежам и разграничили оплату пошлин и налоговый учёт."
       ]
     }
   ]
