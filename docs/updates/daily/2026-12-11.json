@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 16,
+  "article_count": 17,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -133,6 +133,14 @@
       "live_url": "https://rslive.ru/sr/prijava-boravista-stranca/",
       "summaries": [
         "Појаснили смо пријаву госта када домаћин има привремени боравак или стално настањење и поступак ако адреса није понуђена."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/taxes/borovak/index.mdx",
+      "title": "Госпошлины за РВП",
+      "live_url": "https://rslive.ru/gov/taxes/borovak/",
+      "summaries": [
+        "Добавили порядок возврата ошибочно уплаченной пошлины через JUM, рекламации, основания возврата, документы и различие между нормативными сроками и местной практикой."
       ]
     }
   ]
