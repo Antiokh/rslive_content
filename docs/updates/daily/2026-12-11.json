@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 27,
+  "article_count": 31,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -148,7 +148,8 @@
       "title": "Почта, международные посылки и таможня",
       "live_url": "https://rslive.ru/arrival/post/",
       "summaries": [
-        "Добавили ePoštar: электронную корреспонденцию, условия отправки и получения, доказательства доставки и меры против фишинга."
+        "Добавили ePoštar: электронную корреспонденцию, условия отправки и получения, доказательства доставки и меры против фишинга.",
+        "Связали почтовые мошеннические сообщения с общей инструкцией по фишингу."
       ]
     },
     {
@@ -220,7 +221,40 @@
       "title": "Здравоохранение и медицинское страхование в Сербии",
       "live_url": "https://rslive.ru/arrival/zdravlje/",
       "summaries": [
-        "Разъяснили покрытие рецептов и различие доплат по спискам A и A1."
+        "Разъяснили покрытие рецептов и различие доплат по спискам A и A1.",
+        "Добавили предупреждение о поддельных сообщениях о продлении карты RFZO."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/bank/index.mdx",
+      "title": "Банки и финансы",
+      "live_url": "https://rslive.ru/arrival/bank/",
+      "summaries": [
+        "Добавили ссылку на порядок действий при фишинге и компрометации карты."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/housing/electricity/index.mdx",
+      "title": "Электроэнергия: тарифы, зоны и счётчик",
+      "live_url": "https://rslive.ru/move/housing/electricity/",
+      "summaries": [
+        "Добавили проверку подозрительного счёта и долга EPS через официальный сервис."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/index.mdx",
+      "title": "Законы Республики Сербия",
+      "live_url": "https://rslive.ru/gov/law/",
+      "summaries": [
+        "Добавили ссылку на инструкцию по интернет-мошенничеству."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/phishing/index.mdx",
+      "title": "Фишинг и интернет-мошенничество в Сербии",
+      "live_url": "https://rslive.ru/gov/law/phishing/",
+      "summaries": [
+        "Создали инструкцию по распознаванию фишинга, проверке счетов, блокировке карты, восстановлению доступа и обращениям в банк, CERT и полицию."
       ]
     }
   ]
