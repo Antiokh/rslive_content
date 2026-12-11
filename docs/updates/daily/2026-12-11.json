@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 35,
+  "article_count": 36,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -287,6 +287,14 @@
       "live_url": "https://rslive.ru/drive/parking/",
       "summaries": [
         "Добавили правила парковки Ниша: зоны, SMS, часы оплаты, жилые секторы и условия льготных карт; пояснили различия с Белградом и Нови-Садом."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/prevoz/railway/index.mdx",
+      "title": "Поезда в Сербии: билеты, классы и направления",
+      "live_url": "https://rslive.ru/arrival/prevoz/railway/",
+      "summaries": [
+        "Добавили порядок возврата железнодорожных билетов: отмена рейса, добровольный отказ, частичное использование, резервации, международные билеты и способы подачи заявления."
       ]
     }
   ]
