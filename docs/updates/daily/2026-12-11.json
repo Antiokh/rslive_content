@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 67,
+  "article_count": 68,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -549,6 +549,14 @@
       "live_url": "https://rslive.ru/lifestyle/travel/belgrade-viewpoints/",
       "summaries": [
         "Добавили обзор панорам Белграда и Авалы: открытые точки, террасы, цены и часы башен, транспорт и карты."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/culture/belgrade-neighborhoods/index.mdx",
+      "title": "Архитектура Белграда: четыре прогулки по районам",
+      "live_url": "https://rslive.ru/lifestyle/culture/belgrade-neighborhoods/",
+      "summaries": [
+        "Добавили маршруты по муралам Савамалы, Дорчола и отдельным районам, а также условия посещения Королевского и Белого дворцов на Дединье."
       ]
     }
   ]
