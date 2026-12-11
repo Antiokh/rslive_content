@@ -2,8 +2,8 @@
   "date": "2026-12-11",
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
-  "commit_count": 1,
-  "article_count": 2,
+  "commit_count": 2,
+  "article_count": 3,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -19,6 +19,14 @@
       "live_url": "https://rslive.ru/move/pdd/",
       "summaries": [
         "Уточнили необходимость наклейки для электросамокатов и различие между лёгким электротранспортом и мопедами; добавили переход к подробной инструкции."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/drones/index.mdx",
+      "title": "Дроны в Сербии: разрешения, ввоз и правила полётов",
+      "live_url": "https://rslive.ru/gov/law/drones/",
+      "summaries": [
+        "Добавили инструкцию по ввозу и полётам дронов, разрешениям для иностранного аппарата и аэросъёмки, переходу на новый режим в 2027 году."
       ]
     }
   ]
