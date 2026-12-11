@@ -2,8 +2,8 @@
   "date": "2026-12-11",
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
-  "commit_count": 3,
-  "article_count": 4,
+  "commit_count": 4,
+  "article_count": 5,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -35,6 +35,14 @@
       "live_url": "https://rslive.ru/drive/register_auto/",
       "summaries": [
         "Объяснили переход на цифровой техосмотр CISTEP, условный статус запуска и правила повторного осмотра в течение семи рабочих дней."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/visa/other-countries/index.mdx",
+      "title": "Визы других стран из Сербии",
+      "live_url": "https://rslive.ru/move/visa/other-countries/",
+      "summaries": [
+        "Добавили условия и этапы подачи на японскую визу из Сербии, требования к действующему ВНЖ, сроки, удержание паспорта и порядок проверки документов и сборов."
       ]
     }
   ]
