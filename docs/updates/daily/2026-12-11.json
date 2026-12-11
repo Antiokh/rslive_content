@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 82,
+  "article_count": 83,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -676,6 +676,14 @@
       "live_url": "https://rslive.ru/move/housing/where-to-live/",
       "summaries": [
         "Добавили сравнительный справочник по городам, районам Белграда и сёлам: население, зарплаты, цены сделок, транспорт, инфраструктура и матрица выбора места проживания."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/fun/gyms/index.mdx",
+      "title": "Тренажёрные залы Белграда и FitPass",
+      "live_url": "https://rslive.ru/lifestyle/fun/gyms/",
+      "summaries": [
+        "Добавили сравнение девяти фитнес-клубов Белграда и инструкцию по FitPass: тарифы, лимиты, доплаты, студенческие и корпоративные подписки, условия договора."
       ]
     }
   ]
