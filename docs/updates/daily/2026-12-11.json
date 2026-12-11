@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 12,
+  "article_count": 16,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -101,6 +101,38 @@
       "live_url": "https://rslive.ru/gov/law/police/",
       "summaries": [
         "Объяснили основания проверки личности, досмотра, обыска, изъятия телефона и разных видов задержания; добавили сроки обжалования и порядок обращения к защитнику."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/prijavastranca/index.mdx",
+      "title": "Регистрация иностранца через eUprava",
+      "live_url": "https://rslive.ru/integration/prijavastranca/",
+      "summaries": [
+        "Разграничили обязанность принимающего лица и техническую доступность электронной регистрации для иностранцев с РВП и ПМЖ; добавили датированный опыт и порядок действий при недоступном адресе."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/beli-karton/index.mdx",
+      "title": "Белый картон: регистрация иностранца в Сербии",
+      "live_url": "https://rslive.ru/arrival/beli-karton/",
+      "summaries": [
+        "Уточнили, что принимающим лицом может быть не только собственник или гражданин Сербии, и как проверить возможность электронной регистрации гостя."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/foreigner-residence-registration/index.mdx",
+      "title": "How to register a foreigner's stay through eUprava",
+      "live_url": "https://rslive.ru/en/foreigner-residence-registration/",
+      "summaries": [
+        "Clarified registration for foreign hosts with temporary or permanent residence and the alternative procedure if the correct address is unavailable."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/prijava-boravista-stranca/index.mdx",
+      "title": "Како пријавити боравиште странца преко еУправе",
+      "live_url": "https://rslive.ru/sr/prijava-boravista-stranca/",
+      "summaries": [
+        "Појаснили смо пријаву госта када домаћин има привремени боравак или стално настањење и поступак ако адреса није понуђена."
       ]
     }
   ]
