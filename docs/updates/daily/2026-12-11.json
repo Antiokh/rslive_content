@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 61,
+  "article_count": 63,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -501,6 +501,22 @@
       "live_url": "https://rslive.ru/arrival/business/business-trips/",
       "summaries": [
         "Добавили корпоративное такси Yandex Go: подключение юридических лиц, лимиты поездок, отчётные документы и налоговый учёт."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/ecology/air-quality/index.mdx",
+      "title": "Качество воздуха и экологический мониторинг Сербии",
+      "live_url": "https://rslive.ru/lifestyle/ecology/air-quality/",
+      "summaries": [
+        "Добавили инструкцию по мониторингу воздуха, нормативам Сербии и ВОЗ, данным SEPA за 2025 год и экологическим картам."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/ecology/pollen/index.mdx",
+      "title": "Пыльца, амброзия и сезонная аллергия в Сербии",
+      "live_url": "https://rslive.ru/lifestyle/ecology/pollen/",
+      "summaries": [
+        "Добавили календарь пыльцы, мониторинг SEPA, меры уменьшения контакта с аллергенами и порядок сообщения о зарослях амброзии."
       ]
     }
   ]
