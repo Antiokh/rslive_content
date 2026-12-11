@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 76,
+  "article_count": 77,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -624,6 +624,14 @@
       "live_url": "https://rslive.ru/lifestyle/travel/banje/",
       "summaries": [
         "Добавили термальные комплексы для самостоятельного посещения и сведения об открытии второй очереди Panonske Terme."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/ovcar-kablar-cacak/index.mdx",
+      "title": "Овчарско-Кабларское ущелье и Чачак",
+      "live_url": "https://rslive.ru/lifestyle/travel/ovcar-kablar-cacak/",
+      "summaries": [
+        "Добавили Kablar Skywalk: сезонное закрытие с 31.10.2026, исторические тарифы и отдельное предупреждение PSS о тропе Sveti Sava."
       ]
     }
   ]
