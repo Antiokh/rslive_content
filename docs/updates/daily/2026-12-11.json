@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 68,
+  "article_count": 71,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -557,6 +557,30 @@
       "live_url": "https://rslive.ru/lifestyle/culture/belgrade-neighborhoods/",
       "summaries": [
         "Добавили маршруты по муралам Савамалы, Дорчола и отдельным районам, а также условия посещения Королевского и Белого дворцов на Дединье."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/vratna-negotin/index.mdx",
+      "title": "Вратна и Неготин: каменные арки, монастырь и винные сёла",
+      "live_url": "https://rslive.ru/lifestyle/travel/vratna-negotin/",
+      "summaries": [
+        "Добавили путеводитель по трём каменным аркам Вратны: карта начала маршрута, официальные тропы, монастырь, правила доступа и варианты поездки по Неготинскому краю."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/index.mdx",
+      "title": "Путешествия по Сербии",
+      "live_url": "https://rslive.ru/lifestyle/travel/",
+      "summaries": [
+        "Добавили маршрут Вратны и Неготина в подборку региональных поездок."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/wine-regions/index.mdx",
+      "title": "Винные регионы Сербии",
+      "live_url": "https://rslive.ru/lifestyle/travel/wine-regions/",
+      "summaries": [
+        "Связали винные погреба Неготинской-Краины с природным маршрутом Вратны."
       ]
     }
   ]
