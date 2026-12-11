@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 81,
+  "article_count": 82,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -668,6 +668,14 @@
       "live_url": "https://rslive.ru/lifestyle/travel/danube-viminacium/",
       "summaries": [
         "Добавили двух-трёхдневный маршрут по Дунаю: Виминациум, Голубац, Лепенски-Вир и условия посещения Джердапа."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/housing/where-to-live/index.mdx",
+      "title": "Где жить в Сербии: города, районы Белграда и сёла",
+      "live_url": "https://rslive.ru/move/housing/where-to-live/",
+      "summaries": [
+        "Добавили сравнительный справочник по городам, районам Белграда и сёлам: население, зарплаты, цены сделок, транспорт, инфраструктура и матрица выбора места проживания."
       ]
     }
   ]
