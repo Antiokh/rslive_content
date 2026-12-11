@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 17,
+  "article_count": 19,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -141,6 +141,22 @@
       "live_url": "https://rslive.ru/gov/taxes/borovak/",
       "summaries": [
         "Добавили порядок возврата ошибочно уплаченной пошлины через JUM, рекламации, основания возврата, документы и различие между нормативными сроками и местной практикой."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/post/index.mdx",
+      "title": "Почта, международные посылки и таможня",
+      "live_url": "https://rslive.ru/arrival/post/",
+      "summaries": [
+        "Добавили ePoštar: электронную корреспонденцию, условия отправки и получения, доказательства доставки и меры против фишинга."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/euprava/index.mdx",
+      "title": "Портал eUprava (сербские Госуслуги)",
+      "live_url": "https://rslive.ru/integration/euprava/",
+      "summaries": [
+        "Объяснили получение счетов и уведомлений через ePoštar в eSanduče и отличие получения от договорной отправки."
       ]
     }
   ]
