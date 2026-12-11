@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 38,
+  "article_count": 39,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -311,6 +311,14 @@
       "live_url": "https://rslive.ru/adaptation/russians/russian-signature/",
       "summaries": [
         "Создали инструкцию по получению российской УКЭП через Госключ, различию личной и бизнес-подписи и проверке доступности эксперимента «Карта Родина» в Сербии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/map/prevodioci/index.mdx",
+      "title": "Судебные переводчики",
+      "live_url": "https://rslive.ru/map/prevodioci/",
+      "summaries": [
+        "Актуализировали нормативное вознаграждение судебных переводчиков с 23 мая 2026 года: 1 500 RSD за авторскую страницу по всем четырём категориям письменного перевода и 3 000 RSD за начатый час устного перевода; пояснили отличие от окончательной цены частного заказа."
       ]
     }
   ]
