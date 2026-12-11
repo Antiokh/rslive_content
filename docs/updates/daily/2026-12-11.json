@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 33,
+  "article_count": 34,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -271,6 +271,14 @@
       "live_url": "https://rslive.ru/move/travel/",
       "summaries": [
         "Добавили ссылки на карту и камеры AMSS, порядок проверки допуска на КПП перед автомобильной поездкой."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/pets/index.mdx",
+      "title": "Переезд и поездки с домашними животными",
+      "live_url": "https://rslive.ru/move/pets/",
+      "summaries": [
+        "Разъяснили неопределённость требований к титру антител при ввозе питомцев из России, сроки анализа и порядок проверки перед поездкой."
       ]
     }
   ]
