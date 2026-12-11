@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 37,
+  "article_count": 38,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -303,6 +303,14 @@
       "live_url": "https://rslive.ru/integration/passport/",
       "summaries": [
         "Разъяснили консульский сбор за выход из гражданства РФ с августа 2026 года, различие с российской госпошлиной, документы и ограничения процедуры."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/russian-signature/index.mdx",
+      "title": "Российская электронная подпись из Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/russian-signature/",
+      "summaries": [
+        "Создали инструкцию по получению российской УКЭП через Госключ, различию личной и бизнес-подписи и проверке доступности эксперимента «Карта Родина» в Сербии."
       ]
     }
   ]
