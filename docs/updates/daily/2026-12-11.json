@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 51,
+  "article_count": 52,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -417,6 +417,14 @@
       "live_url": "https://rslive.ru/arrival/boravak/volontiranje/expo-2027/",
       "summaries": [
         "Добавили инструкцию по Expo Playmakers: актуальный набор иностранцев, требования, регистрация, этапы отбора, заявленные льготы и условия миграционного оформления."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/housing/heating/belgrade/index.mdx",
+      "title": "Центральное отопление Белграда: тарифы и расчёт по потреблению",
+      "live_url": "https://rslive.ru/move/housing/heating/belgrade/",
+      "summaries": [
+        "Добавили отдельную инструкцию по центральному отоплению Белграда: утверждённые тарифы, расчёт по площади и потреблению, годовое сравнение, распределение энергии, переходные начисления и официальный калькулятор."
       ]
     }
   ]
