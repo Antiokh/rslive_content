@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 55,
+  "article_count": 56,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -449,6 +449,14 @@
       "live_url": "https://rslive.ru/arrival/shops/apps/",
       "summaries": [
         "Собрали навигационный каталог бытовых сервисов, коммунальных и государственных приложений, отдельно объяснили различие двух eSanduče."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/post/domestic/index.mdx",
+      "title": "Курьерская доставка и посылки внутри Сербии",
+      "live_url": "https://rslive.ru/arrival/post/domestic/",
+      "summaries": [
+        "Добавили справочник внутренних курьерских отправлений: сопоставимые тарифы пяти операторов, постаматы, объявленная ценность, наложенный платёж, рекламации и компенсации по закону."
       ]
     }
   ]
