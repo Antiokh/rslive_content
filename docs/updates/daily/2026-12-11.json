@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 72,
+  "article_count": 74,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -573,7 +573,8 @@
       "live_url": "https://rslive.ru/lifestyle/travel/",
       "summaries": [
         "Добавили маршрут Вратны и Неготина в подборку региональных поездок.",
-        "Добавили сезонное направление поездок по лавандовым полям."
+        "Добавили сезонное направление поездок по лавандовым полям.",
+        "Добавили тематические справочники о купании и активном отдыхе."
       ]
     },
     {
@@ -590,6 +591,22 @@
       "live_url": "https://rslive.ru/lifestyle/travel/lavender-fields/",
       "summaries": [
         "Добавили сезонный справочник по лавандовым полям: где согласовать посещение, как проверить цветение, добраться и подготовиться к сбору или фотосессии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/swimming/index.mdx",
+      "title": "Где купаться в Сербии: пляжи, озёра и качество воды",
+      "live_url": "https://rslive.ru/lifestyle/travel/swimming/",
+      "summaries": [
+        "Добавили справочник по пляжам и водоёмам: условия купания, запреты, контроль качества воды и правила безопасности."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/active-recreation/index.mdx",
+      "title": "Активный отдых в Сербии: рафтинг, полёты, скалолазание и другие виды спорта",
+      "live_url": "https://rslive.ru/lifestyle/travel/active-recreation/",
+      "summaries": [
+        "Добавили руководство по активному отдыху: как проверить организатора, квалификацию, разрешения, страховку и ограничения для разных видов спорта."
       ]
     }
   ]
