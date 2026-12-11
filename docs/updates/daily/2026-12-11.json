@@ -3,7 +3,7 @@
   "hours": 24,
   "generated_at": "2026-12-11T13:38:56+01:00",
   "commit_count": 1,
-  "article_count": 23,
+  "article_count": 25,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
@@ -189,6 +189,22 @@
       "live_url": "https://rslive.ru/arrival/business/accounting/",
       "summaries": [
         "Разъяснили выдачу персонального доступа сотрудникам бухгалтерской компании и его отзыв при смене исполнителя."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/edu/school/resources/index.mdx",
+      "title": "Школьные ресурсы",
+      "live_url": "https://rslive.ru/edu/school/resources/",
+      "summaries": [
+        "Добавили практический поиск школ по показателям, сравнение двух учреждений и ограничения данных за 2024/2025 учебный год."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/edu/school/enrollment/index.mdx",
+      "title": "Зачисление ребёнка в школу",
+      "live_url": "https://rslive.ru/edu/school/enrollment/",
+      "summaries": [
+        "Добавили ориентир для предварительного выбора школы по официальной цифровой публикации и проверки условий приёма."
       ]
     }
   ]
