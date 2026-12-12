@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-12",
+  "hours": 24,
+  "generated_at": "2026-12-12T11:23:26+01:00",
+  "commit_count": 1,
+  "article_count": 1,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/arrival/bank/alta/refund/index.mdx",
+      "title": "Как вернуть деньги из ALTA banka после отзыва лицензии",
+      "live_url": "https://rslive.ru/arrival/bank/alta/refund/",
+      "summaries": [
+        "Расширили практическую инструкцию по страховым выплатам ALTA: онлайн-запись для физлиц и ИП, перевод на существующие счета, оформление OP и отличие от KDP, генератор бланка, шаблон письма и проверка остатков по валютам."
+      ]
+    }
+  ]
+}
