@@ -1,0 +1,723 @@
+{
+  "date": "2026-12-11",
+  "hours": 24,
+  "generated_at": "2026-12-11T13:38:56+01:00",
+  "commit_count": 1,
+  "article_count": 87,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
+      "title": "Электровелосипеды, электросамокаты и мопеды в Сербии",
+      "live_url": "https://rslive.ru/drive/electric-vehicles/",
+      "summaries": [
+        "Добавили классификацию электротранспорта, оформление наклеек и мопедов, переходные сроки 2027 года, льготы, расходы и правила движения."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/pdd/index.mdx",
+      "title": "ПДД и автомобильные правила Сербии: отличия от России",
+      "live_url": "https://rslive.ru/move/pdd/",
+      "summaries": [
+        "Уточнили необходимость наклейки для электросамокатов и различие между лёгким электротранспортом и мопедами; добавили переход к подробной инструкции."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/drones/index.mdx",
+      "title": "Дроны в Сербии: разрешения, ввоз и правила полётов",
+      "live_url": "https://rslive.ru/gov/law/drones/",
+      "summaries": [
+        "Добавили инструкцию по ввозу и полётам дронов, разрешениям для иностранного аппарата и аэросъёмки, переходу на новый режим в 2027 году."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/drive/register_auto/index.mdx",
+      "title": "Регистрация автомобиля",
+      "live_url": "https://rslive.ru/drive/register_auto/",
+      "summaries": [
+        "Объяснили переход на цифровой техосмотр CISTEP, условный статус запуска и правила повторного осмотра в течение семи рабочих дней."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/visa/other-countries/index.mdx",
+      "title": "Визы других стран из Сербии",
+      "live_url": "https://rslive.ru/move/visa/other-countries/",
+      "summaries": [
+        "Добавили условия и этапы подачи на японскую визу из Сербии, требования к действующему ВНЖ, сроки, удержание паспорта и порядок проверки документов и сборов.",
+        "Добавили методику чтения статистики шенгенских виз из Сербии за 2025 год и разъяснили территориальную сферу ограничений многократных виз для граждан России."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/med/hiv-sti-testing/index.mdx",
+      "title": "Тестирование на ВИЧ и ИППП",
+      "live_url": "https://rslive.ru/med/hiv-sti-testing/",
+      "summaries": [
+        "Добавили кабинеты бесплатного тестирования, условия для иностранцев, перечень анализов, получение результата и срочную маршрутизацию по PEP."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/med/index.mdx",
+      "title": "Медицина и экстренная помощь",
+      "live_url": "https://rslive.ru/med/",
+      "summaries": [
+        "Добавили переход к инструкции о тестировании на ВИЧ и ИППП.",
+        "Добавили переход к инструкции по укусам."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/med/animal-bites/index.mdx",
+      "title": "Укусы змей, клещей и собак",
+      "live_url": "https://rslive.ru/med/animal-bites/",
+      "summaries": [
+        "Добавили первую помощь, профилактику, контакты спасателей, медицинскую оценку укуса и порядок фиксации нападения собаки."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/resava/index.mdx",
+      "title": "Ресава: Манасия, Ресавская пещера и Лисине",
+      "live_url": "https://rslive.ru/lifestyle/travel/resava/",
+      "summaries": [
+        "Добавили переход к инструкции по безопасности на природе.",
+        "Добавили отдельные варианты поездок к Крупайско-Врело и Прскало с условиями доступа."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/finance/index.mdx",
+      "title": "Финансовые вопросы",
+      "live_url": "https://rslive.ru/move/finance/",
+      "summaries": [
+        "Уточнили прекращение переводов KoronaPay в Сербию, статус PostCash и ограничения подтверждения других каналов; убрали неподтверждённые текущие лимиты C2C.",
+        "Добавили сопоставление комиссий SCT четырёх банков для физлиц и двух тарифов бизнеса, расчёты для трёх сумм и оговорки о SCT Inst, нерезидентах и фактической доступности."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/bank/raiffeisen/index.mdx",
+      "title": "Raiffeisen Banka",
+      "live_url": "https://rslive.ru/arrival/bank/raiffeisen/",
+      "summaries": [
+        "Сверили тариф Standard от 14.07.2026 для входящих и исходящих SCT; добавили ссылку на сравнение банков."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/police/index.mdx",
+      "title": "Полиция: проверка документов, досмотр и задержание",
+      "live_url": "https://rslive.ru/gov/law/police/",
+      "summaries": [
+        "Объяснили основания проверки личности, досмотра, обыска, изъятия телефона и разных видов задержания; добавили сроки обжалования и порядок обращения к защитнику.",
+        "Добавили полномочия коммунальной милиции, различия с полицией и инспекциями, контакты пяти городов, порядок обращений и сроки обжалования."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/prijavastranca/index.mdx",
+      "title": "Регистрация иностранца через eUprava",
+      "live_url": "https://rslive.ru/integration/prijavastranca/",
+      "summaries": [
+        "Разграничили обязанность принимающего лица и техническую доступность электронной регистрации для иностранцев с РВП и ПМЖ; добавили датированный опыт и порядок действий при недоступном адресе."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/beli-karton/index.mdx",
+      "title": "Белый картон: регистрация иностранца в Сербии",
+      "live_url": "https://rslive.ru/arrival/beli-karton/",
+      "summaries": [
+        "Уточнили, что принимающим лицом может быть не только собственник или гражданин Сербии, и как проверить возможность электронной регистрации гостя."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/foreigner-residence-registration/index.mdx",
+      "title": "How to register a foreigner's stay through eUprava",
+      "live_url": "https://rslive.ru/en/foreigner-residence-registration/",
+      "summaries": [
+        "Clarified registration for foreign hosts with temporary or permanent residence and the alternative procedure if the correct address is unavailable."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/prijava-boravista-stranca/index.mdx",
+      "title": "Како пријавити боравиште странца преко еУправе",
+      "live_url": "https://rslive.ru/sr/prijava-boravista-stranca/",
+      "summaries": [
+        "Појаснили смо пријаву госта када домаћин има привремени боравак или стално настањење и поступак ако адреса није понуђена."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/taxes/borovak/index.mdx",
+      "title": "Госпошлины за РВП",
+      "live_url": "https://rslive.ru/gov/taxes/borovak/",
+      "summaries": [
+        "Добавили порядок возврата ошибочно уплаченной пошлины через JUM, рекламации, основания возврата, документы и различие между нормативными сроками и местной практикой."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/post/index.mdx",
+      "title": "Почта, международные посылки и таможня",
+      "live_url": "https://rslive.ru/arrival/post/",
+      "summaries": [
+        "Добавили ePoštar: электронную корреспонденцию, условия отправки и получения, доказательства доставки и меры против фишинга.",
+        "Связали почтовые мошеннические сообщения с общей инструкцией по фишингу."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/euprava/index.mdx",
+      "title": "Портал eUprava (сербские Госуслуги)",
+      "live_url": "https://rslive.ru/integration/euprava/",
+      "summaries": [
+        "Объяснили получение счетов и уведомлений через ePoštar в eSanduče и отличие получения от договорной отправки.",
+        "Добавили порядок оплаты через ePlati, электронное подтверждение платежа и запланированную автоматизацию через JENP с 1 января 2027 года."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/register/index.mdx",
+      "title": "Регистрация бизнеса в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/register/",
+      "summaries": [
+        "Уточнили переход APR на вход через eID с 15 мая 2026 года и отдельные требования к электронной подписи."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/eid/index.mdx",
+      "title": "Портал eID",
+      "live_url": "https://rslive.ru/adaptation/eid/",
+      "summaries": [
+        "Объяснили вход в электронные сервисы APR через eID и отличие авторизации от подписания заявки."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/taxes/eporezi/index.mdx",
+      "title": "Портал ePorezi",
+      "live_url": "https://rslive.ru/gov/taxes/eporezi/",
+      "summaries": [
+        "Добавили подробный порядок выдачи и отзыва полномочий бухгалтеру онлайн и через PEP, выбор объёма доступа и проверку идентификаторов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/accounting/index.mdx",
+      "title": "Как выбрать и сменить бухгалтера в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/accounting/",
+      "summaries": [
+        "Разъяснили выдачу персонального доступа сотрудникам бухгалтерской компании и его отзыв при смене исполнителя."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/edu/school/resources/index.mdx",
+      "title": "Школьные ресурсы",
+      "live_url": "https://rslive.ru/edu/school/resources/",
+      "summaries": [
+        "Добавили практический поиск школ по показателям, сравнение двух учреждений и ограничения данных за 2024/2025 учебный год.",
+        "Добавили порядок участия в школьных олимпиадах, регистрацию через учителя, проверку результатов и различие языковых категорий."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/edu/school/enrollment/index.mdx",
+      "title": "Зачисление ребёнка в школу",
+      "live_url": "https://rslive.ru/edu/school/enrollment/",
+      "summaries": [
+        "Добавили ориентир для предварительного выбора школы по официальной цифровой публикации и проверки условий приёма."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/med/medications/index.mdx",
+      "title": "Лекарства и рецепты в Сербии",
+      "live_url": "https://rslive.ru/med/medications/",
+      "summaries": [
+        "Добавили списки RFZO, правила доплаты и льгот, поиск конкретной упаковки и проверенные примеры изменений августа 2026 года."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/zdravlje/index.mdx",
+      "title": "Здравоохранение и медицинское страхование в Сербии",
+      "live_url": "https://rslive.ru/arrival/zdravlje/",
+      "summaries": [
+        "Разъяснили покрытие рецептов и различие доплат по спискам A и A1.",
+        "Добавили предупреждение о поддельных сообщениях о продлении карты RFZO."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/bank/index.mdx",
+      "title": "Банки и финансы",
+      "live_url": "https://rslive.ru/arrival/bank/",
+      "summaries": [
+        "Добавили ссылку на порядок действий при фишинге и компрометации карты."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/housing/electricity/index.mdx",
+      "title": "Электроэнергия: тарифы, зоны и счётчик",
+      "live_url": "https://rslive.ru/move/housing/electricity/",
+      "summaries": [
+        "Добавили проверку подозрительного счёта и долга EPS через официальный сервис."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/index.mdx",
+      "title": "Законы Республики Сербия",
+      "live_url": "https://rslive.ru/gov/law/",
+      "summaries": [
+        "Добавили ссылку на инструкцию по интернет-мошенничеству."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/phishing/index.mdx",
+      "title": "Фишинг и интернет-мошенничество в Сербии",
+      "live_url": "https://rslive.ru/gov/law/phishing/",
+      "summaries": [
+        "Создали инструкцию по распознаванию фишинга, проверке счетов, блокировке карты, восстановлению доступа и обращениям в банк, CERT и полицию."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/visarun/index.mdx",
+      "title": "Визаран",
+      "live_url": "https://rslive.ru/arrival/visarun/",
+      "summaries": [
+        "Добавили проверку КПП по гражданству, типу транспорта, очередям и сведениям обеих сторон; разъяснили ограничения на венгерской и боснийской границах."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/travel/index.mdx",
+      "title": "Как добраться до Сербии",
+      "live_url": "https://rslive.ru/move/travel/",
+      "summaries": [
+        "Добавили ссылки на карту и камеры AMSS, порядок проверки допуска на КПП перед автомобильной поездкой.",
+        "Добавили семейную стойку регистрации Air Serbia в аэропорту Белграда, правила регистрации и ссылку на транспорт из Нови-Сада."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/pets/index.mdx",
+      "title": "Переезд и поездки с домашними животными",
+      "live_url": "https://rslive.ru/move/pets/",
+      "summaries": [
+        "Разъяснили неопределённость требований к титру антител при ввозе питомцев из России, сроки анализа и порядок проверки перед поездкой."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/drive/parking/index.mdx",
+      "title": "Парковка в Сербии",
+      "live_url": "https://rslive.ru/drive/parking/",
+      "summaries": [
+        "Добавили правила парковки Ниша: зоны, SMS, часы оплаты, жилые секторы и условия льготных карт; пояснили различия с Белградом и Нови-Садом."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/prevoz/railway/index.mdx",
+      "title": "Поезда в Сербии: билеты, классы и направления",
+      "live_url": "https://rslive.ru/arrival/prevoz/railway/",
+      "summaries": [
+        "Добавили порядок возврата железнодорожных билетов: отмена рейса, добровольный отказ, частичное использование, резервации, международные билеты и способы подачи заявления.",
+        "Уточнили открытие остановки TPS Novi Sad и необходимость проверки фактической станции в билете."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/passport/index.mdx",
+      "title": "Гражданство и паспорт",
+      "live_url": "https://rslive.ru/integration/passport/",
+      "summaries": [
+        "Разъяснили консульский сбор за выход из гражданства РФ с августа 2026 года, различие с российской госпошлиной, документы и ограничения процедуры."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/russian-signature/index.mdx",
+      "title": "Российская электронная подпись из Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/russian-signature/",
+      "summaries": [
+        "Создали инструкцию по получению российской УКЭП через Госключ, различию личной и бизнес-подписи и проверке доступности эксперимента «Карта Родина» в Сербии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/map/prevodioci/index.mdx",
+      "title": "Судебные переводчики",
+      "live_url": "https://rslive.ru/map/prevodioci/",
+      "summaries": [
+        "Актуализировали нормативное вознаграждение судебных переводчиков с 23 мая 2026 года: 1 500 RSD за авторскую страницу по всем четырём категориям письменного перевода и 3 000 RSD за начатый час устного перевода; пояснили отличие от окончательной цены частного заказа."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/lawyer/professional-admission/index.mdx",
+      "title": "Работа юристом и адвокатом в Сербии",
+      "live_url": "https://rslive.ru/gov/lawyer/professional-admission/",
+      "summaries": [
+        "Создали инструкцию для иностранных юристов и адвокатов: корпоративная работа, реестры A/B, условия допуска, стаж и экзамены по новым правилам 2026 года."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/nostrifikacija/accountant/index.mdx",
+      "title": "Работа бухгалтером в Сербии",
+      "live_url": "https://rslive.ru/arrival/nostrifikacija/accountant/",
+      "summaries": [
+        "Создали инструкцию по работе бухгалтером, профессиональным званиям и разрешению для бухгалтерских компаний и предпринимателей."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/nostrifikacija/translator/index.mdx",
+      "title": "Работа переводчиком в Сербии",
+      "live_url": "https://rslive.ru/arrival/nostrifikacija/translator/",
+      "summaries": [
+        "Разъяснили различие обычного и судебного перевода, требования к гражданству, образованию, опыту и порядок назначения через конкурс Минюста."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/stalni/index.mdx",
+      "title": "Постоянное проживание",
+      "live_url": "https://rslive.ru/integration/stalni/",
+      "summaries": [
+        "Добавили чек-лист обновления EBS после ПМЖ: работа, страховка, APR, налоговая, банк, электронные сервисы, недвижимость, транспорт и договоры, с разграничением сроков и ручных проверок."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/ebs_jmbg_pib/index.mdx",
+      "title": "JMBG, EBS и PIB",
+      "live_url": "https://rslive.ru/adaptation/ebs_jmbg_pib/",
+      "summaries": [
+        "Пояснили смену регистрационного кода EBS с 66 на 06 при получении постоянного проживания и необходимость связать записи в разных реестрах."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/cef/index.mdx",
+      "title": "ЭЦП, картицы, читач, челик",
+      "live_url": "https://rslive.ru/adaptation/cef/",
+      "summaries": [
+        "Уточнили чтение и печать данных биометрических карт иностранцев, актуальные версии Čelik и Baš Čelik, поддержку ОС, ограничения электронных сертификатов и опубликованные услуги копирниц."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/embassy/index.mdx",
+      "title": "Посольство России в Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/embassy/",
+      "summaries": [
+        "Добавили добровольный консульский учёт, действия при утрате загранпаспорта, бесплатное СНВ, документы, сроки и ограничения транзита."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/registration-account/index.mdx",
+      "title": "Регистрационный и воинский учёт РФ при проживании в Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/registration-account/",
+      "summaries": [
+        "Создали инструкцию по снятию с регистрации по приказу МВД № 553, уведомлению о длительном выезде, воинскому учёту постоянно проживающих за рубежом и обжалованию отказов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/prevoz/index.mdx",
+      "title": "Общественный транспорт в Белграде и Нови-Саде",
+      "live_url": "https://rslive.ru/arrival/prevoz/",
+      "summaries": [
+        "Добавили порядок жалоб на городской транспорт Белграда: официальный 11011, общественная платформа Zajedno na putu, данные для обращения, пример на сербском и контроль кондиционирования.",
+        "Добавили инструкцию по городскому прокату NS Bike: аренда по QR-коду, карта, депозит иностранца, станции, возврат и сезонность.",
+        "Добавили сравнение совместного трансфера между Нови-Садом и Белградом, индивидуальной машины и поезда с автобусом в аэропорт."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/taxes/index.mdx",
+      "title": "Налоги и пошлины",
+      "live_url": "https://rslive.ru/gov/taxes/",
+      "summaries": [
+        "Добавили ePlati в навигацию по государственным платежам и разграничили оплату пошлин и налоговый учёт."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/ombudsman/index.mdx",
+      "title": "Защитник граждан: жалоба на государственный орган",
+      "live_url": "https://rslive.ru/gov/ombudsman/",
+      "summaries": [
+        "Разграничили портал Ko si bre ti, жалобы омбудсману, сообщения о преступлении, обращения в антикоррупционное агентство и защиту информаторов; пояснили ограничения анонимности."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/boravak/volontiranje/expo-2027/index.mdx",
+      "title": "EXPO 2027: волонтёрская программа Expo Playmakers",
+      "live_url": "https://rslive.ru/arrival/boravak/volontiranje/expo-2027/",
+      "summaries": [
+        "Добавили инструкцию по Expo Playmakers: актуальный набор иностранцев, требования, регистрация, этапы отбора, заявленные льготы и условия миграционного оформления."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/housing/heating/belgrade/index.mdx",
+      "title": "Центральное отопление Белграда: тарифы и расчёт по потреблению",
+      "live_url": "https://rslive.ru/move/housing/heating/belgrade/",
+      "summaries": [
+        "Добавили отдельную инструкцию по центральному отоплению Белграда: утверждённые тарифы, расчёт по площади и потреблению, годовое сравнение, распределение энергии, переходные начисления и официальный калькулятор."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/properties/index.mdx",
+      "title": "Недвижимость в Сербии",
+      "live_url": "https://rslive.ru/integration/properties/",
+      "summaries": [
+        "Добавили расчёт полной стоимости покупки недвижимости для 50, 100 и 200 тысяч евро, действующие нотариальные и кадастровые тарифы, налог на передачу прав, PDV и условия льгот первого жилья."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/shops/delivery/index.mdx",
+      "title": "Доставка еды и продуктов в Сербии",
+      "live_url": "https://rslive.ru/arrival/shops/delivery/",
+      "summaries": [
+        "Добавили сравнение доставки еды и продуктов, условий подписок, заказов из супермаркетов и рекламаций."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/shops/apps/index.mdx",
+      "title": "Полезные приложения и онлайн-сервисы для жизни в Сербии",
+      "live_url": "https://rslive.ru/arrival/shops/apps/",
+      "summaries": [
+        "Собрали навигационный каталог бытовых сервисов, коммунальных и государственных приложений, отдельно объяснили различие двух eSanduče."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/post/domestic/index.mdx",
+      "title": "Курьерская доставка и посылки внутри Сербии",
+      "live_url": "https://rslive.ru/arrival/post/domestic/",
+      "summaries": [
+        "Добавили справочник внутренних курьерских отправлений: сопоставимые тарифы пяти операторов, постаматы, объявленная ценность, наложенный платёж, рекламации и компенсации по закону."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/serbian-food/index.mdx",
+      "title": "Сербская еда: что заказывать и как читать меню",
+      "live_url": "https://rslive.ru/lifestyle/serbian-food/",
+      "summaries": [
+        "Добавили справочник по веганской, вегетарианской и постной еде: маркировка, состав, аллергены, магазины и полезные фразы."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/shops/index.mdx",
+      "title": "Покупка товаров первой необходимости",
+      "live_url": "https://rslive.ru/arrival/shops/",
+      "summaries": [
+        "Добавили Fix Price: ассортимент, поиск магазинов и условия доставки через Glovo."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/drive/cost-of-ownership/index.mdx",
+      "title": "Стоимость содержания автомобиля в Сербии",
+      "live_url": "https://rslive.ru/drive/cost-of-ownership/",
+      "summaries": [
+        "Добавили расчёт годового бюджета автомобиля: регистрация, налог, страхование, топливо, парковка, обслуживание и полная стоимость владения с примерами."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/drive/toll-roads/index.mdx",
+      "title": "Платные дороги Сербии и соседних стран: TAG и Toll4All",
+      "live_url": "https://rslive.ru/drive/toll-roads/",
+      "summaries": [
+        "Добавили инструкцию по оплате автомагистралей, категориям автомобилей, покупке и активации TAG, совместимости Toll4All и действиям при неоплате."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/business-trips/index.mdx",
+      "title": "Командировки и компенсация расходов в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/business-trips/",
+      "summaries": [
+        "Добавили корпоративное такси Yandex Go: подключение юридических лиц, лимиты поездок, отчётные документы и налоговый учёт."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/ecology/air-quality/index.mdx",
+      "title": "Качество воздуха и экологический мониторинг Сербии",
+      "live_url": "https://rslive.ru/lifestyle/ecology/air-quality/",
+      "summaries": [
+        "Добавили инструкцию по мониторингу воздуха, нормативам Сербии и ВОЗ, данным SEPA за 2025 год и экологическим картам."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/ecology/pollen/index.mdx",
+      "title": "Пыльца, амброзия и сезонная аллергия в Сербии",
+      "live_url": "https://rslive.ru/lifestyle/ecology/pollen/",
+      "summaries": [
+        "Добавили календарь пыльцы, мониторинг SEPA, меры уменьшения контакта с аллергенами и порядок сообщения о зарослях амброзии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/outdoor-rules/index.mdx",
+      "title": "Отдых на природе: костры, палатки, кемпинг и сбор грибов",
+      "live_url": "https://rslive.ru/lifestyle/travel/outdoor-rules/",
+      "summaries": [
+        "Добавили правила костров, кемпинга и сбора грибов, порядок проверки территории и ссылки на управляющих и кемпинги."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/ecology/recycling/index.mdx",
+      "title": "Сортировка и переработка отходов",
+      "live_url": "https://rslive.ru/lifestyle/ecology/recycling/",
+      "summaries": [
+        "Разъяснили различие между возвратной тарой, рекломатами и планируемой депозитной системой одноразовой упаковки."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/fortresses/index.mdx",
+      "title": "Крепости Сербии: куда ехать и с чем совмещать",
+      "live_url": "https://rslive.ru/lifestyle/travel/fortresses/",
+      "summaries": [
+        "Добавили крепость Ужице с зимним графиком, условиями посещения и картой; уточнили ночное закрытие части Верхнего города Белградской крепости.",
+        "Связали Голубац с маршрутом Виминациума, Лепенски-Вира и Джердапа."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/belgrade-viewpoints/index.mdx",
+      "title": "Панорамы Белграда: смотровые площадки и Авала",
+      "live_url": "https://rslive.ru/lifestyle/travel/belgrade-viewpoints/",
+      "summaries": [
+        "Добавили обзор панорам Белграда и Авалы: открытые точки, террасы, цены и часы башен, транспорт и карты."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/culture/belgrade-neighborhoods/index.mdx",
+      "title": "Архитектура Белграда: четыре прогулки по районам",
+      "live_url": "https://rslive.ru/lifestyle/culture/belgrade-neighborhoods/",
+      "summaries": [
+        "Добавили маршруты по муралам Савамалы, Дорчола и отдельным районам, а также условия посещения Королевского и Белого дворцов на Дединье."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/vratna-negotin/index.mdx",
+      "title": "Вратна и Неготин: каменные арки, монастырь и винные сёла",
+      "live_url": "https://rslive.ru/lifestyle/travel/vratna-negotin/",
+      "summaries": [
+        "Добавили путеводитель по трём каменным аркам Вратны: карта начала маршрута, официальные тропы, монастырь, правила доступа и варианты поездки по Неготинскому краю."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/index.mdx",
+      "title": "Путешествия по Сербии",
+      "live_url": "https://rslive.ru/lifestyle/travel/",
+      "summaries": [
+        "Добавили маршрут Вратны и Неготина в подборку региональных поездок.",
+        "Добавили сезонное направление поездок по лавандовым полям.",
+        "Добавили тематические справочники о купании и активном отдыхе.",
+        "Добавили тематический справочник аквапарков и термальных бассейнов.",
+        "Добавили региональные маршруты Уваца, Подунавья и Топлицы."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/wine-regions/index.mdx",
+      "title": "Винные регионы Сербии",
+      "live_url": "https://rslive.ru/lifestyle/travel/wine-regions/",
+      "summaries": [
+        "Связали винные погреба Неготинской-Краины с природным маршрутом Вратны."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/lavender-fields/index.mdx",
+      "title": "Лавандовые поля Сербии: сезон, посещение и фотосессии",
+      "live_url": "https://rslive.ru/lifestyle/travel/lavender-fields/",
+      "summaries": [
+        "Добавили сезонный справочник по лавандовым полям: где согласовать посещение, как проверить цветение, добраться и подготовиться к сбору или фотосессии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/swimming/index.mdx",
+      "title": "Где купаться в Сербии: пляжи, озёра и качество воды",
+      "live_url": "https://rslive.ru/lifestyle/travel/swimming/",
+      "summaries": [
+        "Добавили справочник по пляжам и водоёмам: условия купания, запреты, контроль качества воды и правила безопасности."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/active-recreation/index.mdx",
+      "title": "Активный отдых в Сербии: рафтинг, полёты, скалолазание и другие виды спорта",
+      "live_url": "https://rslive.ru/lifestyle/travel/active-recreation/",
+      "summaries": [
+        "Добавили руководство по активному отдыху: как проверить организатора, квалификацию, разрешения, страховку и ограничения для разных видов спорта."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/aquaparks/index.mdx",
+      "title": "Аквапарки и термальные бассейны Сербии",
+      "live_url": "https://rslive.ru/lifestyle/travel/aquaparks/",
+      "summaries": [
+        "Добавили сравнительный справочник 12 аквапарков и термальных комплексов: сезонность, опубликованные тарифы, детские ограничения и запись."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/banje/index.mdx",
+      "title": "Бани Сербии: куда ехать за термами и спокойным отдыхом",
+      "live_url": "https://rslive.ru/lifestyle/travel/banje/",
+      "summaries": [
+        "Добавили термальные комплексы для самостоятельного посещения и сведения об открытии второй очереди Panonske Terme."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/ovcar-kablar-cacak/index.mdx",
+      "title": "Овчарско-Кабларское ущелье и Чачак",
+      "live_url": "https://rslive.ru/lifestyle/travel/ovcar-kablar-cacak/",
+      "summaries": [
+        "Добавили Kablar Skywalk: сезонное закрытие с 31.10.2026, исторические тарифы и отдельное предупреждение PSS о тропе Sveti Sava."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/short-nature-trips/index.mdx",
+      "title": "Короткие природные поездки по Сербии",
+      "live_url": "https://rslive.ru/lifestyle/travel/short-nature-trips/",
+      "summaries": [
+        "Добавили пещеру Стопича с зимним графиком и маркированные подходы к Росомачки-Лонци."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/uvac-zlatar/index.mdx",
+      "title": "Увац и Златар: каньон, смотровые площадки и прогулки на лодке",
+      "live_url": "https://rslive.ru/lifestyle/travel/uvac-zlatar/",
+      "summaries": [
+        "Добавили самостоятельный маршрут Уваца: официальные точки старта, пешеходные трассы, лодки, запись и ограничения."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/toplica-caricin-grad/index.mdx",
+      "title": "Топлица и Царичин град: Дьявольский город и ранневизантийское наследие",
+      "live_url": "https://rslive.ru/lifestyle/travel/toplica-caricin-grad/",
+      "summaries": [
+        "Добавили поездки к Дьявольскому городу и Царичину граду: доступ, сезонность, археология и контакты."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/danube-viminacium/index.mdx",
+      "title": "Подунавье и Джердап: Виминациум, Голубац и Лепенски-Вир",
+      "live_url": "https://rslive.ru/lifestyle/travel/danube-viminacium/",
+      "summaries": [
+        "Добавили двух-трёхдневный маршрут по Дунаю: Виминациум, Голубац, Лепенски-Вир и условия посещения Джердапа."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/housing/where-to-live/index.mdx",
+      "title": "Где жить в Сербии: города, районы Белграда и сёла",
+      "live_url": "https://rslive.ru/move/housing/where-to-live/",
+      "summaries": [
+        "Добавили сравнительный справочник по городам, районам Белграда и сёлам: население, зарплаты, цены сделок, транспорт, инфраструктура и матрица выбора места проживания."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/fun/gyms/index.mdx",
+      "title": "Тренажёрные залы Белграда и FitPass",
+      "live_url": "https://rslive.ru/lifestyle/fun/gyms/",
+      "summaries": [
+        "Добавили сравнение девяти фитнес-клубов Белграда и инструкцию по FitPass: тарифы, лимиты, доплаты, студенческие и корпоративные подписки, условия договора."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/edu/school/secondary-admission/index.mdx",
+      "title": "Поступление в среднюю школу",
+      "live_url": "https://rslive.ru/edu/school/secondary-admission/",
+      "summaries": [
+        "Уточнили зачёт олимпиад: перечень предметов, исключения для 7 класса, лучшие результаты и суммирование по двум предметам."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/edu/university/index.mdx",
+      "title": "Высшее образование в Сербии",
+      "live_url": "https://rslive.ru/edu/university/",
+      "summaries": [
+        "Добавили примеры освобождения от вступительных экзаменов за результаты олимпиад и порядок подтверждения льготы."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/fun/children-sports/index.mdx",
+      "title": "Детские спортивные секции в Белграде",
+      "live_url": "https://rslive.ru/lifestyle/fun/children-sports/",
+      "summaries": [
+        "Добавили справочник детских спортивных секций: муниципальные программы, школы плавания, контакты, возраст, цены и проверка тренера."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/culture/books/index.mdx",
+      "title": "Книги, библиотеки и книжная жизнь в Сербии",
+      "live_url": "https://rslive.ru/lifestyle/culture/books/",
+      "summaries": [
+        "Обновили адрес цифровой Народной библиотеки Сербии, уточнили условия доступа к коллекциям и недоступность прежних каталогов антологии."
+      ]
+    }
+  ]
+}
