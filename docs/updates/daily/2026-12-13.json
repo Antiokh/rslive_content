@@ -1,9 +1,9 @@
 {
   "date": "2026-12-13",
   "hours": 24,
-  "generated_at": "2026-12-13T14:39:00+01:00",
-  "commit_count": 1,
-  "article_count": 1,
+  "generated_at": "2026-12-13T22:04:00+01:00",
+  "commit_count": 2,
+  "article_count": 4,
   "articles": [
     {
       "repo_path": "src/content/docs/arrival/business/fairs/index.mdx",
@@ -11,6 +11,30 @@
       "live_url": "https://rslive.ru/arrival/business/fairs/",
       "summaries": [
         "Добавили инструкцию по законной продаже личных вещей, хендмейда, продуктов и других товаров, регистрации на короткий срок, фискализации и обязанностям организаторов после изменений закона в 2026 году."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/blog/zajedno-za-baric/index.mdx",
+      "title": "Вместе за Барич: как русскоязычное сообщество Сербии помогает пострадавшим",
+      "live_url": "https://rslive.ru/blog/zajedno-za-baric/",
+      "summaries": [
+        "Рассказали об участии русскоязычных волонтёров и общественных пространств в помощи Баричу и собрали проверенные способы пожертвовать деньги, сдать кровь и подключиться к восстановлению."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/solidarity-with-baric/index.mdx",
+      "title": "Solidarity with Barič: how Serbia’s Russian-speaking community is helping",
+      "live_url": "https://rslive.ru/en/solidarity-with-baric/",
+      "summaries": [
+        "Published an account of Russian-speaking volunteers and community spaces supporting Barič, with verified information on donations, blood donation and coordinated rebuilding."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/solidarnost-sa-baricem/index.mdx",
+      "title": "Солидарност са Баричем: како рускојезична заједница у Србији помаже угроженима",
+      "live_url": "https://rslive.ru/sr/solidarnost-sa-baricem/",
+      "summaries": [
+        "Објавили смо текст о учешћу рускојезичних волонтера и културних простора у помоћи Баричу, са провереним информацијама о донацијама, давању крви и обнови."
       ]
     }
   ]
