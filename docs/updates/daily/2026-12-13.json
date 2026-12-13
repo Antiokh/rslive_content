@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-13",
+  "hours": 24,
+  "generated_at": "2026-12-13T14:39:00+01:00",
+  "commit_count": 1,
+  "article_count": 1,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/arrival/business/fairs/index.mdx",
+      "title": "Торговля на ярмарках, базарах и фестивалях",
+      "live_url": "https://rslive.ru/arrival/business/fairs/",
+      "summaries": [
+        "Добавили инструкцию по законной продаже личных вещей, хендмейда, продуктов и других товаров, регистрации на короткий срок, фискализации и обязанностям организаторов после изменений закона в 2026 году."
+      ]
+    }
+  ]
+}
