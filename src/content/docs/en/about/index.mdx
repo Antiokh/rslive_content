@@ -21,7 +21,9 @@ RSLive began as a way to collect useful information that had been scattered acro
 
 ## How it began: not another guide
 
-By the time RSLive appeared, there was already plenty of information about life in Serbia. The problem was not scarcity but fragmentation and different rates of obsolescence.
+Before founding RSLive, Anton Nazarov developed two free tools: an [online beli karton form](/beli-karton/) in April 2023 and a [QR payment slip generator](/uplatnica/) in March 2024 (both in Russian).[^9][^10] These tools became part of RSLive, where practical instructions are accompanied by tools that help readers carry them out.
+
+By the time RSLive appeared, there was already plenty of information about life in Serbia. It was scattered across many sources, some of which became outdated more quickly than others.
 
 A personal guide records the situation at the time it is published. Later a law changes, a bank updates its requirements, an office moves or a link stops working. The old text can continue circulating even when it can no longer be corrected.
 
@@ -31,7 +33,9 @@ The same archive records two common problems of emigration: “You know nothing�
 
 ## DokuWiki: the first version of the site
 
-The first technical foundation was **DokuWiki**. It provided pages, internal links, editing and revision history without requiring a separate publishing system to be built first.
+Work on the encyclopedia began on 3 October 2024. By 5 October, the first version had taken shape, with thematic sections, a sidebar and two ways to navigate the articles.[^11]
+
+**DokuWiki** provided the project's first publishing system, with pages, internal links, editing and revision history.
 
 As the project grew, tables, presentation tools and other functions were added. Material from thematic communities and personal notes also moved into the shared knowledge base.[^1][^2]
 
@@ -59,7 +63,7 @@ The editing method changed, while the principle of a shared and correctable know
 
 ## Reviewing the migration
 
-Moving to a new site did not automatically finish the migration. The old and new corpora continue to be compared to find missing details, broken links and excessive reductions.
+Moving to a new site did not automatically finish the migration. Editors continue to compare the old and new versions to find missing details, broken links and passages that were shortened too much.
 
 Such checks have already restored practical information that was partly lost during the original migration.[^5]
 
@@ -69,7 +73,7 @@ The editorial rule is simple: the absence of an official source does not automat
 
 RSLive can be installed as a web application, and material can be saved in advance for use without a network connection.[^6]
 
-The English and Serbian editions are developed selectively. They are standalone materials rather than automatic translations of the entire Russian encyclopedia.[^7]
+The first English and Serbian pages appeared in October 2024.[^11] Today, the English and Serbian editions cover selected topics. They are standalone materials rather than automatic translations of the entire Russian encyclopedia.[^7]
 
 Editorial content is distributed under **Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)**. The licence permits reuse and adaptation of covered text while preserving attribution and the same ShareAlike terms for derivative work.[^8]
 
@@ -84,16 +88,84 @@ The engine, editing method and available site features have changed over the lif
 
 ## A short timeline
 
+Early dates are based on the original tools' source code and the revision logs of the first encyclopedia. Dates for newer features reflect development and may differ from their public release dates.
+
+### 2023 — the first practical tools
+
 | Date | Event |
 | --- | --- |
-| **3 October 2024** | The first page of the future RSLive appears.[^1] |
-| **13 October 2024** | The idea of a shared, accumulating knowledge base instead of “another guide” is recorded.[^1] |
-| **14 April 2025** | A Telegram channel publicly announces that its material is moving into RSLive.[^2] |
-| **30 April to early May 2026** | The encyclopedia moves from DokuWiki to Astro and Starlight; old links are preserved.[^3] |
-| **22 May 2026** | Project texts open for public proposed changes through GitHub.[^4] |
-| **7–8 August 2026** | Selective Serbian and English editions expand.[^7] |
-| **August 2026** | Offline access expands.[^6] |
-| **23 August 2026** | Editorial content moves to CC BY-SA 4.0; review of the old migration continues.[^5][^8] |
+| **21 April** | Anton Nazarov creates an online beli karton (foreigner registration) form. Users can fill it in, print it and save the completed form as a link.[^9] |
+
+### 2024 — the creation of RSLive
+
+| Date | Event |
+| --- | --- |
+| **3 March** | A Serbian payment slip generator with QR codes for banking apps is created. Later that month, it gains support for multiple slips on one page.[^10] |
+| **3 October** | Work on the encyclopedia begins with a home page and articles on visas, housing, document legalisation and finances.[^1][^11] |
+| **5 October** | The first version of RSLive takes shape, with thematic sections, a sidebar, a visual site map and a hierarchical article list. Editor sign-in with Telegram verification is documented.[^11] |
+| **7 October** | A thematic maps section is created, including the Little Russia map credited to Oleg's Guide. A development plan and a method for using AI to organise information from communities before editorial review are documented.[^11] |
+| **8–9 October** | An article approval interface and a searchable address book with a contact submission form are created.[^11] |
+| **13 October** | The project sets out its purpose: a shared knowledge base that can be continually expanded and corrected, rather than another personal guide.[^1] |
+| **15 October** | A dedicated beli karton form page and the first English and Serbian pages are created.[^11] |
+| **27 October** | A welcome article introducing RSLive is created.[^11] |
+| **28 October** | The payment slip generator is adapted for RSLive. Testing of structured directories begins.[^11][^12] |
+| **29 October – 5 November** | A childbirth section is created, covering pregnancy, choosing a clinic, preparing for birth, paperwork and childcare.[^11] |
+| **10 November** | Diagrams and charts for articles are tested.[^11] |
+| **28 November** | A section on psychological support and adjustment to life in Serbia is created.[^11] |
+| **Until December** | According to the founder of RSLive, his beli karton form was listed in the tools section of Oleg's Guide (srb.guide) until December 2024.[^16] |
+| **18–19 December** | A map of smoke-free venues and a section for managing editorial tasks are added.[^11] |
+| **22–24 December** | A test page demonstrates an embedded payment slip. The source code of the custom DokuWiki plugin for placing ready-to-use QR payment slips in articles is published.[^11][^13] |
+| **24 December** | A map page for court-certified translators is created.[^11] |
+
+### 2025 — expanding directories and articles
+
+| Date | Event |
+| --- | --- |
+| **3 January** | Articles on psychological support, finding specialists and support communities are expanded.[^11] |
+| **8 January** | A dedicated payment slip generator page is created.[^11] |
+| **10–11 January** | Work continues on the update feed. Interactive charts, including migration statistics, are tested.[^11] |
+| **8 March** | A map of properties associated with negative rental experiences, supplied by the Blacklist Serbia community, is added.[^11] |
+| **10 March** | An article on school education is created.[^11] |
+| **27 March** | An interactive directory of Russian-speaking doctors is created, with sorting, pagination and data export.[^11] |
+| **14 April** | The Telegram channel Bird Migrations: Serbia publicly announces the transfer of its material to RSLive.[^2] |
+| **16 October** | A map page for dance studios is added.[^11] |
+
+### 2026 — the new website
+
+| Date | Event |
+| --- | --- |
+| **28 April** | Alternative prototypes of the new website are created, including updated embedded payment slips.[^14] |
+| **30 April – early May** | The encyclopedia moves from DokuWiki to Astro and Starlight, retaining its old page addresses.[^3] |
+| **5 May** | Interactive tables and directories are developed for the new website.[^15] |
+| **6 May** | The website gains support for installation as a standalone app, and an index of articles for AI systems is added.[^6][^15] |
+| **7 May** | Automatic exchange-rate updates are developed.[^15] |
+| **22 May** | The project's texts open to public proposals for changes through GitHub.[^4] |
+| **7–8 August** | Standalone Serbian and English editions are developed.[^7] |
+
+### August 2026 — the offline encyclopedia
+
+| Date | Event |
+| --- | --- |
+| **16 August** | Full offline access is implemented, including search and locally stored illustrations.[^15] |
+| **18 August** | Offline updates need only download new and changed files. Embedded payment slips gain support for generating QR codes without internet access.[^15] |
+| **20–21 August** | RSLive develops its own interactive offline maps and a common tool for charts and diagrams.[^15] |
+| **22 August** | RSLive's own map data is included in the full offline copy.[^15] |
+| **23 August** | Editorial content moves to CC BY-SA 4.0, while the completeness of the migration continues to be checked.[^5][^8] |
+| **24 August** | Prompts to install the app, download the offline copy and update it are brought into a consistent system.[^15] |
+| **26–27 August** | A personalised relocation wizard is developed to recommend relevant instructions based on the reader's circumstances and plans.[^15] |
+
+### Autumn and winter 2026 — maps and accessibility
+
+| Date | Event |
+| --- | --- |
+| **September** | Automated monitoring of changes in external sources is developed to help editors keep articles up to date.[^15] |
+| **20 September** | Street and place views gain an offline alternative where a saved image is available.[^15] |
+| **31 October** | Filtering on thematic maps is expanded, including on mobile devices.[^15] |
+| **5 November** | Automatic map updates are improved to retain the last available copy of the data.[^15] |
+| **26 November** | The maps section gains support for Russian, English and Serbian editions.[^15] |
+| **28 November – 3 December** | Work begins on reducing the storage needed for saved maps and articles.[^15] |
+| **8 December** | Offline copy controls are updated and storage recovery is improved.[^15] |
+| **9 December** | The light and dark themes are updated with colours inspired by Serbian national symbols.[^15] |
 
 ## Editorial principles
 
@@ -119,13 +191,21 @@ During substantive review, current law and current primary sources take priority
 - Provide a primary source where possible and explain which statement it confirms or contradicts.
 - If you are reporting personal experience, include the place and approximate date so that one case is not presented as a universal rule.
 
-See also [advertising and article curation](/en/about/advertising/), [RSLive stickers](/en/about/stickers/) and [Pig Peter and the RSLive mascot](/en/pig-peter/).
+See also [app and offline mode](/en/about/app/), [editorial policy](/en/about/editorial-policy/), [advertising and article curation](/en/about/advertising/), [RSLive stickers](/en/about/stickers/) and [Pig Peter and the RSLive mascot](/en/pig-peter/).
 
 [^1]: The former RSLive DokuWiki archive records the first page on 3 October 2024 and the project-purpose page on 13 October 2024. Public [DokuWiki issue #4344](https://github.com/dokuwiki/dokuwiki/issues/4344) confirms that RSLive was running on DokuWiki in autumn 2024.
 [^2]: A [14 April 2025 post from the Telegram channel “Птичьи перелеты: Сербия”](https://t.me/s/ptica_story/507) announces participation in the shared wiki project about life in Serbia and the transfer of material to RSLive.
 [^3]: RSLive's internal change history records the move from DokuWiki to the new engine in late April and early May 2026, preservation of functions and old addresses, and later archiving of the former site.
 [^4]: Public project history records project texts opening for proposed changes through GitHub on 22 May 2026: [RSLive Content](https://github.com/Antiokh/rslive_content). The public [Instructions for Serbia](https://rs.linkedin.com/company/rslive-ru) page describes the same contribution process.
-[^5]: A [23 August 2026 change](https://github.com/Antiokh/rslive_content/commit/d253adb711aa8fe4e317b2013465b71105bd396e) records the restoration of practical information partly lost during migration of the childbirth guide. The [RSLive editorial policy](/about/editorial-policy/) requires law, official procedure, institutional practice and user experience to remain separate.
+[^5]: A [23 August 2026 change](https://github.com/Antiokh/rslive_content/commit/d253adb711aa8fe4e317b2013465b71105bd396e) records the restoration of practical information partly lost during migration of the childbirth guide. The [RSLive editorial policy](/en/about/editorial-policy/) requires law, official procedure, institutional practice and user experience to remain separate.
 [^6]: RSLive's internal change history records the installable web application in May 2026 and expanded offline access in August.
 [^7]: Public project history records the [English](https://github.com/Antiokh/rslive_content/commit/cd2cba30177ffb6b4f57f564a6fc64135f6222a0) and [Serbian](https://github.com/Antiokh/rslive_content/commit/66e6085417d022cbd8ca707276e4e11b8f6d06a6) About pages appearing on 8 August 2026.
 [^8]: The [licensing change](https://github.com/Antiokh/rslive_content/commit/5ad10830583a512aa9847bcb682ea8db80a64a76) records the move of editorial content to CC BY-SA 4.0 on 23 August 2026.
+[^9]: [First beli karton form](https://github.com/Antiokh/antiokh.github.io/commit/58aa27ec6f9ec60647ba8353700098596a838a13) and [saving a completed form as a link](https://github.com/Antiokh/antiokh.github.io/commit/84ece90780b55dac10d226e20c2d6605c525649d), 21 April 2023.
+[^10]: [Payment slip generator development](https://github.com/Antiokh/antiokh.github.io/commit/3475a6ea0d3b95e978483f5854b7fba1d4b0d1e3) and [the first separate generator page](https://github.com/Antiokh/antiokh.github.io/commit/a880c1027386f1bd9a8526334fe4a7ec917b4bc8), 3 March 2024. External mention: [Telegram channel Serbia: Accounting, Taxes and Bookkeeping](https://t.me/serbia_nalogi/188).
+[^11]: RSLive's internal DokuWiki archive: page creation and revision logs and surviving texts from 2024–2025. A page's creation date does not necessarily establish when it became publicly accessible.
+[^12]: [Adapting the payment slip generator for RSLive](https://github.com/Antiokh/antiokh.github.io/commit/ee34b35390c490f96c496bf5fd20594654200e0a), 28 October 2024.
+[^13]: [Source code of the DokuWiki payment slip plugin](https://github.com/Antiokh/dokuwiki-plugin-uplatnica/commit/1e243c585279844fe0711a324b790871780ecd6c), 24 December 2024.
+[^14]: [Alternative website prototypes](https://github.com/Antiokh/antiokh.github.io/commit/f94f0642fd70b89cd789fee6f92236d813306a49) and [adaptation of payment slips](https://github.com/Antiokh/antiokh.github.io/commit/2d2798b469a2abfaa7a66e74ba7c98994c59f871), 28 April 2026.
+[^15]: RSLive's internal development history and editorial monitoring records. See the [app and offline mode guide](/en/about/app/) and the public [content revision history](https://github.com/Antiokh/rslive_content).
+[^16]: Anton Nazarov's recollection; an archived copy of the relevant section of Oleg's Guide has not been found. The exact dates when the link appeared and was removed are unconfirmed.
