@@ -1695,6 +1695,16 @@ pages:
       - "запрос связан с темой: Обзор изменений статей RSLive за октябрь 2026 года: 24 обновлённые страницы и 26 записей в редакционной сводке."
       - "нужна информация по теме «Что изменилось в RSLive за октябрь 2026 года»"
     anchors: []
+  - url: "/blog/zajedno-za-baric/"
+    title: "Вместе за Барич: как русскоязычное сообщество Сербии помогает пострадавшим"
+    description: "Русскоязычные волонтёры и бизнес после взрывов 12 декабря 2026 года в Бариче: Zajedno za Barič, Hobbit House, Auditoria, Science Hub и способы помочь."
+    keywords: ["Барич", "Prva Iskra", "помощь Баричу", "русские волонтёры Сербия", "Science Hub", "Zajedno za Barič"]
+    tags: ["блог", "Барич", "Prva Iskra", "помощь Баричу", "русские волонтёры Сербия", "Science Hub", "Zajedno za Barič"]
+    aliases: []
+    link_when:
+      - "запрос связан с темой: Русскоязычные волонтёры и бизнес после взрывов 12 декабря 2026 года в Бариче: Zajedno za Barič, Hobbit House, Auditoria, Science Hub и способы помочь."
+      - "нужна информация по теме «Вместе за Барич: как русскоязычное сообщество Сербии помогает пострадавшим»"
+    anchors: []
   - url: "/children/"
     title: "Дети"
     description: "Короткая навигация по материалам о рождении детей, детских садах и школе в Сербии."
@@ -2485,6 +2495,17 @@ pages:
     link_when:
       - "the request is about: Map: Serbian spas and thermal resorts."
       - "information is needed about “Serbian spas and thermal resorts”"
+    anchors: []
+  - url: "/en/solidarity-with-baric/"
+    title: "Solidarity with Barič: how Serbia’s Russian-speaking community is helping"
+    locale: "en"
+    description: "Russian-speaking volunteers and businesses after the Prva Iskra explosions on 12 December 2026: Zajedno za Barič, Hobbit House, Auditoria, Science Hub and ways to help."
+    keywords: ["Barič", "Prva Iskra", "aid for Barič", "Russian-speaking volunteers Serbia", "Science Hub", "Zajedno za Barič"]
+    tags: ["английский", "Barič", "Prva Iskra", "aid for Barič", "Russian-speaking volunteers Serbia", "Science Hub", "Zajedno za Barič"]
+    aliases: []
+    link_when:
+      - "the request is about: Russian-speaking volunteers and businesses after the Prva Iskra explosions on 12 December 2026: Zajedno za Barič, Hobbit House, Auditoria, Science Hub and ways to help."
+      - "information is needed about “Solidarity with Barič: how Serbia’s Russian-speaking community is helping”"
     anchors: []
   - url: "/en/sources/"
     title: "Sources"
@@ -5030,6 +5051,17 @@ pages:
     link_when:
       - "упит је о теми: Поређење саобраћајних правила Србије и Русије: семафори, пробна дозвола, осигурање, обавезна опрема, зимски пнеуматици, брзина и пешаци."
       - "потребне су информације о теми „Саобраћајни прописи Србије и Русије: главне разлике“"
+    anchors: []
+  - url: "/sr/solidarnost-sa-baricem/"
+    title: "Солидарност са Баричем: како рускојезична заједница у Србији помаже угроженима"
+    locale: "sr"
+    description: "Рускојезични волонтери и привредници после експлозија 12. децембра 2026. у Баричу: Zajedno za Barič, Hobbit House, Auditoria, Science Hub и начини да се помогне."
+    keywords: ["Барич", "Прва искра", "помоћ Баричу", "руски волонтери у Србији", "Science Hub", "Zajedno za Barič"]
+    tags: ["сербский", "Барич", "Прва искра", "помоћ Баричу", "руски волонтери у Србији", "Science Hub", "Zajedno za Barič"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Рускојезични волонтери и привредници после експлозија 12. децембра 2026. у Баричу: Zajedno za Barič, Hobbit House, Auditoria, Science Hub и начини да се помогне."
+      - "потребне су информације о теми „Солидарност са Баричем: како рускојезична заједница у Србији помаже угроженима“"
     anchors: []
   - url: "/sr/sources/"
     title: "Извори"
