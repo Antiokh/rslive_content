@@ -1,9 +1,9 @@
 {
   "date": "2026-12-13",
   "hours": 24,
-  "generated_at": "2026-12-13T22:04:00+01:00",
-  "commit_count": 2,
-  "article_count": 4,
+  "generated_at": "2026-12-13T22:56:00+01:00",
+  "commit_count": 3,
+  "article_count": 5,
   "articles": [
     {
       "repo_path": "src/content/docs/arrival/business/fairs/index.mdx",
@@ -35,6 +35,14 @@
       "live_url": "https://rslive.ru/sr/solidarnost-sa-baricem/",
       "summaries": [
         "Објавили смо текст о учешћу рускојезичних волонтера и културних простора у помоћи Баричу, са провереним информацијама о донацијама, давању крви и обнови."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/about/index.mdx",
+      "title": "О проекте RSLive",
+      "live_url": "https://rslive.ru/about/",
+      "summaries": [
+        "Расширили историю RSLive: восстановили даты первых онлайн-форм, создания энциклопедии, развития справочников, карт, языковых версий и офлайн-доступа с 2023 по 2026 год."
       ]
     }
   ]
