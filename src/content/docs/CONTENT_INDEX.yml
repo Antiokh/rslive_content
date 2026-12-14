@@ -2184,16 +2184,6 @@ pages:
       - "the request is about: Comparing probation, fixed-term contracts, earnings, overtime, leave, maternity leave and termination in Serbia and Russia."
       - "information is needed about “Labour law in Serbia and Russia: key differences”"
     anchors: []
-  - url: "/en/little-russia/"
-    title: "Little Russia"
-    locale: "en"
-    description: "Map: Little Russia."
-    tags: ["английский"]
-    aliases: []
-    link_when:
-      - "the request is about: Map: Little Russia."
-      - "information is needed about “Little Russia”"
-    anchors: []
   - url: "/en/maps/"
     title: "Maps of Serbia"
     locale: "en"
@@ -4051,17 +4041,6 @@ pages:
       - "запрос связан с темой: Редакционная карта RSLive с русскоязычными и связанными с русскоязычным сообществом кафе, ресторанами, барами и магазинами в Сербии."
       - "нужна информация по теме «Русские заведения в Сербии»"
     anchors: []
-  - url: "/map/smallrf/"
-    title: "Маленькая РФ"
-    description: "Карта проекта «Маленькая РФ» портала «Гайд от Олега»: заведения, сервисы и места русскоязычного сообщества."
-    keywords: ["Маленькая РФ", "Маленькая Россия Сербия", "карта Маленькая РФ", "Гайд от Олега"]
-    tags: ["карта", "Маленькая РФ", "Маленькая Россия Сербия", "карта Маленькая РФ", "Гайд от Олега"]
-    aliases: ["Маленькая Россия"]
-    link_when:
-      - "ищешь карту проекта «Маленькая РФ» или «Гайд от Олега»"
-      - "запрос связан с темой: Карта проекта «Маленькая РФ» портала «Гайд от Олега»: заведения, сервисы и места русскоязычного сообщества."
-      - "нужна информация по теме «Маленькая РФ»"
-    anchors: []
   - url: "/map/sud/"
     title: "Первый основной суд в Белграде"
     description: "Адрес и карты Первого основного суда в Белграде."
@@ -4709,16 +4688,6 @@ pages:
       - "читаоцу треба српска страница са спољном мапом иницијативе Ковчег Бизнес"
       - "упит је о теми: Спољна мапа предузећа која иницијатива „Ковчег Бизнес“ наводи као погођена одузимањем дозволе ALTA banka, са изворима и упозорењем о статусу организатора у Русији."
       - "потребне су информације о теми „„Ковчег Бизнес“: мапа предузећа после ALTA banka“"
-    anchors: []
-  - url: "/sr/mala-rf/"
-    title: "Мала РФ"
-    locale: "sr"
-    description: "Мапа: Мала РФ."
-    tags: ["сербский"]
-    aliases: []
-    link_when:
-      - "упит је о теми: Мапа: Мала РФ."
-      - "потребне су информације о теми „Мала РФ“"
     anchors: []
   - url: "/sr/mape/"
     title: "Мапе Србије"
