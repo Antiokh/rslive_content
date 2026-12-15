@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-15",
+  "hours": 24,
+  "generated_at": "2026-12-15T16:32:00+01:00",
+  "commit_count": 1,
+  "article_count": 1,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/arrival/carry/index.mdx",
+      "title": "Перевозки Россия – Сербия",
+      "live_url": "https://rslive.ru/arrival/carry/",
+      "summaries": [
+        "Добавили чат PostSerbia, уточнили назначение таблицы ближайших перелётов и группы Air Fellow, описали поиск попутчиков и меры предосторожности при передаче документов и посылок."
+      ]
+    }
+  ]
+}
