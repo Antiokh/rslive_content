@@ -1,0 +1,18 @@
+[Unit]
+Description=RSLive heritage geocoder v2
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=rslive-geocoder
+Group=rslive-geocoder
+WorkingDirectory=/opt/rslive-geocoder
+EnvironmentFile=/etc/rslive-geocoder.env
+ExecStart=/opt/rslive-geocoder/.venv/bin/python /opt/rslive-geocoder/geocode_worker.py --env /dev/null
+TimeoutStartSec=10min
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+UMask=0077
