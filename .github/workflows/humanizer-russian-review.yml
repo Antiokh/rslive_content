@@ -9,7 +9,7 @@ permissions:
   pull-requests: write
 
 env:
-  HUMANIZER_SHA: 81af17bcb18ae9364a9f94f4e2f849a68d3b1eee
+  HUMANIZER_SHA: 3139032dae9ed38d9784ab5d3585bf4010e37dab
 
 jobs:
   humanizer:
