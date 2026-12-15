@@ -50,16 +50,35 @@
       "unit": "pdf_page",
       "prior_coverage": "unknown; previous citations do not establish page coverage",
       "fully_processed": [],
-      "partially_processed": [],
+      "partially_processed": [
+        [
+          142,
+          142
+        ]
+      ],
       "read_ranges": [],
       "not_read": [
         [
           1,
+          141
+        ],
+        [
+          143,
           182
         ]
       ],
       "unreadable": [],
-      "next_unit": 1
+      "next_unit": 1,
+      "spot_checks": [
+        {
+          "pdf_page": 142,
+          "printed_page": 141,
+          "place_ids": [
+            "belgrade-cvijeta-zuzoric-russian-art-pavilion"
+          ],
+          "note": "Caption text and render viewed, IX2, IX3, IX5. Archive documents not fully transcribed. Sequential read not advanced; next remains PDF1."
+        }
+      ]
     },
     {
       "id": "S04",
@@ -122,6 +141,18 @@
         [
           59,
           59
+        ],
+        [
+          63,
+          63
+        ],
+        [
+          67,
+          67
+        ],
+        [
+          73,
+          73
         ]
       ],
       "partially_processed": [
@@ -131,31 +162,43 @@
         ],
         [
           14,
-          41
-        ],
-        [
-          42,
           48
         ],
         [
           50,
           58
+        ],
+        [
+          60,
+          62
+        ],
+        [
+          64,
+          66
+        ],
+        [
+          68,
+          72
+        ],
+        [
+          74,
+          80
         ]
       ],
       "read_ranges": [
         [
           1,
-          59
+          80
         ]
       ],
       "not_read": [
         [
-          60,
+          81,
           114
         ]
       ],
       "unreadable": [],
-      "next_unit": 60,
+      "next_unit": 81,
       "page_numbering": "PDF 6–9 = printed V–VIII; PDF 10 onward = printed PDF minus 1",
       "mentions": [
         {
@@ -758,11 +801,11 @@
             16,
             21
           ],
-          "action": "pending_identity",
+          "action": "matched_existing",
           "place_ids": [
             "vrbovski-war-ossuary"
           ],
-          "note": "Введение упоминает только населённый пункт, конкретную экспозицию установить по следующим главам; не считать совпадение доказанным."
+          "note": "Введение упоминает только населённый пункт, конкретную экспозицию установить по следующим главам; не считать совпадение доказанным. PDF60,62,64 подтверждают гробницу."
         },
         {
           "label": "Борча",
@@ -774,11 +817,11 @@
             16,
             21
           ],
-          "action": "pending_identity",
+          "action": "matched_existing",
           "place_ids": [
             "borca-red-army-memorial"
           ],
-          "note": "Введение упоминает только населённый пункт, конкретную экспозицию установить по следующим главам; не считать совпадение доказанным."
+          "note": "Введение упоминает только населённый пункт, конкретную экспозицию установить по следующим главам; не считать совпадение доказанным. PDF67 подтверждает школьный обелиск."
         },
         {
           "label": "Ритопек",
@@ -2420,17 +2463,799 @@
           "action": "excluded_outside_scope",
           "place_ids": [],
           "note": "Зарубежные места упомянуты для контекста белградских объектов."
+        },
+        {
+          "label": "Гробница во Врбовском",
+          "pdf_pages": [
+            60,
+            62,
+            64
+          ],
+          "printed_pages": [
+            59,
+            61,
+            63
+          ],
+          "action": "updated",
+          "place_ids": [
+            "vrbovski-war-ossuary"
+          ],
+          "note": "Danas подтверждает перенос 2006 из частного участка в мраморную гробницу у школы. Старое захоронение требует локализации."
+        },
+        {
+          "label": "Место утраченного памятника в Ковилове",
+          "pdf_pages": [
+            60,
+            61,
+            64,
+            65
+          ],
+          "printed_pages": [
+            59,
+            60,
+            63,
+            64
+          ],
+          "action": "updated",
+          "place_ids": [
+            "kovilovo-soviet-airman-memorial-site"
+          ],
+          "note": "Частный участок у местной дороги, памятник до 1980-х. Координаты в заголовке относятся к поселению, не памятнику."
+        },
+        {
+          "label": "Парк Александрова",
+          "pdf_pages": [
+            61,
+            65,
+            66
+          ],
+          "printed_pages": [
+            60,
+            64,
+            65
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-alexandrov-park"
+          ],
+          "note": "Дата 18.04.2017, террасы, две доски, планировка."
+        },
+        {
+          "label": "Дом Симича — бывшая дипломатическая миссия и памятный знак",
+          "pdf_pages": [
+            61,
+            63,
+            65
+          ],
+          "printed_pages": [
+            60,
+            62,
+            64
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-imperial-russian-legation-marker"
+          ],
+          "note": "Фото знака, расположение на восточной стене. Историческое здание и знак пока одна существующая карточка."
+        },
+        {
+          "label": "Парк Теодора Янковича-Мириевского",
+          "pdf_pages": [
+            62,
+            66
+          ],
+          "printed_pages": [
+            61,
+            65
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-jankovic-mirijevski-park"
+          ],
+          "note": "5,5 га, биография педагога; знак пока инициатива."
+        },
+        {
+          "label": "Коллекция Секуличей",
+          "pdf_pages": [
+            71,
+            78,
+            79
+          ],
+          "printed_pages": [
+            70,
+            77,
+            78
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-sekulic-icon-collection"
+          ],
+          "note": "Русская комната, Луневич, выставка 1928; UNS подтверждает последнюю."
+        },
+        {
+          "label": "Памятник Краснову",
+          "pdf_pages": [
+            72,
+            79
+          ],
+          "printed_pages": [
+            71,
+            78
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-krasnov-monument"
+          ],
+          "note": "Автор, материал, иконография, размеры."
+        },
+        {
+          "label": "Памятник Пушкину",
+          "pdf_pages": [
+            72,
+            79,
+            80
+          ],
+          "printed_pages": [
+            71,
+            78,
+            79
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-pushkin-monument"
+          ],
+          "note": "Дата решения 17.09.2009, высота."
+        },
+        {
+          "label": "Государственный архив и доска Краснову",
+          "pdf_pages": [
+            72,
+            79
+          ],
+          "printed_pages": [
+            71,
+            78
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-state-archives"
+          ],
+          "note": "Мемориальная доска на здании, отдельный памятник напротив."
+        },
+        {
+          "label": "Зал Макавеева",
+          "pdf_pages": [
+            71,
+            72,
+            77,
+            78
+          ],
+          "printed_pages": [
+            70,
+            71,
+            76,
+            77
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-makavejev-hall"
+          ],
+          "note": "ФЕСТ 23.02.2019; Kinoteka подтверждает адрес и зал. Прежняя ссылка на с.99 требует проверки при следующем чтении биографий."
+        },
+        {
+          "label": "Доска русским профессорам юрфака",
+          "pdf_pages": [
+            80
+          ],
+          "printed_pages": [
+            79
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-law-faculty-russian-professors"
+          ],
+          "note": "Фото и ссылка; имена ранее частично перечислены; сверить полный список по увеличенному фото отдельно."
+        },
+        {
+          "label": "Надгробие красноармейца на старом Бежанийском кладбище",
+          "pdf_pages": [
+            67
+          ],
+          "printed_pages": [
+            66
+          ],
+          "action": "updated",
+          "place_ids": [
+            "bezanija-abidov-grave"
+          ],
+          "note": "Фото, точное имя из существующей карточки."
+        },
+        {
+          "label": "Памятник у школы Стевана Сремаца, Борча",
+          "pdf_pages": [
+            67
+          ],
+          "printed_pages": [
+            66
+          ],
+          "action": "updated",
+          "place_ids": [
+            "borca-red-army-memorial"
+          ],
+          "note": "Фото с подписью; подтверждена идентичность экспозиции."
+        },
+        {
+          "label": "Красноармеец в парке Белого дворца",
+          "pdf_pages": [
+            73
+          ],
+          "printed_pages": [
+            72
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-white-palace-red-army-memorial"
+          ],
+          "note": "Фото с подписью, подтверждён конкретный объект; не идентифицирована вторая экспозиция."
+        },
+        {
+          "label": "Иверская часовня",
+          "pdf_pages": [
+            73
+          ],
+          "printed_pages": [
+            72
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-iverskaya-chapel"
+          ],
+          "note": "Фото, дополнен источник."
+        },
+        {
+          "label": "Могила Гартвига",
+          "pdf_pages": [
+            63
+          ],
+          "printed_pages": [
+            62
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-hartwig-grave"
+          ],
+          "note": "Фото, уточнён источник."
+        },
+        {
+          "label": "Мемориальная доска Вербовскому 1988, школа",
+          "pdf_pages": [
+            60,
+            64
+          ],
+          "printed_pages": [
+            59,
+            63
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "vrbovski-verbovsky-school-plaque"
+          ],
+          "note": "Danas и Lobi-info 20.12.2019, отделение ОШ Olga Petrov; сохранность доски после ремонта и точное положение неизвестны."
+        },
+        {
+          "label": "Русско-славянская школа Суворова в митрополичьем дворе",
+          "pdf_pages": [
+            68,
+            74
+          ],
+          "printed_pages": [
+            67,
+            73
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-suvorov-school-metropolitan-court"
+          ],
+          "note": "Радослав Груич, Srpske škole 1718–1739, полный текст: 2.02.1727, а не 1726; старый двор подлежал сносу при фортификации. Точный участок не найден."
+        },
+        {
+          "label": "Выставочный павильон Цвиета Зузорич",
+          "pdf_pages": [
+            71,
+            79
+          ],
+          "printed_pages": [
+            70,
+            78
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-cvijeta-zuzoric-russian-art-pavilion"
+          ],
+          "note": "S06, UNS, S03 PDF142 печ.141 (IX2,3,5), официальный каталог охраны с.40–43. 1928 и 9.03.1930; архивные письма Малявина 1931–1932. Даты фактически состоявшейся выставки Малявина не доказаны письмами."
+        },
+        {
+          "label": "Первоначальное частное захоронение Вербовского",
+          "pdf_pages": [
+            60,
+            64
+          ],
+          "printed_pages": [
+            59,
+            63
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "vrbovski-war-ossuary"
+          ],
+          "note": "Перенос подтверждён Danas; участок/старые пирамидальные памятники не локализованы."
+        },
+        {
+          "label": "Топоним Врбовски и границы поселения",
+          "pdf_pages": [
+            60,
+            64
+          ],
+          "printed_pages": [
+            59,
+            63
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "vrbovski-war-ossuary"
+          ],
+          "note": "Самостоятельная географическая сущность, не точка гробницы. Решить вопрос о записи toponymy, проверить историю наименования."
+        },
+        {
+          "label": "Топоним Ковилово и сельхозхозяйство",
+          "pdf_pages": [
+            60,
+            61,
+            64,
+            65
+          ],
+          "printed_pages": [
+            59,
+            60,
+            63,
+            64
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "kovilovo-soviet-airman-memorial-site"
+          ],
+          "note": "Не дублировать место крушения точкой центра поселения; проверить историческое решение о названии."
+        },
+        {
+          "label": "Место падения самолёта и частный участок Ковилово",
+          "pdf_pages": [
+            61,
+            65
+          ],
+          "printed_pages": [
+            60,
+            64
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "kovilovo-soviet-airman-memorial-site"
+          ],
+          "note": "Точная локализация не установлена."
+        },
+        {
+          "label": "Сава-центр: выступление ансамбля Александрова в 1999",
+          "pdf_pages": [
+            61,
+            66
+          ],
+          "printed_pages": [
+            60,
+            65
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Конкретная площадка указана; подтвердить дату/программу независимым источником."
+        },
+        {
+          "label": "Музей Батинской битвы в Бездане: выступление 1999",
+          "pdf_pages": [
+            61,
+            66
+          ],
+          "printed_pages": [
+            60,
+            65
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Проверить точный музей/мемориальный комплекс, не путать с памятником на хорватском берегу."
+        },
+        {
+          "label": "СПЕНС Нови-Сад: выступление 1999",
+          "pdf_pages": [
+            61,
+            66
+          ],
+          "printed_pages": [
+            60,
+            65
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Проверить дату, зал и программу."
+        },
+        {
+          "label": "Антикварный магазин Луневича",
+          "pdf_pages": [
+            71,
+            78
+          ],
+          "printed_pages": [
+            70,
+            77
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Документирован русский антиквар и покупка икон; имя, адрес и период работы не установлены."
+        },
+        {
+          "label": "Первое российское дипломатическое представительство 1807–1813",
+          "pdf_pages": [
+            68,
+            74
+          ],
+          "printed_pages": [
+            67,
+            73
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "МИД Сербии подтверждает Родофиникина 1807, но адрес миссии не установлен; не объединять с поздним домом Симича."
+        },
+        {
+          "label": "Резиденция Ростислава Михайловича в Белграде XIII в.",
+          "pdf_pages": [
+            68,
+            74
+          ],
+          "printed_pages": [
+            67,
+            73
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Источник описывает город и смерть, но не конкретное здание; место останков неизвестно."
+        },
+        {
+          "label": "Возобновлённый РНИ (2022), Центр РГО (2016), отделение РИО (2025), Рагуза хаб (2026)",
+          "pdf_pages": [
+            69,
+            76
+          ],
+          "printed_pages": [
+            68,
+            75
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Проверить физические адреса учреждений; РГО в предыдущем диапазоне уже зафиксирован по издательскому адресу. Не считать регистрации автоматически отдельными местами."
+        },
+        {
+          "label": "Международная конференция Бессмертного полка 2019",
+          "pdf_pages": [
+            70,
+            76,
+            77
+          ],
+          "printed_pages": [
+            69,
+            75,
+            76
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Указан Белград, не здание проведения."
+        },
+        {
+          "label": "Маршруты шествий 2019: Нови-Сад, Ниш, Крагуевац, Кралево, Ужице, Крушевац, Кикинда, Сомбор, Панчево, Парачин",
+          "pdf_pages": [
+            70,
+            76
+          ],
+          "printed_pages": [
+            69,
+            75
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Города без конкретных маршрутов/мест; проверить отдельные исторически значимые места, не создавать центры городов."
+        },
+        {
+          "label": "Места памяти добровольцев в Косове и Метохии и Сербии",
+          "pdf_pages": [
+            70,
+            77
+          ],
+          "printed_pages": [
+            69,
+            76
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Конкретные объекты в пределах текущего scope в этом тексте не названы."
+        },
+        {
+          "label": "Дом проживания Краснова на Врачаре",
+          "pdf_pages": [
+            72,
+            79
+          ],
+          "printed_pages": [
+            71,
+            78
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-krasnov-vracar-plaque"
+          ],
+          "note": "Есть карточка доски, требуется номер дома и доказательство проживания; не отождествлять автоматически."
+        },
+        {
+          "label": "Улица Николая Краснова",
+          "pdf_pages": [
+            72,
+            79
+          ],
+          "printed_pages": [
+            71,
+            78
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-krasnov-vracar-plaque"
+          ],
+          "note": "Улица уже упомянута в карточке доски; решение о самостоятельном топониме открыто."
+        },
+        {
+          "label": "Места жизни внука и внучки Пушкина в Белграде",
+          "pdf_pages": [
+            72,
+            80
+          ],
+          "printed_pages": [
+            71,
+            79
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Николай Александрович и Наталья Николаевна Быкова; адреса отсутствуют."
+        },
+        {
+          "label": "Старый и новый митрополичий двор",
+          "pdf_pages": [
+            68,
+            74
+          ],
+          "printed_pages": [
+            67,
+            73
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-suvorov-school-metropolitan-court"
+          ],
+          "note": "Различать по историческим планам; в исследовании Груича также упоминается дом матери митрополита, куда Суворов намеревался поселиться."
+        },
+        {
+          "label": "Николай II на верхней террасе",
+          "pdf_pages": [
+            61,
+            65
+          ],
+          "printed_pages": [
+            60,
+            64
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-nicholas-ii-monument"
+          ],
+          "note": "Уже дополнено в итерации 1."
+        },
+        {
+          "label": "Две памятные доски ансамблю Александрова",
+          "pdf_pages": [
+            61,
+            66
+          ],
+          "printed_pages": [
+            60,
+            65
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-alexandrov-park"
+          ],
+          "note": "Описаны в карточке парка; не выделялись как отдельные точки."
+        },
+        {
+          "label": "Памятный знак Янковичу-Мириевскому",
+          "pdf_pages": [
+            62,
+            66
+          ],
+          "printed_pages": [
+            61,
+            65
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-jankovic-mirijevski-park"
+          ],
+          "note": "Только инициатива в S06, не утверждать существование."
+        },
+        {
+          "label": "Русская комната и отдельные иконы Секуличей",
+          "pdf_pages": [
+            71,
+            78,
+            79
+          ],
+          "printed_pages": [
+            70,
+            77,
+            78
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-sekulic-icon-collection"
+          ],
+          "note": "Интерьер и движимые предметы относятся к одной коллекции."
+        },
+        {
+          "label": "Мемориальная доска Краснову на архиве",
+          "pdf_pages": [
+            72,
+            79
+          ],
+          "printed_pages": [
+            71,
+            78
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-state-archives"
+          ],
+          "note": "Связана с существующей карточкой здания."
+        },
+        {
+          "label": "Вечный огонь, кладбище освободителей",
+          "pdf_pages": [
+            69,
+            75,
+            76
+          ],
+          "printed_pages": [
+            68,
+            74,
+            75
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-eternal-flame"
+          ],
+          "note": "Уже обновлено в итерации 1; повторное упоминание."
+        },
+        {
+          "label": "Русский дом — завершение первого шествия 2016",
+          "pdf_pages": [
+            70,
+            76
+          ],
+          "printed_pages": [
+            69,
+            75
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Событие в известном месте; точная дата и программа требуют сверки, не создавать второе здание."
+        },
+        {
+          "label": "Кладбище освободителей — начало шествия 2016",
+          "pdf_pages": [
+            70,
+            76
+          ],
+          "printed_pages": [
+            69,
+            75
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-liberators-cemetery"
+          ],
+          "note": "Событие в известном месте, не отдельный памятник."
+        },
+        {
+          "label": "Маршрут 2016: памятник Вуку, Bulevar kralja Aleksandra, Trg Nikole Pašića, Terazije",
+          "pdf_pages": [
+            70,
+            76
+          ],
+          "printed_pages": [
+            69,
+            75
+          ],
+          "action": "excluded_context",
+          "place_ids": [],
+          "note": "Промежуточные точки шествия; самостоятельная историческая связь не установлена этим фрагментом. Не смешивать с утраченной советской могилой у Вука."
+        },
+        {
+          "label": "Старый/Новый двор, бывшая скупщина, Высшая женская школа, Девичья улица",
+          "pdf_pages": [
+            61,
+            65
+          ],
+          "printed_pages": [
+            60,
+            64
+          ],
+          "action": "excluded_context",
+          "place_ids": [],
+          "note": "Ориентиры парка, самостоятельной связи не установлено этим фрагментом."
+        },
+        {
+          "label": "Этнографический музей, Студентски трг, Красный крест",
+          "pdf_pages": [
+            71,
+            77,
+            78
+          ],
+          "printed_pages": [
+            70,
+            76,
+            77
+          ],
+          "action": "excluded_context",
+          "place_ids": [],
+          "note": "Ориентир и история здания кинотеки, не самостоятельные места российской связи по этому фрагменту."
+        },
+        {
+          "label": "Афон, Вишеград, Мегдан, Столац и Заглавак; Санкт-Петербург, Норк, Бессарабия",
+          "pdf_pages": [
+            62,
+            66,
+            68,
+            70,
+            74,
+            77,
+            80
+          ],
+          "printed_pages": [
+            61,
+            65,
+            67,
+            69,
+            73,
+            76,
+            79
+          ],
+          "action": "excluded_outside_scope",
+          "place_ids": [],
+          "note": "Зарубежные места и биографический контекст; не добавлять в текущий сербский реестр."
         }
       ],
       "counts": {
-        "updated": 26,
-        "inserted": 7,
-        "matched_existing": 18,
-        "pending_identity": 48,
-        "linked_component": 27,
-        "excluded_outside_scope": 2,
+        "updated": 42,
+        "inserted": 10,
+        "matched_existing": 20,
+        "pending_identity": 64,
+        "linked_component": 35,
+        "excluded_outside_scope": 3,
         "excluded_nonidentifiable": 1,
-        "excluded_context": 3,
+        "excluded_context": 6,
         "deferred_navigation": 1
       },
       "external_verification": "partial; historical addresses of Kondakov documented via Milovanović, no independent geometry; remaining tasks tracked",
@@ -2445,9 +3270,15 @@
         "Military Museum dates differ from S06: official museum chronology retained; independently check Cossack regalia location",
         "Petrograd: check earliest name in contemporary press; distinguish 1895 predecessor and 1912 building",
         "Check separate locations of academic institutes, Trade Academy, RNI congress, Suvorin publishing house, Rusko-srpski klub",
-        "Photo Beli Potok already in registry; dates 1946/1947 unresolved"
+        "Photo Beli Potok already in registry; dates 1946/1947 unresolved",
+        "Suvorov school date S06 1726 vs Grujić 1727; locate old metropolitan court",
+        "Vrbovski original grave and 1988 school plaque geometry, survival",
+        "Kovilovo exact memorial site, toponym separate scope",
+        "Aleksandrov ensemble concerts 1999: three venues to corroborate independently",
+        "Lunević antique shop address, Krasnov dwelling, Pushkin descendants' addresses",
+        "S03 archive letter images and full transcription not yet analysed; catalogue caption check only."
       ],
-      "next": "PDF 60 (printed 59), chapter III; prior pending research tasks remain active."
+      "next": "PDF 81 (printed 80), chapter V, biographies; open leads earlier remain."
     },
     {
       "id": "S07",
@@ -2514,34 +3345,35 @@
   },
   "metrics": {
     "pdf_total": 1613,
-    "pdf_read_this_iteration": 18,
-    "pdf_fully_processed": 9,
-    "inserted": 7,
-    "updated": 26,
+    "pdf_read_this_iteration": 21,
+    "pdf_fully_processed": 12,
+    "inserted": 10,
+    "updated": 42,
     "counts": {
-      "updated": 26,
-      "inserted": 7,
-      "matched_existing": 18,
-      "pending_identity": 48,
-      "linked_component": 27,
-      "excluded_outside_scope": 2,
+      "updated": 42,
+      "inserted": 10,
+      "matched_existing": 20,
+      "pending_identity": 64,
+      "linked_component": 35,
+      "excluded_outside_scope": 3,
       "excluded_nonidentifiable": 1,
-      "excluded_context": 3,
+      "excluded_context": 6,
       "deferred_navigation": 1
     },
     "before": {
-      "total": 883,
-      "coordinates": 435,
-      "missing": 448,
-      "public": 0
-    },
-    "after": {
       "total": 885,
       "coordinates": 444,
       "missing": 441,
       "public": 0
     },
-    "pdf_read_cumulative": 59
+    "after": {
+      "total": 893,
+      "coordinates": 454,
+      "missing": 439,
+      "public": 0
+    },
+    "pdf_read_cumulative": 80,
+    "spot_checked_pdf_pages": 1
   },
   "limitations": [
     "Source discovery in main code search and known research branch found no existing coverage ledger; branch draft is not main.",
@@ -2609,6 +3441,68 @@
       "concurrent_changes": "9 coordinate additions by other agents during iteration; own coordinates unchanged",
       "checks": "Independent SELECT for 17 rows: research, nonpublic, duplicate_urls=bad_footnotes=missing_footnotes=0.",
       "limitations": "S06 local PDF text and rendered contact sheets inspected; public flipbook direct open failed. No RGZ/queue writes. No complete external verification."
+    },
+    {
+      "iteration": 3,
+      "date": "2026-12-15",
+      "source": "S06",
+      "read_pdf": [
+        60,
+        80
+      ],
+      "new_mentions": 49,
+      "counts": {
+        "updated": 16,
+        "inserted": 3,
+        "pending_identity": 18,
+        "linked_component": 8,
+        "excluded_context": 3,
+        "excluded_outside_scope": 1
+      },
+      "previous_pending_resolved": [
+        "Vrbovski exposition",
+        "Borča exposition"
+      ],
+      "inserted": 3,
+      "updated": 16,
+      "inserted_ids": [
+        "vrbovski-verbovsky-school-plaque",
+        "belgrade-suvorov-school-metropolitan-court",
+        "belgrade-cvijeta-zuzoric-russian-art-pavilion"
+      ],
+      "updated_ids": [
+        "vrbovski-war-ossuary",
+        "kovilovo-soviet-airman-memorial-site",
+        "belgrade-alexandrov-park",
+        "belgrade-imperial-russian-legation-marker",
+        "belgrade-jankovic-mirijevski-park",
+        "belgrade-sekulic-icon-collection",
+        "belgrade-krasnov-monument",
+        "belgrade-pushkin-monument",
+        "belgrade-state-archives",
+        "belgrade-makavejev-hall",
+        "belgrade-law-faculty-russian-professors",
+        "bezanija-abidov-grave",
+        "borca-red-army-memorial",
+        "belgrade-white-palace-red-army-memorial",
+        "belgrade-iverskaya-chapel",
+        "belgrade-hartwig-grave"
+      ],
+      "before": {
+        "total": 885,
+        "coordinates": 444,
+        "missing": 441,
+        "public": 0
+      },
+      "after": {
+        "total": 893,
+        "coordinates": 454,
+        "missing": 439,
+        "public": 0
+      },
+      "concurrent_changes": "5 other inserts and 10 other coordinate additions",
+      "checks": "Independent SELECT 19/19 research/nonpublic and valid footnotes/sources after removing 3 unused definitions, retaining sources.",
+      "limitations": "S03 PDF142 spot only, no full transcription. Official external PDF screenshot failed. No coordinate changes. Historical exact sites remain pending."
     }
   ]
 }
