@@ -1,8 +1,8 @@
 # Windows PowerShell 5.1 / Windows 10, 11, Server. Run as the intended Windows user.
 [CmdletBinding()]
 param(
-    [string]$WorkerZip = (Join-Path $PSScriptRoot 'rslive_heritage_geocoder_v2.zip'),
-    [string]$RgzZip = (Join-Path $PSScriptRoot 'rgz_geocoder.zip'),
+    [string]$WorkerZip,
+    [string]$RgzZip,
     [string]$InstallDir = (Join-Path $env:LOCALAPPDATA 'RSLive\heritage-geocoder'),
     [ValidateRange(1,1440)][int]$IntervalMinutes = 5,
     [ValidateRange(1,1440)][int]$ExecutionLimitMinutes = 10,
@@ -11,6 +11,8 @@ param(
     [switch]$NoSchedule,
     [switch]$SmokeTest
 )
+if (-not $WorkerZip) { $WorkerZip = Join-Path $PSScriptRoot 'rslive_heritage_geocoder_v2.zip' }
+if (-not $RgzZip) { $RgzZip = Join-Path $PSScriptRoot 'rgz_geocoder.zip' }
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 $TaskName = 'RSLive Heritage Geocoder v2'
