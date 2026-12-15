@@ -1,0 +1,1688 @@
+{
+  "version": 1,
+  "as_of": "2026-12-15",
+  "issue": 526,
+  "method": "Постраничный журнал, единицы — уникальные упоминания/связанные группы, повторные RU/SR версии и фото объединяются. Чтение не равно обработке; старые ссылки в БД не дают автоматически полное покрытие. Только документированные диапазоны этой итерации.",
+  "sources": [
+    {
+      "id": "S01",
+      "file": "1692902052624-649755903.pdf",
+      "sha256": "aab3830ac4d5b05c0fb5b7f7e4cc4123f3ecdfea3b89fa0fcec28c4a0c5988b3",
+      "total_units": 408,
+      "unit": "pdf_page",
+      "prior_coverage": "unknown; previous citations do not establish page coverage",
+      "fully_processed": [],
+      "partially_processed": [],
+      "read_ranges": [],
+      "not_read": [
+        [
+          1,
+          408
+        ]
+      ],
+      "unreadable": [],
+      "next_unit": 1
+    },
+    {
+      "id": "S02",
+      "file": "2002551850-aj_cas_2013_10_txt.pdf",
+      "sha256": "ebbabfb4549dfbdf19fd1be46225a1ad0d2782eb92de08ac8ca29d465613224d",
+      "total_units": 10,
+      "unit": "pdf_page",
+      "prior_coverage": "unknown; previous citations do not establish page coverage",
+      "fully_processed": [],
+      "partially_processed": [],
+      "read_ranges": [],
+      "not_read": [
+        [
+          1,
+          10
+        ]
+      ],
+      "unreadable": [],
+      "next_unit": 1
+    },
+    {
+      "id": "S03",
+      "file": "KATALOG_RUSKA EMIGRACIJA.pdf",
+      "sha256": "54d24b06fa6a63949e88d2474b09b68f8274dd1101bdbbc622c403e2fb459fff",
+      "total_units": 182,
+      "unit": "pdf_page",
+      "prior_coverage": "unknown; previous citations do not establish page coverage",
+      "fully_processed": [],
+      "partially_processed": [],
+      "read_ranges": [],
+      "not_read": [
+        [
+          1,
+          182
+        ]
+      ],
+      "unreadable": [],
+      "next_unit": 1
+    },
+    {
+      "id": "S04",
+      "file": "Zbornik-ist.med_.-knj.-11-2022..pdf",
+      "sha256": "9dc1800b6a7bbd06b8527b78ec9edbd13fbee4e699400e7d11cdc5c1defdcf3e",
+      "total_units": 264,
+      "unit": "pdf_page",
+      "prior_coverage": "unknown; previous citations do not establish page coverage",
+      "fully_processed": [],
+      "partially_processed": [],
+      "read_ranges": [],
+      "not_read": [
+        [
+          1,
+          264
+        ]
+      ],
+      "unreadable": [],
+      "next_unit": 1
+    },
+    {
+      "id": "S05",
+      "file": "2024_rni_arsenjev_ruska_emigracija_knjiga_2_fin.pdf",
+      "sha256": "a0f625bc75664fef9473ebb2555a8ced2d3b67b36389401fbf4e08107ec44cfc",
+      "total_units": 635,
+      "unit": "pdf_page",
+      "prior_coverage": "unknown; previous citations do not establish page coverage",
+      "fully_processed": [],
+      "partially_processed": [],
+      "read_ranges": [],
+      "not_read": [
+        [
+          1,
+          635
+        ]
+      ],
+      "unreadable": [],
+      "next_unit": 1
+    },
+    {
+      "id": "S06",
+      "file": "ЗНАЧАЈ РУСКОГ ИСТОРИЈСКОГ И КУЛТУРНОГ НАСЛЕЂА.pdf",
+      "sha256": "b1bc07414c31ade88a7a11ad5d26829e8622465f969339d8644e4e63889752d7",
+      "total_units": 114,
+      "unit": "pdf_page",
+      "prior_coverage": "unknown; previous citations do not establish page coverage",
+      "fully_processed": [
+        [
+          1,
+          3
+        ],
+        [
+          10,
+          13
+        ]
+      ],
+      "partially_processed": [
+        [
+          4,
+          9
+        ],
+        [
+          14,
+          41
+        ]
+      ],
+      "read_ranges": [
+        [
+          1,
+          41
+        ]
+      ],
+      "not_read": [
+        [
+          42,
+          114
+        ]
+      ],
+      "unreadable": [],
+      "next_unit": 42,
+      "page_numbering": "PDF 6–9 = printed V–VIII; PDF 10 onward = printed PDF minus 1",
+      "mentions": [
+        {
+          "label": "Иверская часовня",
+          "pdf_pages": [
+            25,
+            32,
+            33
+          ],
+          "printed_pages": [
+            24,
+            31,
+            32
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-iverskaya-chapel"
+          ],
+          "note": "Добавлены самостоятельный текст, библиография и точные страницы; координаты не изменены."
+        },
+        {
+          "label": "Монумент Русской славы",
+          "pdf_pages": [
+            23,
+            26,
+            27,
+            35,
+            36
+          ],
+          "printed_pages": [
+            22,
+            25,
+            26,
+            34,
+            35
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-russian-glory-monument"
+          ],
+          "note": "Добавлены самостоятельный текст, библиография и точные страницы; координаты не изменены."
+        },
+        {
+          "label": "Русский некрополь",
+          "pdf_pages": [
+            17,
+            22,
+            27,
+            28,
+            37,
+            38
+          ],
+          "printed_pages": [
+            16,
+            21,
+            26,
+            27,
+            36,
+            37
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Добавлены самостоятельный текст, библиография и точные страницы; координаты не изменены."
+        },
+        {
+          "label": "Кладбище освободителей",
+          "pdf_pages": [
+            14,
+            17,
+            22,
+            24,
+            25,
+            34,
+            35
+          ],
+          "printed_pages": [
+            13,
+            16,
+            21,
+            23,
+            24,
+            33,
+            34
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-liberators-cemetery"
+          ],
+          "note": "Добавлены самостоятельный текст, библиография и точные страницы; координаты не изменены."
+        },
+        {
+          "label": "Вечный огонь",
+          "pdf_pages": [
+            17,
+            22,
+            28,
+            31,
+            36
+          ],
+          "printed_pages": [
+            16,
+            21,
+            27,
+            30,
+            35
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-eternal-flame"
+          ],
+          "note": "Добавлены самостоятельный текст, библиография и точные страницы; координаты не изменены."
+        },
+        {
+          "label": "Вторая молельня, Metohijska 51",
+          "pdf_pages": [
+            26,
+            33
+          ],
+          "printed_pages": [
+            25,
+            32
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-kalmyk-prayer-house-metohijska"
+          ],
+          "note": "Добавлены самостоятельный текст, библиография и точные страницы; координаты не изменены."
+        },
+        {
+          "label": "Первая молельня, Vojislava Ilića 47",
+          "pdf_pages": [
+            26,
+            33
+          ],
+          "printed_pages": [
+            25,
+            32
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-kalmyk-prayer-house-vojislava-ilica"
+          ],
+          "note": "Добавлены самостоятельный текст, библиография и точные страницы; координаты не изменены."
+        },
+        {
+          "label": "Калмыцкий храм и сменившие его дом культуры, Будучност, Хладженье (один участок)",
+          "pdf_pages": [
+            25,
+            26,
+            33,
+            34
+          ],
+          "printed_pages": [
+            24,
+            25,
+            32,
+            33
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-former-kalmyk-buddhist-temple"
+          ],
+          "note": "Добавлены самостоятельный текст, библиография и точные страницы; координаты не изменены."
+        },
+        {
+          "label": "Русская Троицкая церковь",
+          "pdf_pages": [
+            24,
+            29,
+            30,
+            32,
+            40,
+            41
+          ],
+          "printed_pages": [
+            23,
+            28,
+            29,
+            31,
+            39,
+            40
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-russian-church"
+          ],
+          "note": "Добавлены самостоятельный текст, библиография и точные страницы; координаты не изменены."
+        },
+        {
+          "label": "Храм Александра Невского",
+          "pdf_pages": [
+            17,
+            22,
+            30,
+            31,
+            38,
+            39,
+            40
+          ],
+          "printed_pages": [
+            16,
+            21,
+            29,
+            30,
+            37,
+            38,
+            39
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-alexander-nevsky-church"
+          ],
+          "note": "Добавлены самостоятельный текст, библиография и точные страницы; координаты не изменены."
+        },
+        {
+          "label": "Памятник Николаю II",
+          "pdf_pages": [
+            15,
+            29,
+            36,
+            37
+          ],
+          "printed_pages": [
+            14,
+            28,
+            35,
+            36
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-nicholas-ii-monument"
+          ],
+          "note": "Добавлены самостоятельный текст, библиография и точные страницы; координаты не изменены."
+        },
+        {
+          "label": "Театральная площадь — прежняя советская могила и современный знак",
+          "pdf_pages": [
+            25,
+            35
+          ],
+          "printed_pages": [
+            24,
+            34
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-republic-square-soviet-grave-site"
+          ],
+          "note": "S06 и Ангелина Банкович, 2024, с.59–60; точка отсутствует, нужна историческая фотография/план. Для площади Республики также Telegraf 31.05.2020."
+        },
+        {
+          "label": "Славия — прежний мемориал",
+          "pdf_pages": [
+            25,
+            35
+          ],
+          "printed_pages": [
+            24,
+            34
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-slavija-former-soviet-memorial"
+          ],
+          "note": "S06 и Ангелина Банкович, 2024, с.59–60; точка отсутствует, нужна историческая фотография/план. Для площади Республики также Telegraf 31.05.2020."
+        },
+        {
+          "label": "У памятника Вуку Караджичу — прежний мемориал",
+          "pdf_pages": [
+            25,
+            35
+          ],
+          "printed_pages": [
+            24,
+            34
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-vuk-monument-former-soviet-memorial"
+          ],
+          "note": "S06 и Ангелина Банкович, 2024, с.59–60; точка отсутствует, нужна историческая фотография/план. Для площади Республики также Telegraf 31.05.2020."
+        },
+        {
+          "label": "Вход в Старое Саймиште — прежний мемориал",
+          "pdf_pages": [
+            25,
+            35
+          ],
+          "printed_pages": [
+            24,
+            34
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-staro-sajmiste-former-soviet-memorial"
+          ],
+          "note": "S06 и Ангелина Банкович, 2024, с.59–60; точка отсутствует, нужна историческая фотография/план. Для площади Республики также Telegraf 31.05.2020."
+        },
+        {
+          "label": "Добрачина 41 — освящённые фундаменты незавершённой церкви",
+          "pdf_pages": [
+            30,
+            39
+          ],
+          "printed_pages": [
+            29,
+            38
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-dobracina-41-nevsky-foundations"
+          ],
+          "note": "Politika, Dorćolska crkva selica, 2022; не действующий храм; точный участок требует проверки."
+        },
+        {
+          "label": "Монументальные входные ворота",
+          "pdf_pages": [
+            14,
+            17,
+            22,
+            24,
+            34
+          ],
+          "printed_pages": [
+            13,
+            16,
+            21,
+            23,
+            33
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-liberators-cemetery-gate"
+          ],
+          "note": "Прежняя статья уже ссылается на S06 с.33; фото с.13."
+        },
+        {
+          "label": "Памятник красноармейцу",
+          "pdf_pages": [
+            17,
+            22,
+            25,
+            35
+          ],
+          "printed_pages": [
+            16,
+            21,
+            24,
+            34
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-liberators-red-army-statue"
+          ],
+          "note": "Существующая статья уже использует S06 с.34."
+        },
+        {
+          "label": "Могила Гартвига",
+          "pdf_pages": [
+            17,
+            22
+          ],
+          "printed_pages": [
+            16,
+            21
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-hartwig-grave"
+          ],
+          "note": "S06 уже в карточке; с.16 и 21."
+        },
+        {
+          "label": "Могила Алексеева",
+          "pdf_pages": [
+            17,
+            22,
+            28,
+            38
+          ],
+          "printed_pages": [
+            16,
+            21,
+            27,
+            37
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-alekseev-grave"
+          ],
+          "note": "S06 с.37 уже указан."
+        },
+        {
+          "label": "Могила Родзянко",
+          "pdf_pages": [
+            17,
+            22,
+            28,
+            38
+          ],
+          "printed_pages": [
+            16,
+            21,
+            27,
+            37
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-rodzianko-grave"
+          ],
+          "note": "S06 с.37 уже указан."
+        },
+        {
+          "label": "Памятник Пушкину",
+          "pdf_pages": [
+            22
+          ],
+          "printed_pages": [
+            21
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-pushkin-monument"
+          ],
+          "note": "Фото с.21; книга уже используется, дополнить ссылку при обработке раздела IV."
+        },
+        {
+          "label": "Крест Калемегдана",
+          "pdf_pages": [
+            19
+          ],
+          "printed_pages": [
+            18
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-kalemegdan-russian-serbian-cross"
+          ],
+          "note": "S06 с.18 уже в карточке."
+        },
+        {
+          "label": "Бюст Александра Невского",
+          "pdf_pages": [
+            31,
+            40
+          ],
+          "printed_pages": [
+            30,
+            39
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-alexander-nevsky-bust"
+          ],
+          "note": "S06 с.39 уже в карточке."
+        },
+        {
+          "label": "Первый постоянный храм Невского и школа Drvo art",
+          "pdf_pages": [
+            30,
+            38,
+            39
+          ],
+          "printed_pages": [
+            29,
+            37,
+            38
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-first-alexander-nevsky-church-site"
+          ],
+          "note": "S06 с.37–38 уже в карточке."
+        },
+        {
+          "label": "Могила Краснова",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-krasnov-grave"
+          ],
+          "note": "S06 с.36 уже в карточке."
+        },
+        {
+          "label": "Могила Острогорского",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-ostrogorsky-grave"
+          ],
+          "note": "S06 с.36 уже в карточке."
+        },
+        {
+          "label": "Могила Аничкова",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-anichkov-grave"
+          ],
+          "note": "Книга уже используется; добавить с.36 при обработке биографии."
+        },
+        {
+          "label": "Александровский парк",
+          "pdf_pages": [
+            15,
+            17,
+            22,
+            29,
+            36
+          ],
+          "printed_pages": [
+            14,
+            16,
+            21,
+            28,
+            35
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-alexandrov-park"
+          ],
+          "note": "Уже существует; подробное описание с.64–65 ещё не исследовано."
+        },
+        {
+          "label": "Бывшая дипломатическая миссия",
+          "pdf_pages": [
+            29,
+            37
+          ],
+          "printed_pages": [
+            28,
+            36
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-imperial-russian-legation-marker"
+          ],
+          "note": "В существующей карточке историческое место связано с памятным знаком; проверить самостоятельность при разделе III."
+        },
+        {
+          "label": "Народный университет Коларца",
+          "pdf_pages": [
+            17,
+            22
+          ],
+          "printed_pages": [
+            16,
+            21
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-kolarac-foundation"
+          ],
+          "note": "Выставка 21.04.2026; при биографическом разделе дополнить событие и источник."
+        },
+        {
+          "label": "Памятник советским ветеранам на Авале",
+          "pdf_pages": [
+            19
+          ],
+          "printed_pages": [
+            18
+          ],
+          "action": "pending_source_update",
+          "place_ids": [
+            "avala-soviet-veterans-memorial"
+          ],
+          "note": "Фотография с.18 подтверждает объект; S06 ранее отсутствовал в карточке, добавить после сверки других страниц."
+        },
+        {
+          "label": "Врбовски",
+          "pdf_pages": [
+            17,
+            22
+          ],
+          "printed_pages": [
+            16,
+            21
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "vrbovski-war-ossuary"
+          ],
+          "note": "Введение упоминает только населённый пункт, конкретную экспозицию установить по следующим главам; не считать совпадение доказанным."
+        },
+        {
+          "label": "Борча",
+          "pdf_pages": [
+            17,
+            22
+          ],
+          "printed_pages": [
+            16,
+            21
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "borca-red-army-memorial"
+          ],
+          "note": "Введение упоминает только населённый пункт, конкретную экспозицию установить по следующим главам; не считать совпадение доказанным."
+        },
+        {
+          "label": "Ритопек",
+          "pdf_pages": [
+            17,
+            22
+          ],
+          "printed_pages": [
+            16,
+            21
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "ritopek-war-ossuary-memorial"
+          ],
+          "note": "Введение упоминает только населённый пункт, конкретную экспозицию установить по следующим главам; не считать совпадение доказанным."
+        },
+        {
+          "label": "Лештане",
+          "pdf_pages": [
+            17,
+            22
+          ],
+          "printed_pages": [
+            16,
+            21
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "lestane-soviet-yugoslav-memorial"
+          ],
+          "note": "Введение упоминает только населённый пункт, конкретную экспозицию установить по следующим главам; не считать совпадение доказанным."
+        },
+        {
+          "label": "Две экспозиции во дворцовом комплексе Дединье",
+          "pdf_pages": [
+            17,
+            22
+          ],
+          "printed_pages": [
+            16,
+            21
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-royal-palace",
+            "belgrade-white-palace-red-army-memorial"
+          ],
+          "note": "Конкретные объекты экспозиций не названы, кандидаты в реестре не подтверждены этим фрагментом."
+        },
+        {
+          "label": "Захоронение: Лукомский Виктор",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Анагности Пётр",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Самойлов Григорий",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Кульбакин Степан",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Тарановский Фёдор",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Троицкий Сергей",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Пио-Ульский Георгий",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Фармаковский Владимир",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Брандт Александр",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Салтыков Николай",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Билимович Антон",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Кирсанова Нина",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Полонская Тамара",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Оленина Марина",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Эрдели Наталия",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Драусаль София",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Янчевецкая Ольга",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Иванников Михаил",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Колесников Степан",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Захоронение: Шейка Леонид",
+          "pdf_pages": [
+            27,
+            37
+          ],
+          "printed_pages": [
+            26,
+            36
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Книга указывает погребение в некрополе; отдельный участок/могила и идентификация по кладбищенскому реестру необходимы. Пока не создавать индивидуальную карточку."
+        },
+        {
+          "label": "Мемориальное захоронение: Иван Александрович Стрижов",
+          "pdf_pages": [
+            24,
+            34
+          ],
+          "printed_pages": [
+            23,
+            33
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-liberators-cemetery"
+          ],
+          "note": "Назван в книге среди погребённых; уточнить конкретную плиту и запись некрополя."
+        },
+        {
+          "label": "Мемориальное захоронение: Виктор Ильич Заварухин",
+          "pdf_pages": [
+            24,
+            34
+          ],
+          "printed_pages": [
+            23,
+            33
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-liberators-cemetery"
+          ],
+          "note": "Назван в книге среди погребённых; уточнить конкретную плиту и запись некрополя."
+        },
+        {
+          "label": "Мемориальное захоронение: Евгений Петрович Иванушкин",
+          "pdf_pages": [
+            24,
+            34
+          ],
+          "printed_pages": [
+            23,
+            33
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-liberators-cemetery"
+          ],
+          "note": "Назван в книге среди погребённых; уточнить конкретную плиту и запись некрополя."
+        },
+        {
+          "label": "Мемориальное захоронение: Константин Фёдорович Безделов",
+          "pdf_pages": [
+            24,
+            34
+          ],
+          "printed_pages": [
+            23,
+            33
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-liberators-cemetery"
+          ],
+          "note": "Назван в книге среди погребённых; уточнить конкретную плиту и запись некрополя."
+        },
+        {
+          "label": "Центр РГО, Земун, Vojvođanska 1",
+          "pdf_pages": [
+            4,
+            5
+          ],
+          "printed_pages": [
+            null,
+            null
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Издательский адрес 2026; историческое/современное физическое учреждение проверить отдельно."
+        },
+        {
+          "label": "Национальный совет русской национальной меньшинства, Панчево",
+          "pdf_pages": [
+            17,
+            22
+          ],
+          "printed_pages": [
+            16,
+            21
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Выставка 30.05.2026; адрес и место проведения не установлены."
+        },
+        {
+          "label": "Объединение ветеранов НОВ, Новый Белград",
+          "pdf_pages": [
+            17,
+            22
+          ],
+          "printed_pages": [
+            16,
+            21
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Выставка 9–11.05.2026; конкретное здание не установлено."
+        },
+        {
+          "label": "Географический факультет Белградского университета",
+          "pdf_pages": [
+            17,
+            22
+          ],
+          "printed_pages": [
+            16,
+            21
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Выставка 16–19.06.2026; проверить корпус и самостоятельную историческую связь."
+        },
+        {
+          "label": "Белградская городская библиотека",
+          "pdf_pages": [
+            17,
+            22
+          ],
+          "printed_pages": [
+            16,
+            21
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Выставка 3–30.08.2026; уточнить помещение."
+        },
+        {
+          "label": "Кирпичные заводы Милоша Ячимовича",
+          "pdf_pages": [
+            25,
+            26,
+            33
+          ],
+          "printed_pages": [
+            24,
+            25,
+            32
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Трудоустройство калмыков; неизвестны число предприятий, адреса, границы."
+        },
+        {
+          "label": "Поселение и дома калмыков на земле Ячимовича",
+          "pdf_pages": [
+            26,
+            33
+          ],
+          "printed_pages": [
+            25,
+            32
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Уточнить участки, названия улиц, конкретные дома."
+        },
+        {
+          "label": "Первоначальное место богослужений русской общины до Троицкой церкви",
+          "pdf_pages": [
+            29,
+            40
+          ],
+          "printed_pages": [
+            28,
+            39
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Близ современного храма; первая служба 7.09.1920; нет адреса."
+        },
+        {
+          "label": "Походная церковь Черняева 1876–1877",
+          "pdf_pages": [
+            30,
+            38,
+            39
+          ],
+          "printed_pages": [
+            29,
+            37,
+            38
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Передвижное сооружение; места стоянок требуют отдельной идентификации. Politika 2022 называет Великую пияцу, двор Великой казармы, Соборную церковь, Великую школу; проверить последовательно."
+        },
+        {
+          "label": "Мастерская Бориса Селянко",
+          "pdf_pages": [
+            31,
+            39
+          ],
+          "printed_pages": [
+            30,
+            38
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Иконы для Невского храма, адрес мастерской не назван."
+        },
+        {
+          "label": "Гибель моряков Тирасполя у Кладово",
+          "pdf_pages": [
+            27,
+            36
+          ],
+          "printed_pages": [
+            26,
+            35
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Историческое событие, конкретная точка и место первоначального захоронения неизвестны."
+        },
+        {
+          "label": "Министерство строительства в Белграде (служба Сташевского)",
+          "pdf_pages": [
+            25,
+            32
+          ],
+          "printed_pages": [
+            24,
+            31
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Название учреждения не идентифицирует конкретное историческое здание."
+        },
+        {
+          "label": "Надгробие митрополита Антония в крипте",
+          "pdf_pages": [
+            25,
+            32
+          ],
+          "printed_pages": [
+            24,
+            31
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-iverskaya-chapel"
+          ],
+          "note": "Физически часть часовни; уже описано; отдельная карточка возможна лишь при решении о дроблении."
+        },
+        {
+          "label": "Могила Врангеля",
+          "pdf_pages": [
+            30,
+            41
+          ],
+          "printed_pages": [
+            29,
+            40
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-church"
+          ],
+          "note": "Физически внутри храма, добавлено в статью; отдельная карточка не создана."
+        },
+        {
+          "label": "Мраморная доска Николаю II и добровольцам",
+          "pdf_pages": [
+            31,
+            39
+          ],
+          "printed_pages": [
+            30,
+            38
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-alexander-nevsky-church"
+          ],
+          "note": "Добавлена в статью как часть интерьера."
+        },
+        {
+          "label": "Мраморная мемориальная часовня выпускников Пажеского корпуса",
+          "pdf_pages": [
+            31,
+            39
+          ],
+          "printed_pages": [
+            30,
+            38
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-alexander-nevsky-church"
+          ],
+          "note": "Добавлена как часть интерьера."
+        },
+        {
+          "label": "Памятник Партизан на вечной страже",
+          "pdf_pages": [
+            25,
+            35
+          ],
+          "printed_pages": [
+            24,
+            34
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-liberators-red-army-statue"
+          ],
+          "note": "Парный памятник 1988 года, уже описан в существующей статье; отдельная прямая связь с СССР не установлена."
+        },
+        {
+          "label": "Новое кладбище и четыре русских участка",
+          "pdf_pages": [
+            17,
+            22,
+            27,
+            37,
+            38
+          ],
+          "printed_pages": [
+            16,
+            21,
+            26,
+            36,
+            37
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Родительский комплекс, не создавать повтор Русского некрополя."
+        },
+        {
+          "label": "Горажде, Салоникский фронт, Будапешт, Брчко и зарубежные места",
+          "pdf_pages": [
+            24,
+            27,
+            34,
+            36
+          ],
+          "printed_pages": [
+            23,
+            26,
+            33,
+            35
+          ],
+          "action": "excluded_outside_scope",
+          "place_ids": [],
+          "note": "Места за границами Сербии; связь с белградской костницей/кладбищем сохранена без отдельных карточек."
+        },
+        {
+          "label": "Схематическая карта с безымянными точками и кластерами",
+          "pdf_pages": [
+            18
+          ],
+          "printed_pages": [
+            17
+          ],
+          "action": "excluded_nonidentifiable",
+          "place_ids": [],
+          "note": "Не геокодировать по схеме; ни одна точка не подписана."
+        },
+        {
+          "label": "Огульные исторические/геополитические топонимы предисловия, обложка, титулы",
+          "pdf_pages": [
+            1,
+            2,
+            3,
+            10,
+            11,
+            12,
+            13
+          ],
+          "printed_pages": [
+            null,
+            null,
+            null,
+            9,
+            10,
+            11,
+            12
+          ],
+          "action": "excluded_context",
+          "place_ids": [],
+          "note": "Не названы отдельные места с доказуемой связью; обложка иллюстративна."
+        },
+        {
+          "label": "Оглавления сербское и русское",
+          "pdf_pages": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "printed_pages": [
+            "V",
+            "VI",
+            "VII",
+            "VIII"
+          ],
+          "action": "deferred_navigation",
+          "place_ids": [],
+          "note": "Не считать заголовки самостоятельными находками до чтения соответствующих разделов."
+        },
+        {
+          "label": "Иконостас, двери и паникадило, первоначально предназначенные для Опленаца; картина Матейко",
+          "pdf_pages": [
+            30,
+            31,
+            39,
+            40
+          ],
+          "printed_pages": [
+            29,
+            30,
+            38,
+            39
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-alexander-nevsky-church"
+          ],
+          "note": "Перемещённые/движимые предметы, не отдельные физические места; связь Опленаца уточнить по другим источникам."
+        }
+      ],
+      "counts": {
+        "updated": 11,
+        "inserted": 5,
+        "matched_existing": 15,
+        "pending_source_update": 1,
+        "pending_identity": 41,
+        "linked_component": 7,
+        "excluded_outside_scope": 1,
+        "excluded_nonidentifiable": 1,
+        "excluded_context": 1,
+        "deferred_navigation": 1
+      },
+      "external_verification": "partial; see unresolved and source notes; geometry not verified",
+      "unresolved": [
+        "818 vs 976 Soviet burials in same source; do not copy numerical conflict",
+        "Kalmyk temple date 1929–1940 conflicts with later narrative; verify end of use",
+        "Nevsky architects: archive-based chapter confirms Popović and Androsov revision 1926, Babić and Androsov completion; screenshot unavailable",
+        "Public flipbook and library landing URL inaccessible to web tool; original local PDF read",
+        "Further source/identity work for pending mentions; resume 42 only after revisiting remaining tasks for 4–41 or mark still partial"
+      ],
+      "next": "PDF 42 (printed 41), chapter II; pending mentions from earlier pages remain active."
+    },
+    {
+      "id": "S07",
+      "file": "Русский Белград.zip",
+      "sha256": "46480c42706c38f3f32ab589bb73a994023f7ac9c7b63ca6371cfcce8294e933",
+      "total_units": 82,
+      "unit": "nonempty_docx_paragraphs",
+      "prior_coverage": "unknown; previous citations do not establish page coverage",
+      "fully_processed": [],
+      "partially_processed": [],
+      "read_ranges": [],
+      "not_read": [
+        [
+          1,
+          82
+        ]
+      ],
+      "unreadable": [],
+      "next_unit": 1
+    },
+    {
+      "id": "S08",
+      "file": "Косик В.И. Что мне до вас, мостовые Белграда__ Очерки о русской эмиграции в Белграде (1920-1950-е годы)",
+      "sha256": "9ae1c361436e7ae7fc3d3297bc63c5a187c60ad492082c0f7908dfa3016090e7",
+      "total_units": 1,
+      "unit": "mhtml_chapter",
+      "prior_coverage": "unknown; previous citations do not establish page coverage",
+      "fully_processed": [],
+      "partially_processed": [],
+      "read_ranges": [],
+      "not_read": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unreadable": [],
+      "next_unit": 1
+    },
+    {
+      "id": "S09",
+      "file": "Rus_nasl_download.json",
+      "sha256": "06c7f787dac8ab9e2b0b8fa74fc1047aba6218995e89c37fbc85ba4bd0185444",
+      "total_units": 1,
+      "unit": "html_snapshot",
+      "prior_coverage": "unknown; previous citations do not establish page coverage",
+      "fully_processed": [],
+      "partially_processed": [],
+      "read_ranges": [],
+      "not_read": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unreadable": [],
+      "next_unit": 1
+    }
+  ],
+  "technical_source": {
+    "id": "T01",
+    "file": "rgz_geocoder.zip",
+    "coverage": "Not a historical document; no geography writes this iteration."
+  },
+  "metrics": {
+    "pdf_total": 1613,
+    "pdf_read_this_iteration": 41,
+    "pdf_fully_processed": 7,
+    "inserted": 5,
+    "updated": 11,
+    "counts": {
+      "updated": 11,
+      "inserted": 5,
+      "matched_existing": 15,
+      "pending_source_update": 1,
+      "pending_identity": 41,
+      "linked_component": 7,
+      "excluded_outside_scope": 1,
+      "excluded_nonidentifiable": 1,
+      "excluded_context": 1,
+      "deferred_navigation": 1
+    },
+    "before": {
+      "total": 873,
+      "coordinates": 421,
+      "missing": 452,
+      "public": 0
+    },
+    "after": {
+      "total": 878,
+      "coordinates": 421,
+      "missing": 457,
+      "public": 0
+    }
+  },
+  "limitations": [
+    "Source discovery in main code search and known research branch found no existing coverage ledger; branch draft is not main.",
+    "Other sources not independently read this iteration. Prior work documented only as citations, not complete page ranges.",
+    "Unresolved entries are not claimed fully processed. Some group mentions and TOC entries require further disambiguation; no claim of exhaustive enumeration of raw occurrences."
+  ]
+}
