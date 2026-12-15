@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 env:
-  HUMANIZER_SHA: 81af17bcb18ae9364a9f94f4e2f849a68d3b1eee
+  HUMANIZER_SHA: 3139032dae9ed38d9784ab5d3585bf4010e37dab
 
 jobs:
   contract:
@@ -62,4 +62,106 @@ jobs:
           assert data['editor_count'] == 8
           assert data['public_machine_status_exposed'] is False
           print('Оценка всей статьи: OK')
+          PY
+
+      - name: Проверка SAR через действующий адаптер MDX
+        run: |
+          python3 - <<'PY'
+          import importlib.util
+          from pathlib import Path
+          spec = importlib.util.spec_from_file_location("rslive_review", ".github/scripts/humanizer_pr_review.py")
+          module = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(module)
+          humanizer = module.load_humanizer(Path("/tmp/humanizer_russian"))
+          raw = """---
+          title: Проверка документов
+          hiddenNote: Это про свободу выбора.
+          ---
+
+          Честная оговорка. Проверили 12 сценариев.
+          """
+          report = module.run_report(humanizer, module.editorial_input(raw)[0])
+          sar = [row for row in report["findings"] if row["rule_id"].startswith("SAR-")]
+          assert [row["rule_id"] for row in sar] == ["SAR-R05"], sar
+          row = sar[0]
+          assert row["source_namespace"] == "SAR" and row["reviewer_id"] == "ilyakhov", row
+          assert row["automation_level"] == "EXTENDED_SOFT" and row["verdict"] == "REVIEW", row
+          assert module.visible_title(row, "ilyakhov") == "оценочный анонс вместо содержания", row
+          assert "upstream/" not in module.visible_reason(row), row
+          print("SAR: MDX, provenance, Russian public title, nonblocking verdict OK")
+          PY
+
+      - name: Пробный отзыв по реальному контентному PR 612
+        run: |
+          # Pinned, public historical comparison; no checkout or execution of PR code.
+          # Only changed Markdown/MDX content is read as data.
+          git fetch --no-tags --depth=1 origin 6966aec63e069915ea931a4ccee589daa0bfa83e 6dad817dd8336cc9a9d6c397e069554f0b752769
+          python3 - <<'PY'
+          import subprocess
+          from pathlib import Path
+          base = "6966aec63e069915ea931a4ccee589daa0bfa83e"
+          head = "6dad817dd8336cc9a9d6c397e069554f0b752769"
+          names = subprocess.check_output(["git", "diff", "--name-only", "-z", "--diff-filter=ACMR", base, head, "--", "src/content/docs/"]).decode("utf-8").split("\0")
+          files = [p for p in names if p.startswith("src/content/docs/") and p.endswith(".mdx")]
+          assert files, "No real MDX files in comparison"
+          for label, ref in (("base", base), ("head", head)):
+              root = Path("/tmp/sar-live") / label
+              for name in files:
+                  result = subprocess.run(["git", "show", f"{ref}:{name}"], capture_output=True)
+                  if result.returncode != 0:
+                      if label == "base":
+                          continue
+                      raise RuntimeError(f"Cannot read {ref}:{name}")
+                  out = root / name
+                  out.parent.mkdir(parents=True, exist_ok=True)
+                  out.write_bytes(result.stdout)
+          Path("/tmp/sar-live/files.txt").write_text("\n".join(files), encoding="utf-8")
+          print(f"Real PR 612: {len(files)} changed MDX files")
+          PY
+          python3 .github/scripts/humanizer_pr_review.py \
+            --humanizer-root /tmp/humanizer_russian \
+            --base-root /tmp/sar-live/base \
+            --head-root /tmp/sar-live/head \
+            --files /tmp/sar-live/files.txt \
+            --output /tmp/sar-live/review.md
+          cat /tmp/sar-live/review.md >> "$GITHUB_STEP_SUMMARY"
+          cat /tmp/sar-live/review.md
+
+      - name: Диагностика SAR по полному реальному корпусу
+        run: |
+          python3 - <<'PY'
+          import importlib.util
+          import json
+          from collections import Counter
+          from pathlib import Path
+          spec = importlib.util.spec_from_file_location("rslive_review", ".github/scripts/humanizer_pr_review.py")
+          module = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(module)
+          module.load_humanizer(Path("/tmp/humanizer_russian"))
+          from lint_sarycheva import review
+          root = Path("/tmp/sar-live")
+          names = (root / "files.txt").read_text(encoding="utf-8").splitlines()
+          totals = {"base": Counter(), "head": Counter()}
+          pages = {"base": 0, "head": 0}
+          affected = {"base": 0, "head": 0}
+          examples = []
+          for label in ("base", "head"):
+              for name in names:
+                  path = root / label / name
+                  if not path.is_file():
+                      continue
+                  raw = path.read_text(encoding="utf-8")
+                  if not module.is_russian_page(name, raw):
+                      continue
+                  pages[label] += 1
+                  findings = review(module.editorial_input(raw)[0])["findings"]
+                  affected[label] += bool(findings)
+                  totals[label].update(row["rule_id"] for row in findings)
+                  if label == "head" and findings:
+                      examples.extend({"path": name, "rule": row["rule_id"], "excerpt": row["excerpt"]} for row in findings)
+          result = {"pages": pages, "pages_with_sar": affected, "sar_counts": totals,
+                    "head_examples": examples[:30]}
+          print("SAR_CORPUS_DIAGNOSTIC=" + json.dumps(result, ensure_ascii=False))
+          assert pages["head"] > 0
+          # Counts are observational, not success criteria or a target score.
           PY
