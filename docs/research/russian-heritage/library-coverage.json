@@ -114,6 +114,14 @@
         [
           10,
           13
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          59,
+          59
         ]
       ],
       "partially_processed": [
@@ -124,22 +132,30 @@
         [
           14,
           41
+        ],
+        [
+          42,
+          48
+        ],
+        [
+          50,
+          58
         ]
       ],
       "read_ranges": [
         [
           1,
-          41
+          59
         ]
       ],
       "not_read": [
         [
-          42,
+          60,
           114
         ]
       ],
       "unreadable": [],
-      "next_unit": 42,
+      "next_unit": 60,
       "page_numbering": "PDF 6–9 = printed V–VIII; PDF 10 onward = printed PDF minus 1",
       "mentions": [
         {
@@ -726,11 +742,11 @@
           "printed_pages": [
             18
           ],
-          "action": "pending_source_update",
+          "action": "updated",
           "place_ids": [
             "avala-soviet-veterans-memorial"
           ],
-          "note": "Фотография с.18 подтверждает объект; S06 ранее отсутствовал в карточке, добавить после сверки других страниц."
+          "note": "Фотография с.18 подтверждает объект; S06 ранее отсутствовал в карточке, добавить после сверки других страниц. Итерация 2: добавлена ссылка S06, фото с.18."
         },
         {
           "label": "Врбовски",
@@ -790,11 +806,11 @@
             16,
             21
           ],
-          "action": "pending_identity",
+          "action": "matched_existing",
           "place_ids": [
             "lestane-soviet-yugoslav-memorial"
           ],
-          "note": "Введение упоминает только населённый пункт, конкретную экспозицию установить по следующим главам; не считать совпадение доказанным."
+          "note": "Введение упоминает только населённый пункт, конкретную экспозицию установить по следующим главам; не считать совпадение доказанным. Фото и подпись PDF59 разрешают идентификацию экспозиции."
         },
         {
           "label": "Две экспозиции во дворцовом комплексе Дединье",
@@ -1562,29 +1578,876 @@
             "belgrade-alexander-nevsky-church"
           ],
           "note": "Перемещённые/движимые предметы, не отдельные физические места; связь Опленаца уточнить по другим источникам."
+        },
+        {
+          "label": "Гостиница Москва, дворец общества Россия",
+          "pdf_pages": [
+            42,
+            48,
+            50,
+            51
+          ],
+          "printed_pages": [
+            41,
+            47,
+            49,
+            50
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-hotel-moskva"
+          ],
+          "note": "Фасадный рельеф, майолика Жолнаи, реставрация Самойлова 1970–1972."
+        },
+        {
+          "label": "Гранд-отель Петроград и предшествующая гостиница на том же месте",
+          "pdf_pages": [
+            42,
+            51,
+            52
+          ],
+          "printed_pages": [
+            41,
+            50,
+            51
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-petrograd-hotel"
+          ],
+          "note": "Раннее здание 1895 и новая постройка 1912; название ранней гостиницы проверить по прессе эпохи."
+        },
+        {
+          "label": "Военный музей — прежнее здание Военно-географического института",
+          "pdf_pages": [
+            42,
+            43,
+            52
+          ],
+          "printed_pages": [
+            41,
+            42,
+            51
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-military-museum"
+          ],
+          "note": "Кубанские реликвии по S06; официальный музей подтверждает 1924–1928 и переезд 1955, адаптацию 1956–1959, против дат S06 1924–1926 и 1961. Независимая проверка хранения регалий нужна."
+        },
+        {
+          "label": "Дворец Русский царь и прежняя кафана",
+          "pdf_pages": [
+            44,
+            45,
+            52,
+            53
+          ],
+          "printed_pages": [
+            43,
+            44,
+            51,
+            52
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-ruski-car-building"
+          ],
+          "note": "Две версии происхождения названия, клуб Варьете в подвале."
+        },
+        {
+          "label": "Редакция Новое время и издательство М. Суворин и Ко",
+          "pdf_pages": [
+            43,
+            44,
+            54,
+            55
+          ],
+          "printed_pages": [
+            42,
+            43,
+            53,
+            54
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-novoe-vremya-editorial-site"
+          ],
+          "note": "Основание издательства 1925; его собственный адрес отдельно неизвестен."
+        },
+        {
+          "label": "Первый Казбек на Скадарской",
+          "pdf_pages": [
+            45,
+            56
+          ],
+          "printed_pages": [
+            44,
+            55
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-kazbek-club-skadarska"
+          ],
+          "note": "Старый клуб до 1934; здание-преемник — Bulevar despota Stefana 10 / Braće Jugovića 21, официальный индекс реестра, решение 73/07. Не отождествлять вход или точный фундамент с современной адресной точкой."
+        },
+        {
+          "label": "Второй Казбек на Цветной площади",
+          "pdf_pages": [
+            45,
+            56
+          ],
+          "printed_pages": [
+            44,
+            55
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-kazbek-club-cvetni-trg"
+          ],
+          "note": "Добавлены сведения о выступлениях; конкретный номер здания ещё неизвестен."
+        },
+        {
+          "label": "Общежитие короля Александра I",
+          "pdf_pages": [
+            47,
+            58
+          ],
+          "printed_pages": [
+            46,
+            57
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-king-alexander-dormitory"
+          ],
+          "note": "Закладка 9.05.1926, петербургские образцы ампира."
+        },
+        {
+          "label": "Русский дом",
+          "pdf_pages": [
+            42,
+            46,
+            47,
+            50,
+            55,
+            56
+          ],
+          "printed_pages": [
+            41,
+            45,
+            46,
+            49,
+            54,
+            55
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Авторство Баумгартена, учреждения и домовая церковь."
+        },
+        {
+          "label": "Русский научный институт в Академии",
+          "pdf_pages": [
+            45,
+            46,
+            56,
+            57
+          ],
+          "printed_pages": [
+            44,
+            45,
+            55,
+            56
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-sanu-palace"
+          ],
+          "note": "Даты основания/открытия, первый председатель Спекторский; после 1933 — Русский дом."
+        },
+        {
+          "label": "Русско-сербский клуб и комитет помощи",
+          "pdf_pages": [
+            47,
+            57,
+            58
+          ],
+          "printed_pages": [
+            46,
+            56,
+            57
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-russian-serbian-club-site"
+          ],
+          "note": "Благотворительность, названия и Лука Челович; разные прежние адреса описаны в существующей статье, без отдельного нового места."
+        },
+        {
+          "label": "Памятник Стефану Немане",
+          "pdf_pages": [
+            42,
+            51,
+            52
+          ],
+          "printed_pages": [
+            41,
+            50,
+            51
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-stefan-nemanja-monument"
+          ],
+          "note": "23 м согласно S06."
+        },
+        {
+          "label": "Бюст Александра Невского",
+          "pdf_pages": [
+            49
+          ],
+          "printed_pages": [
+            48
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-alexander-nevsky-bust"
+          ],
+          "note": "Фото и ссылка; дополнительно страницы 30,39."
+        },
+        {
+          "label": "Последнее известное помещение Института Кондакова — Cvijićeva 61",
+          "pdf_pages": [
+            43,
+            53,
+            54
+          ],
+          "printed_pages": [
+            42,
+            52,
+            53
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-kondakov-institute-site"
+          ],
+          "note": "Адрес из Анналов 1940 и АЈ 66-3272-2469, 30.11.1940. Геометрия не установлена."
+        },
+        {
+          "label": "Институт Кондакова, Cvijićeva 46, 1938",
+          "pdf_pages": [
+            43,
+            53,
+            54
+          ],
+          "printed_pages": [
+            42,
+            52,
+            53
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-kondakov-institute-cvijiceva-46"
+          ],
+          "note": "М. Б. Миловановић, 2024, с.284–286; АЈ 66-416-672, №30, 23.11.1938. S06 не называет адреса. Проверить историческую нумерацию."
+        },
+        {
+          "label": "Институт Кондакова, Kneza Pavla 104, 1939",
+          "pdf_pages": [
+            43,
+            53,
+            54
+          ],
+          "printed_pages": [
+            42,
+            52,
+            53
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-kondakov-institute-kneza-pavla-104"
+          ],
+          "note": "М. Б. Миловановић, 2024, с.284–286; АЈ 66-3272-2469, 21.04.1939; трёхкомнатная квартира. Нынешняя улица Bulevar despota Stefana, номер/участок не сверены."
+        },
+        {
+          "label": "Главный железнодорожный вокзал — ориентир Петрограда",
+          "pdf_pages": [
+            42,
+            51
+          ],
+          "printed_pages": [
+            41,
+            50
+          ],
+          "action": "excluded_context",
+          "place_ids": [],
+          "note": "В данном фрагменте самостоятельная русская связь вокзала не доказана; не добавлять по соседству."
+        },
+        {
+          "label": "Новое здание Военно-географического института на Мие Ковачевича",
+          "pdf_pages": [
+            43,
+            52
+          ],
+          "printed_pages": [
+            42,
+            51
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Установить независимую русскую связь нового здания/работавших в нём специалистов; сам факт переезда недостаточен."
+        },
+        {
+          "label": "Археологический институт САН, 1947",
+          "pdf_pages": [
+            43,
+            54
+          ],
+          "printed_pages": [
+            42,
+            53
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Работа бывших сотрудников Института Кондакова; выяснить исторические помещения и конкретных сотрудников."
+        },
+        {
+          "label": "Институт византологии САН, 1948",
+          "pdf_pages": [
+            43,
+            54
+          ],
+          "printed_pages": [
+            42,
+            53
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Связь с Острогорским и бывшими сотрудниками Института Кондакова; установить помещение."
+        },
+        {
+          "label": "Торговая академия Белграда",
+          "pdf_pages": [
+            45,
+            57
+          ],
+          "printed_pages": [
+            44,
+            56
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Русские профессора — учредители РНИ; нужны имена и адрес здания."
+        },
+        {
+          "label": "IV съезд русских академических организаций, сентябрь 1928",
+          "pdf_pages": [
+            45,
+            56
+          ],
+          "printed_pages": [
+            44,
+            55
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-sanu-palace"
+          ],
+          "note": "Место заседаний не установлено данным фрагментом; открытие РНИ нельзя автоматически приравнять к месту всех заседаний."
+        },
+        {
+          "label": "Издательство М. Суворин и Ко, 1925",
+          "pdf_pages": [
+            44,
+            55
+          ],
+          "printed_pages": [
+            43,
+            54
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-novoe-vremya-editorial-site"
+          ],
+          "note": "В статье сохранена организационная связь. Отдельные помещения/типография не установлены."
+        },
+        {
+          "label": "Здание второго Казбека у Цветной площади",
+          "pdf_pages": [
+            45,
+            56
+          ],
+          "printed_pages": [
+            44,
+            55
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-kazbek-club-cvetni-trg"
+          ],
+          "note": "Нужно найти номер дома и историческое подтверждение."
+        },
+        {
+          "label": "Русско-сербский клуб — Francuska 14 и смена помещений",
+          "pdf_pages": [
+            47,
+            57,
+            58
+          ],
+          "printed_pages": [
+            46,
+            56,
+            57
+          ],
+          "action": "pending_identity",
+          "place_ids": [
+            "belgrade-russian-serbian-club-site"
+          ],
+          "note": "Разные адреса из прежних источников; проверить самостоятельность каждого места, их тождество существующим зданиям."
+        },
+        {
+          "label": "Почтовая сберкасса — собственное здание после переезда из Москвы",
+          "pdf_pages": [
+            48,
+            51
+          ],
+          "printed_pages": [
+            47,
+            50
+          ],
+          "action": "excluded_context",
+          "place_ids": [],
+          "note": "Переезд без самостоятельного доказательства связи с Россией."
+        },
+        {
+          "label": "Кафана Вук Караджич и Пенсионный фонд Беочинского цементного завода",
+          "pdf_pages": [
+            45,
+            56
+          ],
+          "printed_pages": [
+            44,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-kazbek-club-skadarska"
+          ],
+          "note": "Предшественник и преемник на участке; собственная русская связь нового здания не доказана."
+        },
+        {
+          "label": "Клуб Варьете в подвале Русского царя",
+          "pdf_pages": [
+            44,
+            53
+          ],
+          "printed_pages": [
+            43,
+            52
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-ruski-car-building"
+          ],
+          "note": "Указан в статье как помещение внутри здания; отдельная русская связь не установлена."
+        },
+        {
+          "label": "Музей Николая II",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Музей русской конницы",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Русский научный институт после 1933",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Издательский комитет",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Русская публичная библиотека и читальные залы",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Мужская гимназия",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Женская гимназия",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Начальная школа",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Русское художественное общество",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Театр русской драмы",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Русское музыкальное общество",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Государственная комиссия по делам русских беженцев",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Концертно-театральный и выставочные залы",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Сокольский зал и Союз русских соколов",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Ресторан русской кухни",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Домовая церковь Покрова Пресвятой Богородицы",
+          "pdf_pages": [
+            46,
+            55,
+            56
+          ],
+          "printed_pages": [
+            45,
+            54,
+            55
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Помещение/организация внутри Русского дома. Сведения связаны с карточкой; иные исторические адреса проверять отдельно."
+        },
+        {
+          "label": "Библиотека и читальный зал Русско-сербского клуба",
+          "pdf_pages": [
+            47,
+            58
+          ],
+          "printed_pages": [
+            46,
+            57
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-russian-serbian-club-site"
+          ],
+          "note": "В существующем тексте; отдельное помещение не указано."
+        },
+        {
+          "label": "Фото мемориальной доски Николаю II и русским добровольцам",
+          "pdf_pages": [
+            49
+          ],
+          "printed_pages": [
+            48
+          ],
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-alexander-nevsky-church"
+          ],
+          "note": "Сведения уже внесены в итерации 1; фото подтверждает деталь оформления. Самостоятельная карточка не создавалась."
+        },
+        {
+          "label": "Памятник павшим в Лештанах",
+          "pdf_pages": [
+            59
+          ],
+          "printed_pages": [
+            58
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "lestane-soviet-yugoslav-memorial"
+          ],
+          "note": "Фото с.58; предыдущая карточка уже содержит точную страницу и связь."
+        },
+        {
+          "label": "Мемориальная чесма в Бели-Потоке",
+          "pdf_pages": [
+            59
+          ],
+          "printed_pages": [
+            58
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "beli-potok-war-memorial-fountain"
+          ],
+          "note": "Фото с.58; ранее указан источник, расхождение дат 1946/1947 остаётся."
+        },
+        {
+          "label": "Работа Института Кондакова в Праге, Таллин и Нью-Джерси/Краснодар, фабрика Жолнаи в Пече",
+          "pdf_pages": [
+            43,
+            48,
+            50,
+            52,
+            53,
+            54
+          ],
+          "printed_pages": [
+            42,
+            47,
+            49,
+            51,
+            52,
+            53
+          ],
+          "action": "excluded_outside_scope",
+          "place_ids": [],
+          "note": "Зарубежные места упомянуты для контекста белградских объектов."
         }
       ],
       "counts": {
-        "updated": 11,
-        "inserted": 5,
-        "matched_existing": 15,
-        "pending_source_update": 1,
-        "pending_identity": 41,
-        "linked_component": 7,
-        "excluded_outside_scope": 1,
+        "updated": 26,
+        "inserted": 7,
+        "matched_existing": 18,
+        "pending_identity": 48,
+        "linked_component": 27,
+        "excluded_outside_scope": 2,
         "excluded_nonidentifiable": 1,
-        "excluded_context": 1,
+        "excluded_context": 3,
         "deferred_navigation": 1
       },
-      "external_verification": "partial; see unresolved and source notes; geometry not verified",
+      "external_verification": "partial; historical addresses of Kondakov documented via Milovanović, no independent geometry; remaining tasks tracked",
       "unresolved": [
         "818 vs 976 Soviet burials in same source; do not copy numerical conflict",
         "Kalmyk temple date 1929–1940 conflicts with later narrative; verify end of use",
         "Nevsky architects: archive-based chapter confirms Popović and Androsov revision 1926, Babić and Androsov completion; screenshot unavailable",
         "Public flipbook and library landing URL inaccessible to web tool; original local PDF read",
-        "Further source/identity work for pending mentions; resume 42 only after revisiting remaining tasks for 4–41 or mark still partial"
+        "Further source/identity work for pending mentions; resume 42 only after revisiting remaining tasks for 4–41 or mark still partial",
+        "Kondakov: three dated historical addresses; match cadastral parcels and numbering, last documented 1940 address not independently confirmed as exact destruction site",
+        "Kazbek Skadarska: successor building identified; confirm old footprint; Cvetni trg exact building unknown",
+        "Military Museum dates differ from S06: official museum chronology retained; independently check Cossack regalia location",
+        "Petrograd: check earliest name in contemporary press; distinguish 1895 predecessor and 1912 building",
+        "Check separate locations of academic institutes, Trade Academy, RNI congress, Suvorin publishing house, Rusko-srpski klub",
+        "Photo Beli Potok already in registry; dates 1946/1947 unresolved"
       ],
-      "next": "PDF 42 (printed 41), chapter II; pending mentions from earlier pages remain active."
+      "next": "PDF 60 (printed 59), chapter III; prior pending research tasks remain active."
     },
     {
       "id": "S07",
@@ -1651,38 +2514,101 @@
   },
   "metrics": {
     "pdf_total": 1613,
-    "pdf_read_this_iteration": 41,
-    "pdf_fully_processed": 7,
-    "inserted": 5,
-    "updated": 11,
+    "pdf_read_this_iteration": 18,
+    "pdf_fully_processed": 9,
+    "inserted": 7,
+    "updated": 26,
     "counts": {
-      "updated": 11,
-      "inserted": 5,
-      "matched_existing": 15,
-      "pending_source_update": 1,
-      "pending_identity": 41,
-      "linked_component": 7,
-      "excluded_outside_scope": 1,
+      "updated": 26,
+      "inserted": 7,
+      "matched_existing": 18,
+      "pending_identity": 48,
+      "linked_component": 27,
+      "excluded_outside_scope": 2,
       "excluded_nonidentifiable": 1,
-      "excluded_context": 1,
+      "excluded_context": 3,
       "deferred_navigation": 1
     },
     "before": {
-      "total": 873,
-      "coordinates": 421,
-      "missing": 452,
+      "total": 883,
+      "coordinates": 435,
+      "missing": 448,
       "public": 0
     },
     "after": {
-      "total": 878,
-      "coordinates": 421,
-      "missing": 457,
+      "total": 885,
+      "coordinates": 444,
+      "missing": 441,
       "public": 0
-    }
+    },
+    "pdf_read_cumulative": 59
   },
   "limitations": [
     "Source discovery in main code search and known research branch found no existing coverage ledger; branch draft is not main.",
     "Other sources not independently read this iteration. Prior work documented only as citations, not complete page ranges.",
     "Unresolved entries are not claimed fully processed. Some group mentions and TOC entries require further disambiguation; no claim of exhaustive enumeration of raw occurrences."
+  ],
+  "iterations": [
+    {
+      "iteration": 2,
+      "date": "2026-12-15",
+      "source": "S06",
+      "read_pdf": [
+        42,
+        59
+      ],
+      "new_mentions": 49,
+      "counts": {
+        "updated": 14,
+        "inserted": 2,
+        "excluded_context": 2,
+        "pending_identity": 8,
+        "linked_component": 20,
+        "matched_existing": 2,
+        "excluded_outside_scope": 1
+      },
+      "previous_pending_resolved": [
+        "avala-soviet-veterans-memorial",
+        "lestane-soviet-yugoslav-memorial"
+      ],
+      "inserted": 2,
+      "updated": 15,
+      "updated_ids": [
+        "belgrade-hotel-moskva",
+        "belgrade-petrograd-hotel",
+        "belgrade-military-museum",
+        "belgrade-ruski-car-building",
+        "belgrade-novoe-vremya-editorial-site",
+        "belgrade-kazbek-club-skadarska",
+        "belgrade-kazbek-club-cvetni-trg",
+        "belgrade-king-alexander-dormitory",
+        "belgrade-russian-house",
+        "belgrade-sanu-palace",
+        "belgrade-russian-serbian-club-site",
+        "belgrade-stefan-nemanja-monument",
+        "belgrade-alexander-nevsky-bust",
+        "belgrade-kondakov-institute-site",
+        "avala-soviet-veterans-memorial"
+      ],
+      "inserted_ids": [
+        "belgrade-kondakov-institute-cvijiceva-46",
+        "belgrade-kondakov-institute-kneza-pavla-104"
+      ],
+      "before": {
+        "total": 883,
+        "coordinates": 435,
+        "missing": 448,
+        "public": 0
+      },
+      "after": {
+        "total": 885,
+        "coordinates": 444,
+        "missing": 441,
+        "public": 0
+      },
+      "concurrent_changes": "9 coordinate additions by other agents during iteration; own coordinates unchanged",
+      "checks": "Independent SELECT for 17 rows: research, nonpublic, duplicate_urls=bad_footnotes=missing_footnotes=0.",
+      "limitations": "S06 local PDF text and rendered contact sheets inspected; public flipbook direct open failed. No RGZ/queue writes. No complete external verification."
+    }
   ]
 }
