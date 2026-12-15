@@ -126,3 +126,42 @@ jobs:
             --output /tmp/sar-live/review.md
           cat /tmp/sar-live/review.md >> "$GITHUB_STEP_SUMMARY"
           cat /tmp/sar-live/review.md
+
+      - name: Диагностика SAR по полному реальному корпусу
+        run: |
+          python3 - <<'PY'
+          import importlib.util
+          import json
+          from collections import Counter
+          from pathlib import Path
+          spec = importlib.util.spec_from_file_location("rslive_review", ".github/scripts/humanizer_pr_review.py")
+          module = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(module)
+          module.load_humanizer(Path("/tmp/humanizer_russian"))
+          from lint_sarycheva import review
+          root = Path("/tmp/sar-live")
+          names = (root / "files.txt").read_text(encoding="utf-8").splitlines()
+          totals = {"base": Counter(), "head": Counter()}
+          pages = {"base": 0, "head": 0}
+          affected = {"base": 0, "head": 0}
+          examples = []
+          for label in ("base", "head"):
+              for name in names:
+                  path = root / label / name
+                  if not path.is_file():
+                      continue
+                  raw = path.read_text(encoding="utf-8")
+                  if not module.is_russian_page(name, raw):
+                      continue
+                  pages[label] += 1
+                  findings = review(module.editorial_input(raw)[0])["findings"]
+                  affected[label] += bool(findings)
+                  totals[label].update(row["rule_id"] for row in findings)
+                  if label == "head" and findings:
+                      examples.extend({"path": name, "rule": row["rule_id"], "excerpt": row["excerpt"]} for row in findings)
+          result = {"pages": pages, "pages_with_sar": affected, "sar_counts": totals,
+                    "head_examples": examples[:30]}
+          print("SAR_CORPUS_DIAGNOSTIC=" + json.dumps(result, ensure_ascii=False))
+          assert pages["head"] > 0
+          # Counts are observational, not success criteria or a target score.
+          PY
