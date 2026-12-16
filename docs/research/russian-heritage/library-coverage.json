@@ -49,17 +49,51 @@
       "total_units": 182,
       "unit": "pdf_page",
       "prior_coverage": "unknown; previous citations do not establish page coverage",
-      "fully_processed": [],
+      "fully_processed": [
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          13,
+          13
+        ]
+      ],
       "partially_processed": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          14,
+          30
+        ],
         [
           142,
           142
         ]
       ],
-      "read_ranges": [],
-      "not_read": [
+      "read_ranges": [
         [
           1,
+          30
+        ]
+      ],
+      "not_read": [
+        [
+          31,
           141
         ],
         [
@@ -68,7 +102,7 @@
         ]
       ],
       "unreadable": [],
-      "next_unit": 1,
+      "next_unit": 31,
       "spot_checks": [
         {
           "pdf_page": 142,
@@ -78,7 +112,914 @@
           ],
           "note": "Caption text and render viewed, IX2, IX3, IX5. Archive documents not fully transcribed. Sequential read not advanced; next remains PDF1."
         }
-      ]
+      ],
+      "mentions": [
+        {
+          "label": "Дом чудес — трамвайное депо",
+          "pdf_pages": [
+            9,
+            21
+          ],
+          "printed_pages": [
+            8,
+            20
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-tram-depot-russian-refugees-site"
+          ],
+          "note": "Приемный дом с июля 1919; расходы 10→2 динара; прежняя точка комплекса сохранена."
+        },
+        {
+          "label": "Могила Алексеева",
+          "pdf_pages": [
+            9
+          ],
+          "printed_pages": [
+            8
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-alekseev-grave"
+          ],
+          "note": "Семья с останками прибыла в апреле 1920."
+        },
+        {
+          "label": "Русский дом: собрание писателей и журналистов и ранние школы",
+          "pdf_pages": [
+            17,
+            18,
+            28,
+            29
+          ],
+          "printed_pages": [
+            16,
+            17,
+            27,
+            28
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Собрание 1934 с участием Струве и Ильи Толстого; сведения о школах."
+        },
+        {
+          "label": "Управа колонии, Kralja Milana 62",
+          "pdf_pages": [
+            19
+          ],
+          "printed_pages": [
+            18
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-russian-military-library-site"
+          ],
+          "note": "Совпадает с существующей карточкой, прим.41, Цео Београд 1922, с.142; точная современная геометрия не установлена."
+        },
+        {
+          "label": "Поликлиника РОКК, исторический №133",
+          "pdf_pages": [
+            21,
+            22
+          ],
+          "printed_pages": [
+            20,
+            21
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-russian-red-cross-polyclinic-site"
+          ],
+          "note": "Уточнен современный адрес Kraljice Marije 57 по исследованию о Солонском, ИАБ ОГБ 6-15-1929. Год издания каталога исправлен на 2021."
+        },
+        {
+          "label": "Третья гимназия: ранние богослужения и гимназия",
+          "pdf_pages": [
+            24,
+            29
+          ],
+          "printed_pages": [
+            23,
+            28
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-third-gymnasium-russian-school"
+          ],
+          "note": "Исторический №29, современный №15; службы с середины ноября 1920. Геометрия сохранена."
+        },
+        {
+          "label": "Троицкая церковь",
+          "pdf_pages": [
+            24,
+            25
+          ],
+          "printed_pages": [
+            23,
+            24
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-russian-church"
+          ],
+          "note": "Конкурс и проект ИАБ ОГБ ТД 13–32–1924, освящение 28.12.1924 ст.ст./10.01.1925 н.ст., отличается от прежней даты 04.01.1925; обе версии сохранены."
+        },
+        {
+          "label": "Иверская часовня",
+          "pdf_pages": [
+            25,
+            26,
+            27
+          ],
+          "printed_pages": [
+            24,
+            25,
+            26
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-iverskaya-chapel"
+          ],
+          "note": "ИАБ ОГБ ТД 24–20–1930; этапы строительства и погребения."
+        },
+        {
+          "label": "Первое калмыцкое молитвенное помещение",
+          "pdf_pages": [
+            26
+          ],
+          "printed_pages": [
+            25
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-kalmyk-prayer-house-vojislava-ilica"
+          ],
+          "note": "Подтвержден исторический адрес."
+        },
+        {
+          "label": "Вторая калмыцкая молельня",
+          "pdf_pages": [
+            26
+          ],
+          "printed_pages": [
+            25
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-kalmyk-prayer-house-metohijska"
+          ],
+          "note": "Подтверждена улица, в тексте Janka Lisjaka; номер по прежнему источнику."
+        },
+        {
+          "label": "Калмыцкий буддийский храм",
+          "pdf_pages": [
+            26
+          ],
+          "printed_pages": [
+            25
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-former-kalmyk-buddhist-temple"
+          ],
+          "note": "Алексеев и дар земли Ячимовича."
+        },
+        {
+          "label": "Русский некрополь",
+          "pdf_pages": [
+            27
+          ],
+          "printed_pages": [
+            26
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-russian-necropolis"
+          ],
+          "note": "Участки предоставлены 1929 и 1934."
+        },
+        {
+          "label": "Реальная гимназия",
+          "pdf_pages": [
+            29,
+            30
+          ],
+          "printed_pages": [
+            28,
+            29
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-realka-russian-gymnasium"
+          ],
+          "note": "Разделение гимназии, учебный план."
+        },
+        {
+          "label": "Сремские Карловцы, церковное управление",
+          "pdf_pages": [
+            23
+          ],
+          "printed_pages": [
+            22
+          ],
+          "action": "updated",
+          "place_ids": [
+            "sremski-karlovci-patriarchal-palace"
+          ],
+          "note": "Подтверждена история РПЦЗ, конкретный зал собора не назван."
+        },
+        {
+          "label": "Первое помещение амбулатории РОКК",
+          "pdf_pages": [
+            21
+          ],
+          "printed_pages": [
+            20
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-russian-red-cross-first-ambulatory"
+          ],
+          "note": "Kralja Milana 61, исторический адрес, Цео Београд 1922, с.93; здание утрачено по исследованию о Солонском."
+        },
+        {
+          "label": "Второе помещение амбулатории РОКК",
+          "pdf_pages": [
+            21
+          ],
+          "printed_pages": [
+            20
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-russian-red-cross-second-ambulatory"
+          ],
+          "note": "Исторический Kralja Aleksandra 130, не отождествлять с современным номером; не депо."
+        },
+        {
+          "label": "Детская амбулатория РОКК",
+          "pdf_pages": [
+            22
+          ],
+          "printed_pages": [
+            21
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-russian-red-cross-childrens-ambulatory"
+          ],
+          "note": "Ratarska 139 → Kraljice Marije 63 по исследованию о Солонском. Действовала 1921–1933 как отдельная организация."
+        },
+        {
+          "label": "Детский приют Штрандмана",
+          "pdf_pages": [
+            22
+          ],
+          "printed_pages": [
+            21
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-russian-childrens-shelter-legation"
+          ],
+          "note": "Специально построенное двухэтажное здание на участке миссии; ИАБ ОГБ ТД 10–13–1927. Не подменять точкой памятной доски."
+        },
+        {
+          "label": "Первое регулярное русское богослужение",
+          "pdf_pages": [
+            24
+          ],
+          "printed_pages": [
+            23
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-first-russian-orthodox-worship-site"
+          ],
+          "note": "20.09.1920 н.ст., столовая Общества взаимопомощи, напротив Соборной церкви; бывшая железнодорожная дирекция, утрачена. Точное место не установлено."
+        },
+        {
+          "label": "Два дополнительных приемных дома Белграда и один Земуна",
+          "pdf_pages": [
+            9
+          ],
+          "printed_pages": [
+            8
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Найти адреса."
+        },
+        {
+          "label": "Русско-югославский комитет и Государственный комитет/комиссия по приему беженцев",
+          "pdf_pages": [
+            8,
+            10,
+            11
+          ],
+          "printed_pages": [
+            7,
+            9,
+            10
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Проверить офисы и этапы переездов; организации не приравнивать к зданиям."
+        },
+        {
+          "label": "Представительство ЗЕМГОР, 1924",
+          "pdf_pages": [
+            15,
+            16
+          ],
+          "printed_pages": [
+            14,
+            15
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Установить адрес."
+        },
+        {
+          "label": "Штаб РОВС, монархические и республиканские организации, молодежные объединения",
+          "pdf_pages": [
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "printed_pages": [
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Найти подтвержденные физические места, не создавать записи по названиям организаций."
+        },
+        {
+          "label": "Русский офицерский дом, съезд 1930",
+          "pdf_pages": [
+            17
+          ],
+          "printed_pages": [
+            16
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Отдельно от Русского дома 1933; адрес и тождество офицерскому собранию проверить; РНИ/Artrz подтверждают музей и художественную студию, но адрес в доступном тексте не установлен."
+        },
+        {
+          "label": "Конгрессы эмигрантской молодежи 1931, 1934, 1936",
+          "pdf_pages": [
+            17,
+            18
+          ],
+          "printed_pages": [
+            16,
+            17
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Установить места заседаний."
+        },
+        {
+          "label": "Пять казачьих станиц, канцелярии Кубанского и Терского правительств, заседания рады",
+          "pdf_pages": [
+            20
+          ],
+          "printed_pages": [
+            19
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Установить конкретные адреса Белграда и Нови-Сада."
+        },
+        {
+          "label": "Площадка клуба Соко в Кошутняке у Хайдучке чесмы",
+          "pdf_pages": [
+            20,
+            21
+          ],
+          "printed_pages": [
+            19,
+            20
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Казачьи игры 1928; Време 11.08.1928, точная площадка нужна."
+        },
+        {
+          "label": "Историческая площадка Югославия (место стадиона Райко Митич)",
+          "pdf_pages": [
+            21
+          ],
+          "printed_pages": [
+            20
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Казачьи выступления 1933, Правда 01.09.1933 с.7. Проверить стадион и историческую площадку перед вставкой."
+        },
+        {
+          "label": "Кирпичные заводы и калмыцкие дома Карабурмы, Мали-Мокри-Луга, Црвеног-Крста",
+          "pdf_pages": [
+            21,
+            26
+          ],
+          "printed_pages": [
+            20,
+            25
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Тот же открытый вопрос S06; конкретные заводы и дома не установлены."
+        },
+        {
+          "label": "Главное управление РОКК рядом с детской амбулаторией",
+          "pdf_pages": [
+            22
+          ],
+          "printed_pages": [
+            21
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Уточнить отдельный адрес."
+        },
+        {
+          "label": "Инвалидный дом Общества русских учащихся и дома престарелых",
+          "pdf_pages": [
+            22
+          ],
+          "printed_pages": [
+            21
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "ИАБ ОГБ ТД 21–95–1936, построен 1938; адрес не установлен."
+        },
+        {
+          "label": "Дом Союза русских военных инвалидов",
+          "pdf_pages": [
+            22
+          ],
+          "printed_pages": [
+            21
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "ИАБ ОГБ ТД 27–44–1930; протокол общины №67 от 25.01.1933, с.28; проверить участок и постройку."
+        },
+        {
+          "label": "Рестораны и музыкальные выступления эмигрантов",
+          "pdf_pages": [
+            23
+          ],
+          "printed_pages": [
+            22
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Без конкретных названий мест; не создавать точки."
+        },
+        {
+          "label": "Детский дом на Богоявленской — второе место богослужений",
+          "pdf_pages": [
+            24
+          ],
+          "printed_pages": [
+            23
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Напротив Калемегдана, точный адрес/здание не установлены."
+        },
+        {
+          "label": "Временный барак рядом со Св. Марком, 1922",
+          "pdf_pages": [
+            24
+          ],
+          "printed_pages": [
+            23
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Не отождествлять с современным храмом."
+        },
+        {
+          "label": "Топчидерский храм, Никольская церковь Нового кладбища, Светосавская церковь",
+          "pdf_pages": [
+            24
+          ],
+          "printed_pages": [
+            23
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Беловидов совершал обряды; проверить тождество конкретных храмов и ранее внесенные записи."
+        },
+        {
+          "label": "Отдельные погребения у Иверской часовни",
+          "pdf_pages": [
+            26
+          ],
+          "printed_pages": [
+            25
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Антоний, Феодосий, Николай, Беловидов, Феофан. Сохранены как компоненты; индивидуальные места уточнить."
+        },
+        {
+          "label": "Первый Русский детский дом Всероссийского союза городов, Вторая женская гимназия",
+          "pdf_pages": [
+            28
+          ],
+          "printed_pages": [
+            27
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Kraljice Natalije, 1920. Современное здание гимназии 1933 на месте прежних зданий (архитектурное исследование); нельзя отождествить без исторического плана. Отличать от приюта Штрандмана 1928."
+        },
+        {
+          "label": "Учительский дом на Шумадийской",
+          "pdf_pages": [
+            28,
+            29
+          ],
+          "printed_pages": [
+            27,
+            28
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Русская начальная школа и женская гимназия 1930; проверить номер, современную улицу."
+        },
+        {
+          "label": "Школа Кирилла и Мефодия, Мали-Мокри-Луг",
+          "pdf_pages": [
+            29
+          ],
+          "printed_pages": [
+            28
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "15 калмыцких учеников 1932/33, 11–21 до 1940/41. Местная история сообщает о начале в арендованных домах 1927/28 и новом здании 1932/33, не автоматически считать нынешний корпус историческим."
+        },
+        {
+          "label": "Женская гимназия на Милоша Великого",
+          "pdf_pages": [
+            29
+          ],
+          "printed_pages": [
+            28
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Номер неизвестен."
+        },
+        {
+          "label": "Интернат русской гимназии на Новопазарской",
+          "pdf_pages": [
+            29
+          ],
+          "printed_pages": [
+            28
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "С 1922, мужской с 1930, адрес уточнить."
+        },
+        {
+          "label": "Харьковский девичий институт Новый Бечей",
+          "pdf_pages": [
+            30
+          ],
+          "printed_pages": [
+            29
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Проверить идентичность записи по историческому зданию, 1920–1932."
+        },
+        {
+          "label": "Фотографии обложки и разделов",
+          "pdf_pages": [
+            1,
+            4,
+            6,
+            12
+          ],
+          "printed_pages": [
+            11
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Обложка напоминает Русский дом, остальные фотографии без подписи; установить по каталожному перечню, не считать визуальное сходство доказательством."
+        },
+        {
+          "label": "Кикинда, русско-сербская женская гимназия",
+          "pdf_pages": [
+            30
+          ],
+          "printed_pages": [
+            29
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "kikinda-russian-girls-gymnasium"
+          ],
+          "note": "Ссылка на М. Живанович, 2016; отдельный интернат уточнить."
+        },
+        {
+          "label": "Белая Церковь: Мариинский институт, кавалерийское училище и Крымский кадетский корпус",
+          "pdf_pages": [
+            30
+          ],
+          "printed_pages": [
+            29
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "bela-crkva-don-mariinsky-institute",
+            "bela-crkva-nikolaev-cavalry-school",
+            "bela-crkva-cadet-barracks"
+          ],
+          "note": "Сверка карточек, конкретные исторические корпуса кадетов требуют дальнейшей проверки."
+        },
+        {
+          "label": "Эвакуационные пункты за пределами современной Сербии и Донской корпус в Стрнишче, Билече, Горажде",
+          "pdf_pages": [
+            9,
+            10,
+            30
+          ],
+          "printed_pages": [
+            8,
+            9,
+            29
+          ],
+          "action": "excluded_outside_scope",
+          "place_ids": [],
+          "note": "Региональный контекст; не добавлять за пределами scope."
+        },
+        {
+          "label": "Статистика эвакуации, расселения и политических организаций",
+          "pdf_pages": [
+            8,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "printed_pages": [
+            7,
+            8,
+            9,
+            10,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "action": "excluded_context",
+          "place_ids": [],
+          "note": "Исторический контекст без дополнительных индивидуализированных физических мест."
+        },
+        {
+          "label": "Оглавление",
+          "pdf_pages": [
+            5
+          ],
+          "printed_pages": [],
+          "action": "deferred_navigation",
+          "place_ids": [],
+          "note": "Использовано для навигации; документы в конце книги ещё не пройдены."
+        }
+      ],
+      "next": "PDF 31 (printed 30): education continued; earlier partial leads remain.",
+      "page_numbering": "PDF 8 onward = printed page minus offset: printed = PDF - 1; front matter PDF 1–7 unnumbered.",
+      "bibliography": "Алексеј Тимофејев, Милана Живановић, Слободан Мандић. Руска емиграција у Београду од 1920-их до 1950-их. Историјски архив Београда, 2021, ISBN 978-86-80481-54-8.",
+      "counts": {
+        "updated": 14,
+        "inserted": 5,
+        "pending_identity": 25,
+        "matched_existing": 2,
+        "excluded_outside_scope": 1,
+        "excluded_context": 1,
+        "deferred_navigation": 1
+      },
+      "unresolved": [
+        {
+          "label": "Два дополнительных приемных дома Белграда и один Земуна",
+          "pdf_pages": [
+            9
+          ],
+          "note": "Найти адреса."
+        },
+        {
+          "label": "Русско-югославский комитет и Государственный комитет/комиссия по приему беженцев",
+          "pdf_pages": [
+            8,
+            10,
+            11
+          ],
+          "note": "Проверить офисы и этапы переездов; организации не приравнивать к зданиям."
+        },
+        {
+          "label": "Представительство ЗЕМГОР, 1924",
+          "pdf_pages": [
+            15,
+            16
+          ],
+          "note": "Установить адрес."
+        },
+        {
+          "label": "Штаб РОВС, монархические и республиканские организации, молодежные объединения",
+          "pdf_pages": [
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "note": "Найти подтвержденные физические места, не создавать записи по названиям организаций."
+        },
+        {
+          "label": "Русский офицерский дом, съезд 1930",
+          "pdf_pages": [
+            17
+          ],
+          "note": "Отдельно от Русского дома 1933; адрес и тождество офицерскому собранию проверить; РНИ/Artrz подтверждают музей и художественную студию, но адрес в доступном тексте не установлен."
+        },
+        {
+          "label": "Конгрессы эмигрантской молодежи 1931, 1934, 1936",
+          "pdf_pages": [
+            17,
+            18
+          ],
+          "note": "Установить места заседаний."
+        },
+        {
+          "label": "Пять казачьих станиц, канцелярии Кубанского и Терского правительств, заседания рады",
+          "pdf_pages": [
+            20
+          ],
+          "note": "Установить конкретные адреса Белграда и Нови-Сада."
+        },
+        {
+          "label": "Площадка клуба Соко в Кошутняке у Хайдучке чесмы",
+          "pdf_pages": [
+            20,
+            21
+          ],
+          "note": "Казачьи игры 1928; Време 11.08.1928, точная площадка нужна."
+        },
+        {
+          "label": "Историческая площадка Югославия (место стадиона Райко Митич)",
+          "pdf_pages": [
+            21
+          ],
+          "note": "Казачьи выступления 1933, Правда 01.09.1933 с.7. Проверить стадион и историческую площадку перед вставкой."
+        },
+        {
+          "label": "Кирпичные заводы и калмыцкие дома Карабурмы, Мали-Мокри-Луга, Црвеног-Крста",
+          "pdf_pages": [
+            21,
+            26
+          ],
+          "note": "Тот же открытый вопрос S06; конкретные заводы и дома не установлены."
+        },
+        {
+          "label": "Главное управление РОКК рядом с детской амбулаторией",
+          "pdf_pages": [
+            22
+          ],
+          "note": "Уточнить отдельный адрес."
+        },
+        {
+          "label": "Инвалидный дом Общества русских учащихся и дома престарелых",
+          "pdf_pages": [
+            22
+          ],
+          "note": "ИАБ ОГБ ТД 21–95–1936, построен 1938; адрес не установлен."
+        },
+        {
+          "label": "Дом Союза русских военных инвалидов",
+          "pdf_pages": [
+            22
+          ],
+          "note": "ИАБ ОГБ ТД 27–44–1930; протокол общины №67 от 25.01.1933, с.28; проверить участок и постройку."
+        },
+        {
+          "label": "Рестораны и музыкальные выступления эмигрантов",
+          "pdf_pages": [
+            23
+          ],
+          "note": "Без конкретных названий мест; не создавать точки."
+        },
+        {
+          "label": "Детский дом на Богоявленской — второе место богослужений",
+          "pdf_pages": [
+            24
+          ],
+          "note": "Напротив Калемегдана, точный адрес/здание не установлены."
+        },
+        {
+          "label": "Временный барак рядом со Св. Марком, 1922",
+          "pdf_pages": [
+            24
+          ],
+          "note": "Не отождествлять с современным храмом."
+        },
+        {
+          "label": "Топчидерский храм, Никольская церковь Нового кладбища, Светосавская церковь",
+          "pdf_pages": [
+            24
+          ],
+          "note": "Беловидов совершал обряды; проверить тождество конкретных храмов и ранее внесенные записи."
+        },
+        {
+          "label": "Отдельные погребения у Иверской часовни",
+          "pdf_pages": [
+            26
+          ],
+          "note": "Антоний, Феодосий, Николай, Беловидов, Феофан. Сохранены как компоненты; индивидуальные места уточнить."
+        },
+        {
+          "label": "Первый Русский детский дом Всероссийского союза городов, Вторая женская гимназия",
+          "pdf_pages": [
+            28
+          ],
+          "note": "Kraljice Natalije, 1920. Современное здание гимназии 1933 на месте прежних зданий (архитектурное исследование); нельзя отождествить без исторического плана. Отличать от приюта Штрандмана 1928."
+        },
+        {
+          "label": "Учительский дом на Шумадийской",
+          "pdf_pages": [
+            28,
+            29
+          ],
+          "note": "Русская начальная школа и женская гимназия 1930; проверить номер, современную улицу."
+        },
+        {
+          "label": "Школа Кирилла и Мефодия, Мали-Мокри-Луг",
+          "pdf_pages": [
+            29
+          ],
+          "note": "15 калмыцких учеников 1932/33, 11–21 до 1940/41. Местная история сообщает о начале в арендованных домах 1927/28 и новом здании 1932/33, не автоматически считать нынешний корпус историческим."
+        },
+        {
+          "label": "Женская гимназия на Милоша Великого",
+          "pdf_pages": [
+            29
+          ],
+          "note": "Номер неизвестен."
+        },
+        {
+          "label": "Интернат русской гимназии на Новопазарской",
+          "pdf_pages": [
+            29
+          ],
+          "note": "С 1922, мужской с 1930, адрес уточнить."
+        },
+        {
+          "label": "Харьковский девичий институт Новый Бечей",
+          "pdf_pages": [
+            30
+          ],
+          "note": "Проверить идентичность записи по историческому зданию, 1920–1932."
+        },
+        {
+          "label": "Фотографии обложки и разделов",
+          "pdf_pages": [
+            1,
+            4,
+            6,
+            12
+          ],
+          "note": "Обложка напоминает Русский дом, остальные фотографии без подписи; установить по каталожному перечню, не считать визуальное сходство доказательством."
+        }
+      ],
+      "external_verification": "S03 local original and page renders inspected; independent Solonsky PDF full extracted text, screenshot failed; historical modern numbering resolved 133→57 and 139→63; no coordinate decisions."
     },
     {
       "id": "S04",
@@ -1397,9 +2338,11 @@
             28,
             39
           ],
-          "action": "pending_identity",
-          "place_ids": [],
-          "note": "Близ современного храма; первая служба 7.09.1920; нет адреса."
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-first-russian-orthodox-worship-site"
+          ],
+          "note": "Близ современного храма; первая служба 7.09.1920; нет адреса. S03 печ.23/PDF24 уточняет первый адрес, последующие временные места; новая запись итерации 5. Точный участок остается открытым."
         },
         {
           "label": "Походная церковь Черняева 1876–1877",
@@ -4193,9 +5136,9 @@
       ],
       "counts": {
         "updated": 60,
-        "inserted": 12,
+        "inserted": 13,
         "matched_existing": 28,
-        "pending_identity": 84,
+        "pending_identity": 83,
         "linked_component": 37,
         "excluded_outside_scope": 3,
         "excluded_nonidentifiable": 1,
@@ -4546,34 +5489,34 @@
   },
   "metrics": {
     "pdf_total": 1613,
-    "pdf_read_this_iteration": 34,
-    "pdf_fully_processed": 19,
-    "inserted": 12,
-    "updated": 60,
+    "pdf_read_this_iteration": 30,
+    "pdf_fully_processed": 23,
+    "inserted": 17,
+    "updated": 74,
     "counts": {
-      "updated": 60,
-      "inserted": 12,
-      "matched_existing": 28,
-      "pending_identity": 84,
+      "updated": 74,
+      "inserted": 18,
+      "pending_identity": 108,
+      "matched_existing": 30,
+      "excluded_outside_scope": 4,
+      "excluded_context": 8,
+      "deferred_navigation": 3,
       "linked_component": 37,
-      "excluded_outside_scope": 3,
-      "excluded_nonidentifiable": 1,
-      "excluded_context": 7,
-      "deferred_navigation": 2
+      "excluded_nonidentifiable": 1
     },
     "before": {
-      "total": 893,
-      "coordinates": 454,
-      "missing": 439,
+      "total": 898,
+      "coordinates": 470,
+      "missing": 428,
       "public": 0
     },
     "after": {
-      "total": 898,
-      "coordinates": 465,
-      "missing": 433,
+      "total": 908,
+      "coordinates": 489,
+      "missing": 419,
       "public": 0
     },
-    "pdf_read_cumulative": 114,
+    "pdf_read_cumulative": 144,
     "spot_checked_pdf_pages": 1
   },
   "limitations": [
@@ -4769,6 +5712,65 @@
       "concurrent_changes": "3 other inserts and 11 coordinate additions",
       "checks": "Independent SELECT: 20/20 research, nonpublic, zero missing/unused footnotes, duplicate source URLs or broken source references. All 29 concluding exhibition entries matched.",
       "limitations": "No own coordinate changes. External medical PDF text read, screenshot unavailable. 95 pages still partial; exact historical sites, attribution and surviving buildings pending. Copyright statement on printed 112; no text/images republished."
+    },
+    {
+      "iteration": 5,
+      "date": "2026-12-16",
+      "source": "S03",
+      "read_pdf": [
+        1,
+        30
+      ],
+      "new_mentions": 49,
+      "counts": {
+        "updated": 14,
+        "inserted": 5,
+        "pending_identity": 25,
+        "matched_existing": 2,
+        "excluded_outside_scope": 1,
+        "excluded_context": 1,
+        "deferred_navigation": 1
+      },
+      "inserted": 5,
+      "updated": 14,
+      "inserted_ids": [
+        "belgrade-russian-red-cross-first-ambulatory",
+        "belgrade-russian-red-cross-second-ambulatory",
+        "belgrade-russian-red-cross-childrens-ambulatory",
+        "belgrade-russian-childrens-shelter-legation",
+        "belgrade-first-russian-orthodox-worship-site"
+      ],
+      "updated_ids": [
+        "belgrade-tram-depot-russian-refugees-site",
+        "belgrade-alekseev-grave",
+        "belgrade-russian-house",
+        "belgrade-russian-military-library-site",
+        "belgrade-russian-red-cross-polyclinic-site",
+        "belgrade-third-gymnasium-russian-school",
+        "belgrade-russian-church",
+        "belgrade-iverskaya-chapel",
+        "belgrade-kalmyk-prayer-house-vojislava-ilica",
+        "belgrade-kalmyk-prayer-house-metohijska",
+        "belgrade-former-kalmyk-buddhist-temple",
+        "belgrade-russian-necropolis",
+        "belgrade-realka-russian-gymnasium",
+        "sremski-karlovci-patriarchal-palace"
+      ],
+      "before": {
+        "total": 898,
+        "coordinates": 470,
+        "missing": 428,
+        "public": 0
+      },
+      "after": {
+        "total": 908,
+        "coordinates": 489,
+        "missing": 419,
+        "public": 0
+      },
+      "concurrent_changes": "5 other inserts and 19 net coordinate additions; no own coordinate changes.",
+      "checks": "Independent SELECT 19/19 research and nonpublic, zero duplicate source URLs, unused/unsourced or missing footnotes. One article final reference appended before readback.",
+      "limitations": "Historical numbers 61/130 not reconciled; old structures not independently mapped; external PDF screenshot unavailable; S03 image-only opening photographs not identified; prior spot-check PDF142 retained. No queue changes; address change for poliklinic may require queue snapshot refresh by existing mechanism."
     }
   ]
 }
