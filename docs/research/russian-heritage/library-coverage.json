@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "issue": 526,
   "method": "Постраничный журнал, единицы — уникальные упоминания/связанные группы, повторные RU/SR версии и фото объединяются. Чтение не равно обработке; старые ссылки в БД не дают автоматически полное покрытие. Только документированные диапазоны этой итерации.",
   "sources": [
@@ -153,6 +153,26 @@
         [
           73,
           73
+        ],
+        [
+          81,
+          81
+        ],
+        [
+          91,
+          91
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          108,
+          109
+        ],
+        [
+          113,
+          114
         ]
       ],
       "partially_processed": [
@@ -183,22 +203,33 @@
         [
           74,
           80
+        ],
+        [
+          82,
+          90
+        ],
+        [
+          92,
+          102
+        ],
+        [
+          104,
+          107
+        ],
+        [
+          110,
+          112
         ]
       ],
       "read_ranges": [
         [
           1,
-          80
-        ]
-      ],
-      "not_read": [
-        [
-          81,
           114
         ]
       ],
+      "not_read": [],
       "unreadable": [],
-      "next_unit": 81,
+      "next_unit": null,
       "page_numbering": "PDF 6–9 = printed V–VIII; PDF 10 onward = printed PDF minus 1",
       "mentions": [
         {
@@ -833,11 +864,11 @@
             16,
             21
           ],
-          "action": "pending_identity",
+          "action": "matched_existing",
           "place_ids": [
             "ritopek-war-ossuary-memorial"
           ],
-          "note": "Введение упоминает только населённый пункт, конкретную экспозицию установить по следующим главам; не считать совпадение доказанным."
+          "note": "Введение упоминает только населённый пункт, конкретную экспозицию установить по следующим главам; не считать совпадение доказанным. Итерация 4: перечень и фото на печ.104/106/108 подтверждают идентичность."
         },
         {
           "label": "Лештане",
@@ -865,12 +896,12 @@
             16,
             21
           ],
-          "action": "pending_identity",
+          "action": "matched_existing",
           "place_ids": [
-            "belgrade-royal-palace",
-            "belgrade-white-palace-red-army-memorial"
+            "belgrade-white-palace-red-army-memorial",
+            "belgrade-royal-palace-bakhchisarai-fountain"
           ],
-          "note": "Конкретные объекты экспозиций не названы, кандидаты в реестре не подтверждены этим фрагментом."
+          "note": "Конкретные объекты экспозиций не названы, кандидаты в реестре не подтверждены этим фрагментом. Итерация 4: перечень 104/106 и фото 108 уточнили оба объекта."
         },
         {
           "label": "Захоронение: Лукомский Виктор",
@@ -1966,9 +1997,11 @@
             42,
             53
           ],
-          "action": "pending_identity",
-          "place_ids": [],
-          "note": "Связь с Острогорским и бывшими сотрудниками Института Кондакова; установить помещение."
+          "action": "linked_component",
+          "place_ids": [
+            "belgrade-sanu-palace"
+          ],
+          "note": "Связь с Острогорским и бывшими сотрудниками Института Кондакова; установить помещение. Итерация 4: основание и современный адрес подтверждены официальным сайтом; сведения включены в карточку дворца САНУ. Историческое помещение 1948 отдельно не установлено."
         },
         {
           "label": "Торговая академия Белграда",
@@ -3245,18 +3278,929 @@
           "action": "excluded_outside_scope",
           "place_ids": [],
           "note": "Зарубежные места и биографический контекст; не добавлять в текущий сербский реестр."
+        },
+        {
+          "label": "Дворец САНУ — Институт византологии",
+          "pdf_pages": [
+            89,
+            101,
+            102
+          ],
+          "printed_pages": [
+            88,
+            100,
+            101
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-sanu-palace"
+          ],
+          "note": "Добавлено основание института в марте 1948 и руководство Острогорского до 1976; современный адрес подтвержден visanu.rs, исторический кабинет не установлен."
+        },
+        {
+          "label": "Аничков — могила и научная деятельность",
+          "pdf_pages": [
+            84,
+            94,
+            95
+          ],
+          "printed_pages": [
+            83,
+            93,
+            94
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-anichkov-grave"
+          ],
+          "note": "Дополнена биография."
+        },
+        {
+          "label": "Литвиненко — могила и медицина",
+          "pdf_pages": [
+            86,
+            87,
+            98,
+            99
+          ],
+          "printed_pages": [
+            85,
+            86,
+            97,
+            98
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-litvinenko-grave"
+          ],
+          "note": "Дополнена биография."
+        },
+        {
+          "label": "Острогорский — могила",
+          "pdf_pages": [
+            89,
+            101,
+            102
+          ],
+          "printed_pages": [
+            88,
+            100,
+            101
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-ostrogorsky-grave"
+          ],
+          "note": "Дополнена биография и источники."
+        },
+        {
+          "label": "Гостиница Авала",
+          "pdf_pages": [
+            87,
+            99
+          ],
+          "printed_pages": [
+            86,
+            98
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-hotel-avala"
+          ],
+          "note": "Дополнена связь с Лукомским."
+        },
+        {
+          "label": "Главпочтамт",
+          "pdf_pages": [
+            83,
+            93,
+            94
+          ],
+          "printed_pages": [
+            82,
+            92,
+            93
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-main-post-office"
+          ],
+          "note": "Дополнена связь с Андросовым."
+        },
+        {
+          "label": "Монастырь Мильково",
+          "pdf_pages": [
+            90,
+            102,
+            103
+          ],
+          "printed_pages": [
+            89,
+            101,
+            102
+          ],
+          "action": "updated",
+          "place_ids": [
+            "miljkovo-monastery"
+          ],
+          "note": "Дополнены сведения об Иоанне Шанхайском."
+        },
+        {
+          "label": "Русская церковь",
+          "pdf_pages": [
+            90,
+            102,
+            103
+          ],
+          "printed_pages": [
+            89,
+            101,
+            102
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-russian-church"
+          ],
+          "note": "Дополнены сведения об Иоанне Шанхайском."
+        },
+        {
+          "label": "Иверская часовня",
+          "pdf_pages": [
+            84,
+            95
+          ],
+          "printed_pages": [
+            83,
+            94
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-iverskaya-chapel"
+          ],
+          "note": "Дополнены сведения об Антонии."
+        },
+        {
+          "label": "Зал Макавеева",
+          "pdf_pages": [
+            88,
+            100
+          ],
+          "printed_pages": [
+            87,
+            99
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-makavejev-hall"
+          ],
+          "note": "Дополнена биография и ранняя кинодеятельность."
+        },
+        {
+          "label": "Могила Краснова",
+          "pdf_pages": [
+            85,
+            86,
+            96,
+            97
+          ],
+          "printed_pages": [
+            84,
+            85,
+            95,
+            96
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-krasnov-grave"
+          ],
+          "note": "Дополнена биография."
+        },
+        {
+          "label": "Могила Алексеева",
+          "pdf_pages": [
+            91,
+            105,
+            107
+          ],
+          "printed_pages": [
+            90,
+            104,
+            106
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-alekseev-grave"
+          ],
+          "note": "Уточнен источник."
+        },
+        {
+          "label": "Бахчисарайский фонтан",
+          "pdf_pages": [
+            105,
+            107,
+            109
+          ],
+          "printed_pages": [
+            104,
+            106,
+            108
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-royal-palace-bakhchisarai-fountain"
+          ],
+          "note": "Уточнен источник, фото и перечень."
+        },
+        {
+          "label": "Ритопек — мемориал",
+          "pdf_pages": [
+            105,
+            107,
+            109
+          ],
+          "printed_pages": [
+            104,
+            106,
+            108
+          ],
+          "action": "updated",
+          "place_ids": [
+            "ritopek-war-ossuary-memorial"
+          ],
+          "note": "Уточнен источник, фото и перечень."
+        },
+        {
+          "label": "Храм Александра Невского",
+          "pdf_pages": [
+            81,
+            105,
+            107
+          ],
+          "printed_pages": [
+            80,
+            104,
+            106
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-alexander-nevsky-church"
+          ],
+          "note": "Уточнен источник."
+        },
+        {
+          "label": "Памятник Краснову",
+          "pdf_pages": [
+            81,
+            105,
+            107
+          ],
+          "printed_pages": [
+            80,
+            104,
+            106
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-krasnov-monument"
+          ],
+          "note": "Уточнен источник."
+        },
+        {
+          "label": "Гостиница Москва",
+          "pdf_pages": [
+            108
+          ],
+          "printed_pages": [
+            107
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-hotel-moskva"
+          ],
+          "note": "Уточнен источник."
+        },
+        {
+          "label": "Доска Иоанну Шанхайскому, Кикинда",
+          "pdf_pages": [
+            90,
+            102,
+            103
+          ],
+          "printed_pages": [
+            89,
+            101,
+            102
+          ],
+          "action": "updated",
+          "place_ids": [
+            "kikinda-john-shanghai-plaque"
+          ],
+          "note": "Уточнен источник."
+        },
+        {
+          "label": "Киноклуб Белград, Beogradska 66",
+          "pdf_pages": [
+            88,
+            100
+          ],
+          "printed_pages": [
+            87,
+            99
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-beogradska-66-kino-club-makavejev"
+          ],
+          "note": "Адрес и открытие помещения в феврале 1952 подтверждены независимыми публикациями; сохранность здания и координаты не установлены."
+        },
+        {
+          "label": "Институт общественного здоровья Крушевца",
+          "pdf_pages": [
+            86,
+            87,
+            98,
+            99
+          ],
+          "printed_pages": [
+            85,
+            86,
+            97,
+            98
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "krusevac-public-health-institute-litvinenko"
+          ],
+          "note": "Официальная история учреждения подтверждает переезд в 1959 на Vojvode Putnika 2 во время работы Литвиненко; координаты не внесены."
+        },
+        {
+          "label": "Анагности — Ремесленный дом, общежитие богословов, резиденция епископа Ниша, юридический факультет, Коларац",
+          "pdf_pages": [
+            82,
+            92,
+            93
+          ],
+          "printed_pages": [
+            81,
+            91,
+            92
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-artisans-home",
+            "belgrade-theology-student-dormitory",
+            "nis-bishops-residence-anagnosti",
+            "belgrade-law-faculty-russian-professors",
+            "belgrade-kolarac-foundation"
+          ],
+          "note": "Сопоставлено с существующими карточками; не означает повторной проверки всей атрибуции. Сохранены прежние оговорки об авторстве и реализации."
+        },
+        {
+          "label": "Анагности — частные дома, типография, кооперативный дом, факультет и музеи",
+          "pdf_pages": [
+            82,
+            92,
+            93
+          ],
+          "printed_pages": [
+            81,
+            91,
+            92
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-mutapova-43-anagnosti",
+            "belgrade-mirijevski-put-24-anagnosti",
+            "belgrade-vele-nigrinove-4-anagnosti",
+            "belgrade-vele-nigrinove-10-anagnosti",
+            "belgrade-vele-nigrinove-14-anagnosti",
+            "belgrade-gregoric-printing-house",
+            "crepaja-cooperative-home",
+            "belgrade-veterinary-faculty-anagnosti",
+            "belgrade-national-museum-anagnosti",
+            "novi-sad-museum-vojvodina-anagnosti"
+          ],
+          "note": "Сопоставлено с существующими карточками; не означает повторной проверки всей атрибуции. Сохранены прежние оговорки об авторстве и реализации."
+        },
+        {
+          "label": "Андросов — известные церковные работы",
+          "pdf_pages": [
+            83,
+            93,
+            94
+          ],
+          "printed_pages": [
+            82,
+            92,
+            93
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "deligrad-memorial-church",
+            "vranje-sveta-petka-church",
+            "sijarinska-banja-androsov-church-site",
+            "kumarevo-sveta-petka-church",
+            "leskovac-holy-trinity-cathedral",
+            "vrdila-epiphany-church",
+            "radovanje-zahvalnica-church",
+            "pozega-constantine-helena-church"
+          ],
+          "note": "Сопоставлено с существующими карточками; не означает повторной проверки всей атрибуции. Сохранены прежние оговорки об авторстве и реализации."
+        },
+        {
+          "label": "Краснов — государственные и жилые здания, мост, дворцовые объекты",
+          "pdf_pages": [
+            85,
+            86,
+            96,
+            97
+          ],
+          "printed_pages": [
+            84,
+            85,
+            95,
+            96
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-government-palace",
+            "belgrade-king-alexander-bridge-pylons",
+            "belgrade-state-archives",
+            "belgrade-yugoslav-drama-theatre",
+            "belgrade-state-council-building-krasnov",
+            "belgrade-kneza-milosa-14-krasnov",
+            "belgrade-terazije-14-krasnov",
+            "belgrade-brace-jugovica-2a-krasnov",
+            "belgrade-knez-mihailova-9-krasnov",
+            "belgrade-parliament",
+            "belgrade-royal-palace",
+            "belgrade-royal-chapel",
+            "belgrade-ruzica-church",
+            "topola-oplenac-church",
+            "banja-koviljaca-kursalon-krasnov",
+            "vlasotince-war-fountain-krasnov-project"
+          ],
+          "note": "Сопоставлено с существующими карточками; не означает повторной проверки всей атрибуции. Сохранены прежние оговорки об авторстве и реализации."
+        },
+        {
+          "label": "Лукомский — дворец, патриархия, вилла Карамата, дом Матковича, малая церковь Св. Саввы",
+          "pdf_pages": [
+            87,
+            99
+          ],
+          "printed_pages": [
+            86,
+            98
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-royal-palace",
+            "belgrade-patriarchate",
+            "belgrade-karamata-villa",
+            "belgrade-simina-9-matkovic-house",
+            "belgrade-small-saint-sava-church"
+          ],
+          "note": "Сопоставлено с существующими карточками; не означает повторной проверки всей атрибуции. Сохранены прежние оговорки об авторстве и реализации."
+        },
+        {
+          "label": "Дом Еремии Еремича и вилла Виды Юришич",
+          "pdf_pages": [
+            82,
+            92,
+            93
+          ],
+          "printed_pages": [
+            81,
+            91,
+            92
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Уточнить адреса и реализацию; не дублировать карточки по фамилии."
+        },
+        {
+          "label": "Панчево — проект Дома культуры",
+          "pdf_pages": [
+            82,
+            92,
+            93
+          ],
+          "printed_pages": [
+            81,
+            91,
+            92
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Установить, реализован ли проект Анагности."
+        },
+        {
+          "label": "Санаторий Озрен, 1936",
+          "pdf_pages": [
+            82,
+            92,
+            93
+          ],
+          "printed_pages": [
+            81,
+            91,
+            92
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Уточнить конкретный корпус и характер работ."
+        },
+        {
+          "label": "Анагности — места преподавания и учебы",
+          "pdf_pages": [
+            82,
+            92,
+            93
+          ],
+          "printed_pages": [
+            81,
+            91,
+            92
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Различить исторические здания факультетов в Белграде, Нови-Саде, Суботице."
+        },
+        {
+          "label": "Андросов — Долна Лакошница, Чукарица",
+          "pdf_pages": [
+            83,
+            93,
+            94
+          ],
+          "printed_pages": [
+            82,
+            92,
+            93
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Проверить точную идентичность храмов."
+        },
+        {
+          "label": "Андросов — Горня Мутница и Дупляне",
+          "pdf_pages": [
+            83,
+            93,
+            94
+          ],
+          "printed_pages": [
+            82,
+            92,
+            93
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Уточнить названия, местоположение, авторство."
+        },
+        {
+          "label": "Вранье — костница 1936",
+          "pdf_pages": [
+            83,
+            93,
+            94
+          ],
+          "printed_pages": [
+            82,
+            92,
+            93
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Проверить отдельно от церкви Св. Петки."
+        },
+        {
+          "label": "Андросов — Делиград/Делядровский монастырь",
+          "pdf_pages": [
+            83,
+            93,
+            94
+          ],
+          "printed_pages": [
+            82,
+            92,
+            93
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Расхождение названия и атрибуции: не отождествлять без дополнительного источника."
+        },
+        {
+          "label": "Аничков — гимназия, общество, издательская и писательская деятельность",
+          "pdf_pages": [
+            84,
+            94,
+            95
+          ],
+          "printed_pages": [
+            83,
+            93,
+            94
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Установить исторические помещения; гимназия 1920/21 не обязательно совпадает с более поздним адресом."
+        },
+        {
+          "label": "Антоний — церковный собор в Сремски-Карловцах",
+          "pdf_pages": [
+            84,
+            95
+          ],
+          "printed_pages": [
+            83,
+            94
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Уточнить место заседаний."
+        },
+        {
+          "label": "Врангель — дом, памятник, мемориальная доска",
+          "pdf_pages": [
+            85,
+            95,
+            96
+          ],
+          "printed_pages": [
+            84,
+            94,
+            95
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Существующие записи проверить по отдельным объектам."
+        },
+        {
+          "label": "Краснов — министерство лесов и рудников",
+          "pdf_pages": [
+            85,
+            86,
+            96,
+            97
+          ],
+          "printed_pages": [
+            84,
+            85,
+            95,
+            96
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Сверить историческое название и существующую карточку."
+        },
+        {
+          "label": "Савичевац на Хисаре, Прокупле",
+          "pdf_pages": [
+            86,
+            97
+          ],
+          "printed_pages": [
+            85,
+            96
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Дополнительные публикации указывают на участие Краснова, но расходятся по объему работ; установить атрибуцию и проверить дубликаты перед вставкой."
+        },
+        {
+          "label": "Краснов — дворцовые павильоны и парк",
+          "pdf_pages": [
+            85,
+            86,
+            96,
+            97
+          ],
+          "printed_pages": [
+            84,
+            85,
+            95,
+            96
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Установить отдельные реализованные сооружения."
+        },
+        {
+          "label": "Литвиненко — прежнее здание гигиенического института на Zakićeva",
+          "pdf_pages": [
+            86,
+            87,
+            98,
+            99
+          ],
+          "printed_pages": [
+            85,
+            86,
+            97,
+            98
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Официальная история подтверждает улицу, номер не установлен."
+        },
+        {
+          "label": "Литвиненко — федеральный институт в Белграде 1964–1987",
+          "pdf_pages": [
+            87,
+            99
+          ],
+          "printed_pages": [
+            86,
+            98
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Исторический адрес не установлен."
+        },
+        {
+          "label": "Литвиненко — Ниш, Костолац, Бор, Лозница",
+          "pdf_pages": [
+            86,
+            87,
+            98,
+            99
+          ],
+          "printed_pages": [
+            85,
+            86,
+            97,
+            98
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Установить конкретные учреждения, корпуса и места работы."
+        },
+        {
+          "label": "Лукомский — дом на Kapetan Mišina",
+          "pdf_pages": [
+            87,
+            99
+          ],
+          "printed_pages": [
+            86,
+            98
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Уточнить адрес и совпадение с имеющейся карточкой."
+        },
+        {
+          "label": "Макавеев — могила деда в Нови-Саде",
+          "pdf_pages": [
+            88,
+            100
+          ],
+          "printed_pages": [
+            87,
+            99
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Найти подтвержденное место захоронения Сергея Александровича."
+        },
+        {
+          "label": "Макавеев — философский факультет и академия кино",
+          "pdf_pages": [
+            88,
+            100
+          ],
+          "printed_pages": [
+            87,
+            99
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Установить исторические помещения."
+        },
+        {
+          "label": "Острогорский — место преподавания 1933–1973",
+          "pdf_pages": [
+            89,
+            101,
+            102
+          ],
+          "printed_pages": [
+            88,
+            100,
+            101
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Уточнить адреса исторических помещений факультета."
+        },
+        {
+          "label": "Иоанн Шанхайский — богословский факультет 1925",
+          "pdf_pages": [
+            90,
+            102,
+            103
+          ],
+          "printed_pages": [
+            89,
+            101,
+            102
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Уточнить корпус на дату учебы."
+        },
+        {
+          "label": "Заключение — библиотеки, мероприятия, конференции",
+          "pdf_pages": [
+            104,
+            105,
+            106,
+            107,
+            108
+          ],
+          "printed_pages": [
+            103,
+            104,
+            105,
+            106,
+            107
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Проверить конкретные площадки и адреса; не создавать объекты из названий организаций."
+        },
+        {
+          "label": "Перечень 29 экспозиций",
+          "pdf_pages": [
+            105,
+            107
+          ],
+          "printed_pages": [
+            104,
+            106
+          ],
+          "action": "matched_existing",
+          "place_ids": [],
+          "note": "Все 29 идентифицированы в реестре; список и статусы в exhibition_crosscheck. Не означает независимой проверки исторических координат."
+        },
+        {
+          "label": "Храм Св. Саввы — перспективный рисунок Анагности",
+          "pdf_pages": [
+            82,
+            92,
+            93
+          ],
+          "printed_pages": [
+            81,
+            91,
+            92
+          ],
+          "action": "linked_component",
+          "place_ids": [],
+          "note": "Графическое изображение не равнозначно авторству архитектуры."
+        },
+        {
+          "label": "Библиография и источники",
+          "pdf_pages": [
+            110,
+            111,
+            112
+          ],
+          "printed_pages": [
+            109,
+            110,
+            111
+          ],
+          "action": "deferred_navigation",
+          "place_ids": [],
+          "note": "Прочитаны; дальнейшая проверка по первоисточникам в следующих итерациях."
+        },
+        {
+          "label": "Выходные данные и QR",
+          "pdf_pages": [
+            113,
+            114
+          ],
+          "printed_pages": [
+            112,
+            113
+          ],
+          "action": "excluded_context",
+          "place_ids": [],
+          "note": "На печ.112 запрет воспроизведения без письменного разрешения. QR: https://www.ruskokulturnonasledje.com/ruski-mir. Текст и иллюстрации не републиковались."
         }
       ],
       "counts": {
-        "updated": 42,
-        "inserted": 10,
-        "matched_existing": 20,
-        "pending_identity": 64,
-        "linked_component": 35,
+        "updated": 60,
+        "inserted": 12,
+        "matched_existing": 28,
+        "pending_identity": 84,
+        "linked_component": 37,
         "excluded_outside_scope": 3,
         "excluded_nonidentifiable": 1,
-        "excluded_context": 6,
-        "deferred_navigation": 1
+        "excluded_context": 7,
+        "deferred_navigation": 2
       },
       "external_verification": "partial; historical addresses of Kondakov documented via Milovanović, no independent geometry; remaining tasks tracked",
       "unresolved": [
@@ -3276,9 +4220,266 @@
         "Kovilovo exact memorial site, toponym separate scope",
         "Aleksandrov ensemble concerts 1999: three venues to corroborate independently",
         "Lunević antique shop address, Krasnov dwelling, Pushkin descendants' addresses",
-        "S03 archive letter images and full transcription not yet analysed; catalogue caption check only."
+        "S03 archive letter images and full transcription not yet analysed; catalogue caption check only.",
+        {
+          "label": "Дом Еремии Еремича и вилла Виды Юришич",
+          "printed_pages": [
+            81,
+            91,
+            92
+          ],
+          "note": "Уточнить адреса и реализацию; не дублировать карточки по фамилии."
+        },
+        {
+          "label": "Панчево — проект Дома культуры",
+          "printed_pages": [
+            81,
+            91,
+            92
+          ],
+          "note": "Установить, реализован ли проект Анагности."
+        },
+        {
+          "label": "Санаторий Озрен, 1936",
+          "printed_pages": [
+            81,
+            91,
+            92
+          ],
+          "note": "Уточнить конкретный корпус и характер работ."
+        },
+        {
+          "label": "Анагности — места преподавания и учебы",
+          "printed_pages": [
+            81,
+            91,
+            92
+          ],
+          "note": "Различить исторические здания факультетов в Белграде, Нови-Саде, Суботице."
+        },
+        {
+          "label": "Андросов — Долна Лакошница, Чукарица",
+          "printed_pages": [
+            82,
+            92,
+            93
+          ],
+          "note": "Проверить точную идентичность храмов."
+        },
+        {
+          "label": "Андросов — Горня Мутница и Дупляне",
+          "printed_pages": [
+            82,
+            92,
+            93
+          ],
+          "note": "Уточнить названия, местоположение, авторство."
+        },
+        {
+          "label": "Вранье — костница 1936",
+          "printed_pages": [
+            82,
+            92,
+            93
+          ],
+          "note": "Проверить отдельно от церкви Св. Петки."
+        },
+        {
+          "label": "Андросов — Делиград/Делядровский монастырь",
+          "printed_pages": [
+            82,
+            92,
+            93
+          ],
+          "note": "Расхождение названия и атрибуции: не отождествлять без дополнительного источника."
+        },
+        {
+          "label": "Аничков — гимназия, общество, издательская и писательская деятельность",
+          "printed_pages": [
+            83,
+            93,
+            94
+          ],
+          "note": "Установить исторические помещения; гимназия 1920/21 не обязательно совпадает с более поздним адресом."
+        },
+        {
+          "label": "Антоний — церковный собор в Сремски-Карловцах",
+          "printed_pages": [
+            83,
+            94
+          ],
+          "note": "Уточнить место заседаний."
+        },
+        {
+          "label": "Врангель — дом, памятник, мемориальная доска",
+          "printed_pages": [
+            84,
+            94,
+            95
+          ],
+          "note": "Существующие записи проверить по отдельным объектам."
+        },
+        {
+          "label": "Краснов — министерство лесов и рудников",
+          "printed_pages": [
+            84,
+            85,
+            95,
+            96
+          ],
+          "note": "Сверить историческое название и существующую карточку."
+        },
+        {
+          "label": "Савичевац на Хисаре, Прокупле",
+          "printed_pages": [
+            85,
+            96
+          ],
+          "note": "Дополнительные публикации указывают на участие Краснова, но расходятся по объему работ; установить атрибуцию и проверить дубликаты перед вставкой."
+        },
+        {
+          "label": "Краснов — дворцовые павильоны и парк",
+          "printed_pages": [
+            84,
+            85,
+            95,
+            96
+          ],
+          "note": "Установить отдельные реализованные сооружения."
+        },
+        {
+          "label": "Литвиненко — прежнее здание гигиенического института на Zakićeva",
+          "printed_pages": [
+            85,
+            86,
+            97,
+            98
+          ],
+          "note": "Официальная история подтверждает улицу, номер не установлен."
+        },
+        {
+          "label": "Литвиненко — федеральный институт в Белграде 1964–1987",
+          "printed_pages": [
+            86,
+            98
+          ],
+          "note": "Исторический адрес не установлен."
+        },
+        {
+          "label": "Литвиненко — Ниш, Костолац, Бор, Лозница",
+          "printed_pages": [
+            85,
+            86,
+            97,
+            98
+          ],
+          "note": "Установить конкретные учреждения, корпуса и места работы."
+        },
+        {
+          "label": "Лукомский — дом на Kapetan Mišina",
+          "printed_pages": [
+            86,
+            98
+          ],
+          "note": "Уточнить адрес и совпадение с имеющейся карточкой."
+        },
+        {
+          "label": "Макавеев — могила деда в Нови-Саде",
+          "printed_pages": [
+            87,
+            99
+          ],
+          "note": "Найти подтвержденное место захоронения Сергея Александровича."
+        },
+        {
+          "label": "Макавеев — философский факультет и академия кино",
+          "printed_pages": [
+            87,
+            99
+          ],
+          "note": "Установить исторические помещения."
+        },
+        {
+          "label": "Острогорский — место преподавания 1933–1973",
+          "printed_pages": [
+            88,
+            100,
+            101
+          ],
+          "note": "Уточнить адреса исторических помещений факультета."
+        },
+        {
+          "label": "Иоанн Шанхайский — богословский факультет 1925",
+          "printed_pages": [
+            89,
+            101,
+            102
+          ],
+          "note": "Уточнить корпус на дату учебы."
+        },
+        {
+          "label": "Заключение — библиотеки, мероприятия, конференции",
+          "printed_pages": [
+            103,
+            104,
+            105,
+            106,
+            107
+          ],
+          "note": "Проверить конкретные площадки и адреса; не создавать объекты из названий организаций."
+        }
       ],
-      "next": "PDF 81 (printed 80), chapter V, biographies; open leads earlier remain."
+      "next": "Sequential reading complete. 95 partial pages and unresolved leads remain; next sequential source S03 PDF1 (prior spot-check PDF142 only).",
+      "exhibition_crosscheck": {
+        "date": "2026-12-16",
+        "pdf_pages": [
+          105,
+          107
+        ],
+        "printed_pages": [
+          104,
+          106
+        ],
+        "total": 29,
+        "matched": 29,
+        "coordinate_status": {
+          "missing": 18,
+          "candidate": 10,
+          "verified": 1
+        },
+        "place_ids": [
+          "belgrade-liberators-cemetery-gate",
+          "belgrade-hartwig-grave",
+          "belgrade-alekseev-grave",
+          "belgrade-nicholas-ii-monument",
+          "belgrade-pushkin-monument",
+          "belgrade-kalemegdan-russian-serbian-cross",
+          "belgrade-iverskaya-chapel",
+          "beli-potok-war-memorial-fountain",
+          "belgrade-alexander-nevsky-church",
+          "vrbovski-war-ossuary",
+          "belgrade-liberators-red-army-statue",
+          "veliko-selo-red-army-memorial",
+          "belgrade-russian-church",
+          "belgrade-eternal-flame",
+          "belgrade-krasnov-monument",
+          "ritopek-war-ossuary-memorial",
+          "lestane-soviet-yugoslav-memorial",
+          "avala-soviet-veterans-memorial",
+          "belgrade-white-palace-red-army-memorial",
+          "belgrade-russian-glory-monument",
+          "belgrade-alexander-nevsky-bust",
+          "belgrade-royal-palace-bakhchisarai-fountain",
+          "bezanija-abidov-grave",
+          "kaludjerica-red-army-memorial",
+          "belgrade-imperial-russian-legation-marker",
+          "borca-red-army-memorial",
+          "belgrade-rodzianko-grave",
+          "belgrade-ascension-church-red-army-plaque",
+          "resnik-red-army-memorial"
+        ],
+        "note": "Сверено с live DB; статус verified наследуется из БД и не присваивался в этой итерации."
+      }
     },
     {
       "id": "S07",
@@ -3345,34 +4546,34 @@
   },
   "metrics": {
     "pdf_total": 1613,
-    "pdf_read_this_iteration": 21,
-    "pdf_fully_processed": 12,
-    "inserted": 10,
-    "updated": 42,
+    "pdf_read_this_iteration": 34,
+    "pdf_fully_processed": 19,
+    "inserted": 12,
+    "updated": 60,
     "counts": {
-      "updated": 42,
-      "inserted": 10,
-      "matched_existing": 20,
-      "pending_identity": 64,
-      "linked_component": 35,
+      "updated": 60,
+      "inserted": 12,
+      "matched_existing": 28,
+      "pending_identity": 84,
+      "linked_component": 37,
       "excluded_outside_scope": 3,
       "excluded_nonidentifiable": 1,
-      "excluded_context": 6,
-      "deferred_navigation": 1
+      "excluded_context": 7,
+      "deferred_navigation": 2
     },
     "before": {
-      "total": 885,
-      "coordinates": 444,
-      "missing": 441,
-      "public": 0
-    },
-    "after": {
       "total": 893,
       "coordinates": 454,
       "missing": 439,
       "public": 0
     },
-    "pdf_read_cumulative": 80,
+    "after": {
+      "total": 898,
+      "coordinates": 465,
+      "missing": 433,
+      "public": 0
+    },
+    "pdf_read_cumulative": 114,
     "spot_checked_pdf_pages": 1
   },
   "limitations": [
@@ -3503,6 +4704,71 @@
       "concurrent_changes": "5 other inserts and 10 other coordinate additions",
       "checks": "Independent SELECT 19/19 research/nonpublic and valid footnotes/sources after removing 3 unused definitions, retaining sources.",
       "limitations": "S03 PDF142 spot only, no full transcription. Official external PDF screenshot failed. No coordinate changes. Historical exact sites remain pending."
+    },
+    {
+      "iteration": 4,
+      "date": "2026-12-16",
+      "source": "S06",
+      "read_pdf": [
+        81,
+        114
+      ],
+      "new_mentions": 52,
+      "counts": {
+        "updated": 18,
+        "inserted": 2,
+        "matched_existing": 6,
+        "pending_identity": 23,
+        "linked_component": 1,
+        "deferred_navigation": 1,
+        "excluded_context": 1
+      },
+      "previous_pending_resolved": [
+        "Ритопек",
+        "две экспозиции Дединье",
+        "Институт византологии — привязка к САНУ, без доказательства помещения 1948"
+      ],
+      "inserted": 2,
+      "updated": 18,
+      "inserted_ids": [
+        "belgrade-beogradska-66-kino-club-makavejev",
+        "krusevac-public-health-institute-litvinenko"
+      ],
+      "updated_ids": [
+        "belgrade-sanu-palace",
+        "belgrade-anichkov-grave",
+        "belgrade-litvinenko-grave",
+        "belgrade-ostrogorsky-grave",
+        "belgrade-hotel-avala",
+        "belgrade-main-post-office",
+        "miljkovo-monastery",
+        "belgrade-russian-church",
+        "belgrade-iverskaya-chapel",
+        "belgrade-makavejev-hall",
+        "belgrade-krasnov-grave",
+        "belgrade-alekseev-grave",
+        "belgrade-royal-palace-bakhchisarai-fountain",
+        "ritopek-war-ossuary-memorial",
+        "belgrade-alexander-nevsky-church",
+        "belgrade-krasnov-monument",
+        "belgrade-hotel-moskva",
+        "kikinda-john-shanghai-plaque"
+      ],
+      "before": {
+        "total": 893,
+        "coordinates": 454,
+        "missing": 439,
+        "public": 0
+      },
+      "after": {
+        "total": 898,
+        "coordinates": 465,
+        "missing": 433,
+        "public": 0
+      },
+      "concurrent_changes": "3 other inserts and 11 coordinate additions",
+      "checks": "Independent SELECT: 20/20 research, nonpublic, zero missing/unused footnotes, duplicate source URLs or broken source references. All 29 concluding exhibition entries matched.",
+      "limitations": "No own coordinate changes. External medical PDF text read, screenshot unavailable. 95 pages still partial; exact historical sites, attribution and surviving buildings pending. Copyright statement on printed 112; no text/images republished."
     }
   ]
 }
