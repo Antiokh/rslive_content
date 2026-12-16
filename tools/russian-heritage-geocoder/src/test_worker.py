@@ -38,6 +38,33 @@ class Tests(unittest.TestCase):
     def test_config_reject_public_nominatim(self):
         with patch.dict(os.environ,{'NOMINATIM_ENABLED':'true','NOMINATIM_URL':'https://nominatim.openstreetmap.org/search','NOMINATIM_AUTHORIZED_ENDPOINT':'true'},clear=True):
             with self.assertRaises(ValueError): w.configs()
+    def test_public_limits(self):
+        env=dict(NOMINATIM_ENABLED='true',NOMINATIM_TERMS_CONFIRMED='true',
+                 NOMINATIM_AUTHORIZED_ENDPOINT='true',GEOCODER_USER_AGENT='RSLive test',
+                 NOMINATIM_URL=w.PUBLIC_OSM,NOMINATIM_PUBLIC_CUTOFF='2026-01-01T00:00:00Z',
+                 NOMINATIM_RUN_CAP='10',NOMINATIM_REQUEST_DELAY='20')
+        with patch.dict(os.environ,env,clear=True):
+            self.assertIsNotNone(w.configs()[-1].cutoff)
+            for k,v in [('REQUEST_DELAY','19'),('RUN_CAP','11'),('DAILY_CAP','501'),('PUBLIC_CUTOFF','')]:
+                with patch.dict(os.environ,{'NOMINATIM_'+k:v}):
+                    with self.assertRaises(ValueError): w.configs()
+    def test_persistent_empty_cache(self):
+        d=FakeDB()
+        d.cached_osm=lambda q:w.envelope('nominatim',q,[],[],720)
+        r=dict(row(),nominatim_response=[],nominatim_attempts=0)
+        with patch.object(w,'fetch') as f:
+            w.process(d,cfg('nominatim',cutoff=w.now()),r,'owner',None,dict(requests=0,finished=0),time.monotonic()+30)
+            f.assert_not_called()
+        self.assertEqual(r['nominatim_status'],'empty')
+        self.assertEqual(r['geoapify_status'],'pending')
+    def test_delay_releases_lease(self):
+        d=FakeDB()
+        d.usage=lambda p:dict(today=1,last=w.now())
+        with patch.object(w,'fetch') as f:
+            due=w.process(d,cfg(delay=20),row(),'owner',None,dict(requests=0,finished=0),time.monotonic()+30)
+            self.assertGreater(due,time.monotonic()+18)
+            self.assertTrue(d.released)
+            f.assert_not_called()
     def test_locationiq_ttl(self):
         with patch.dict(os.environ,{'LOCATIONIQ_ENABLED':'true','LOCATIONIQ_TERMS_CONFIRMED':'true','LOCATIONIQ_API_KEY':'x','LOCATIONIQ_RAW_TTL_HOURS':'48'},clear=True):
             with self.assertRaises(ValueError): w.configs()
@@ -73,6 +100,20 @@ class Tests(unittest.TestCase):
         d=FakeDB();r=row();r['geoapify_response']=[{'legacy':True}];s={'requests':0,'finished':0,'blocked':False}
         with patch.object(w,'fetch') as f: w.process(d,cfg(),r,'owner',None,s,time.monotonic()+30);f.assert_not_called()
         self.assertEqual(r['geoapify_response'],[{'legacy':True}]);self.assertEqual(r['geoapify_status'],'failed')
+    def test_scheduler_yields_and_resumes(self):
+        class DB:
+            def lock(self): return True
+            def enqueue(self): return 0,0
+            def cooldown(self,p): return None
+            def claim(self,p,owner): return {'place_id':'sample'}
+        calls=[]
+        def step(db,c,row,owner,rgz,state,deadline):
+            calls.append(c.name)
+            if len(calls)==1: return time.monotonic()+0.01
+            state['finished']+=1
+        with patch.object(w,'process',side_effect=step):
+            w.run(DB(),[cfg('nominatim',chunk=1),cfg('radar',chunk=1)],None,5)
+        self.assertEqual(calls,['nominatim','radar','nominatim'])
     def test_scheduler_independent_provider_chunks(self):
         class SchedulerDB:
             def __init__(self): self.claims=[]

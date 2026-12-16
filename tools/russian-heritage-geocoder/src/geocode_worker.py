@@ -19,6 +19,7 @@ P = 'public.data_russian_heritage_places'
 Q = 'public.data_russian_heritage_geocode_queue'
 U = 'public.data_russian_heritage_geocode_usage'
 PROVIDERS = ('rgz', 'geoapify', 'locationiq', 'nominatim', 'radar')
+PUBLIC_OSM = 'https://nominatim.openstreetmap.org/search'
 LOCK = 'rslive.heritage.geocoder.v2.recovered'
 UTC = dt.timezone.utc
 LOG = logging.getLogger('geocoder')
@@ -73,6 +74,7 @@ class Config:
     attempts: int
     endpoint: str
     key: str
+    cutoff: dt.datetime | None = None
 
 
 def configs():
@@ -89,15 +91,24 @@ def configs():
         k = p.upper() + '_'
         if not flag(k+'ENABLED', p == 'rgz'): continue
         url = os.getenv(k+'URL', endpoint)
+        cutoff = None
         key = os.getenv(k+'API_KEY', '')
         if p != 'rgz':
             if not url or urlparse(url).scheme != 'https' or not urlparse(url).hostname or urlparse(url).username or urlparse(url).query or urlparse(url).fragment: raise ValueError(f'{p}: HTTPS endpoint without embedded credentials/query required')
             if p == 'nominatim':
-                if urlparse(url).hostname.lower().rstrip('.') == 'nominatim.openstreetmap.org' or not flag('NOMINATIM_AUTHORIZED_ENDPOINT'): raise ValueError('Nominatim requires authorized non-public endpoint')
+                if not flag('NOMINATIM_AUTHORIZED_ENDPOINT'): raise ValueError('Nominatim requires authorized endpoint')
+                if urlparse(url).hostname.lower().rstrip('.') == 'nominatim.openstreetmap.org':
+                    if url != PUBLIC_OSM or not os.getenv('NOMINATIM_PUBLIC_CUTOFF'):
+                        raise ValueError('Nominatim requires explicit one-time cutoff')
+                    cutoff = parse_time(os.environ['NOMINATIM_PUBLIC_CUTOFF'])
+                    if cutoff.tzinfo is None or cutoff > now():
+                        raise ValueError('Nominatim requires a past timestamp with timezone')
                 if not os.getenv('GEOCODER_USER_AGENT'): raise ValueError('Set identifiable GEOCODER_USER_AGENT')
             elif not key: raise ValueError(f'{p}: API key required')
             if not flag(k+'TERMS_CONFIRMED'): raise ValueError(f'{p}: confirm permitted use and retention first')
-        result.append(Config(p, number(k+'CHUNK_SIZE',chunk,1,500),number(k+'REQUEST_DELAY',delay,0,300,float),number(k+'CHUNK_DELAY',gap,0,3600,float),number(k+'MAX_CHUNKS',chunks,1,1000),number(k+'RUN_CAP',run,1,100000),number(k+'DAILY_CAP',daily,0 if p=='rgz' else 1,1000000),number(k+'RAW_TTL_HOURS',ttl,1,36 if p=='locationiq' else 696 if p=='radar' else 720),number(k+'MAX_ATTEMPTS',5,1,50),url,key))
+        result.append(Config(p, number(k+'CHUNK_SIZE',chunk,1,500),number(k+'REQUEST_DELAY',delay,0,300,float),number(k+'CHUNK_DELAY',gap,0,3600,float),number(k+'MAX_CHUNKS',chunks,1,1000),number(k+'RUN_CAP',run,1,100000),number(k+'DAILY_CAP',daily,0 if p=='rgz' else 1,1000000),number(k+'RAW_TTL_HOURS',ttl,1,36 if p=='locationiq' else 696 if p=='radar' else 720),number(k+'MAX_ATTEMPTS',5,1,50),url,key,cutoff))
+        if cutoff and (result[-1].delay < 20 or result[-1].run_cap > 10 or result[-1].daily_cap > 500):
+            raise ValueError('Nominatim requires delay >=20s, run cap <=10 and daily cap <=500')
     return result
 
 
@@ -248,8 +259,18 @@ class DB:
         unused=' AND '.join(f"q.{p}_attempts=0 AND q.{p}_status='pending' AND jsonb_array_length(q.{p}_response)=0" for p in PROVIDERS)
         refreshed=self.exec(f'''UPDATE {Q} q SET input={SNAPSHOT},updated_at=clock_timestamp() FROM {P} p WHERE p.id=q.place_id AND {ELIGIBLE} AND q.review_status='pending' AND {FREE} AND {unused} AND q.input IS DISTINCT FROM {SNAPSHOT}''').rowcount
         return inserted,refreshed
-    def claim(self,p,owner):
-        return self.one(f'''WITH pick AS (SELECT q.place_id FROM {Q} q JOIN {P} p ON p.id=q.place_id WHERE {ELIGIBLE} AND {FRESH} AND {FREE} AND q.review_status='pending' AND q.{p}_status IN ('pending','retry') AND q.{p}_next_at<=now() ORDER BY q.priority DESC,q.created_at,q.place_id LIMIT 1 FOR UPDATE OF q SKIP LOCKED) UPDATE {Q} q SET processing_owner=%s,processed_time=clock_timestamp(),updated_at=clock_timestamp() FROM pick WHERE q.place_id=pick.place_id RETURNING q.*''',(owner,))
+    def cached_osm(self, query):
+        # Reuse positive and negative answers across processes, without extending TTL.
+        hit = self.one(f'''SELECT item FROM {Q} q
+            CROSS JOIN LATERAL jsonb_array_elements(q.nominatim_response) item
+            WHERE item->>'endpoint'=%s AND item->>'query'=%s
+            AND item ? 'candidates' AND (item->>'expires_at')::timestamptz > now()
+            ORDER BY item->>'fetched_at' DESC LIMIT 1''', (PUBLIC_OSM,query))
+        return hit['item'] if hit else None
+    def claim(self,p,owner,cutoff=None):
+        scope = 'AND q.created_at <= %s' if cutoff else ''
+        args = (cutoff,owner) if cutoff else (owner,)
+        return self.one(f'''WITH pick AS (SELECT q.place_id FROM {Q} q JOIN {P} p ON p.id=q.place_id WHERE {ELIGIBLE} AND {FRESH} AND {FREE} AND q.review_status='pending' AND q.{p}_status IN ('pending','retry') AND q.{p}_next_at<=now() {scope} ORDER BY q.priority DESC,q.created_at,q.place_id LIMIT 1 FOR UPDATE OF q SKIP LOCKED) UPDATE {Q} q SET processing_owner=%s,processed_time=clock_timestamp(),updated_at=clock_timestamp() FROM pick WHERE q.place_id=pick.place_id RETURNING q.*''',args)
     def save(self,row,p,owner,**fields):
         allowed={f'{p}_{s}' for s in ('response','status','attempts','next_at','error')}
         if not fields.keys()<=allowed: raise ValueError('unexpected fields')
@@ -288,6 +309,8 @@ def process(db,c,row,owner,rgz,state,deadline):
             if q in done: continue
             if time.monotonic()>=deadline: raise BudgetStop()
             cached=state.setdefault('cache',{}).get(q) if p!='rgz' else None
+            if c.cutoff and not cached:
+                cached=db.cached_osm(q)
             if cached and parse_time(cached['expires_at'])>now():
                 rs.append(cached)
                 db.save(row,p,owner,**{p+'_response':rs,p+'_error':None})
@@ -298,7 +321,9 @@ def process(db,c,row,owner,rgz,state,deadline):
                 if usage['today']>=c.daily_cap: raise BudgetStop()
                 wait=max(0,c.delay-(now()-usage['last']).total_seconds()) if usage['last'] else 0
                 if time.monotonic()+wait>=deadline: raise BudgetStop()
-                if wait: time.sleep(wait)
+                if wait:
+                    # Yield to other providers and release this lease in finally.
+                    return time.monotonic()+wait
             db.save(row,p,owner) # renew and re-check source immediately before call
             if p!='rgz' and not db.reserve(c): raise BudgetStop()
             state['requests']+=1
@@ -313,6 +338,9 @@ def process(db,c,row,owner,rgz,state,deadline):
                 if e.global_scope: state['blocked']=True
                 LOG.warning('%s %s: %s; cooldown %ss',p,row['place_id'],e.code,delay);return
             item=envelope(p,q,raw,candidates,c.ttl,reason)
+            if c.cutoff:
+                item['endpoint']=PUBLIC_OSM
+                item['attribution']='© OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/copyright'
             rs.append(item)
             if p!='rgz': state['cache'][q]=item
             db.save(row,p,owner,**{p+'_response':rs,p+'_error':None})
@@ -339,13 +367,22 @@ def run(db,cs,rgz,max_seconds):
             if time.monotonic()>=deadline: break
             if time.monotonic()<s['due']: continue
             if c.name!='rgz' and db.cooldown(c.name): s['blocked']=True;continue
-            s['chunks']+=1
-            for _ in range(c.chunk):
+            remaining=s.get('remaining',c.chunk)
+            while remaining:
                 if s['blocked'] or time.monotonic()>=deadline or s['requests']>=c.run_cap: break
-                row=db.claim(c.name,owner)
+                row=db.claim(c.name,owner,c.cutoff) if c.cutoff else db.claim(c.name,owner)
                 if not row: s['blocked']=True;break
-                process(db,c,row,owner,rgz,s,deadline)
-            s['due']=time.monotonic()+c.chunk_delay
+                due=process(db,c,row,owner,rgz,s,deadline)
+                if due is not None:
+                    s['due']=due
+                    break
+                remaining-=1
+            if remaining:
+                s['remaining']=remaining
+            else:
+                s.pop('remaining',None)
+                s['chunks']+=1
+                s['due']=time.monotonic()+c.chunk_delay
         active=[states[c.name]['due'] for c in cs if not states[c.name]['blocked'] and states[c.name]['chunks']<c.chunks and states[c.name]['requests']<c.run_cap]
         if active: time.sleep(max(0,min(min(active)-time.monotonic(),deadline-time.monotonic(),5)))
     LOG.info('Run summary: %s',json.dumps({p:{k:v for k,v in state.items() if k!='cache'} for p,state in states.items()}))
