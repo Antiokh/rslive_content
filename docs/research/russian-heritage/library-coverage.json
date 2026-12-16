@@ -65,6 +65,14 @@
         [
           45,
           45
+        ],
+        [
+          68,
+          68
+        ],
+        [
+          71,
+          71
         ]
       ],
       "partially_processed": [
@@ -86,7 +94,15 @@
         ],
         [
           46,
-          52
+          67
+        ],
+        [
+          69,
+          70
+        ],
+        [
+          72,
+          72
         ],
         [
           142,
@@ -96,12 +112,12 @@
       "read_ranges": [
         [
           1,
-          52
+          72
         ]
       ],
       "not_read": [
         [
-          53,
+          73,
           141
         ],
         [
@@ -110,7 +126,7 @@
         ]
       ],
       "unreadable": [],
-      "next_unit": 53,
+      "next_unit": 73,
       "spot_checks": [
         {
           "pdf_page": 142,
@@ -1652,18 +1668,850 @@
           "action": "excluded_outside_scope",
           "place_ids": [],
           "note": "Не добавлять за пределами Сербии."
+        },
+        {
+          "label": "Дворец Академии — довоенное Радио Белград",
+          "pdf_pages": [
+            66
+          ],
+          "printed_pages": [
+            65
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-sanu-palace"
+          ],
+          "note": "Слатин и Селинский, музыкальный отдел; RTS подтверждает начало вещания 24.03.1929 из дворца и адресную хронологию."
+        },
+        {
+          "label": "Ремесленный дом — послевоенный переезд Радио Белград",
+          "pdf_pages": [
+            66
+          ],
+          "printed_pages": [
+            65
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-artisans-home"
+          ],
+          "note": "Контекст S03 о Радио, уточнение по RTS: решение 1947, фактический переезд июль 1948; не относить довоенную музыкальную деятельность к этому зданию."
+        },
+        {
+          "label": "Чиновничья колония",
+          "pdf_pages": [
+            56
+          ],
+          "printed_pages": [
+            55
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-cinovnicka-kolonija"
+          ],
+          "note": "План Ковалевского 1929, город-сад, >230 вилл Сташевского по Латинчич. Геометрия не изменена."
+        },
+        {
+          "label": "Королевский дворец",
+          "pdf_pages": [
+            56,
+            57,
+            62
+          ],
+          "printed_pages": [
+            55,
+            56,
+            61
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-royal-palace"
+          ],
+          "note": "Николич, Лукомский, Краснов, Смирнов; Мейендорф, Образков и Дикий, росписи салонов, винного погреба и кинозала."
+        },
+        {
+          "label": "Дворцовая часовня",
+          "pdf_pages": [
+            61,
+            62
+          ],
+          "printed_pages": [
+            60,
+            61
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-royal-chapel"
+          ],
+          "note": "Мейендорф, Шевцов, Варун-Секрет, Бычковский, Образков; росписи 1934."
+        },
+        {
+          "label": "Патриархия и домовая часовня",
+          "pdf_pages": [
+            57,
+            62
+          ],
+          "printed_pages": [
+            56,
+            61
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-patriarchate"
+          ],
+          "note": "Лукомский, росписи и иконы Предоевича. Дублированный URL Wikidata объединен при контрольной проверке, метаданные CC0 сохранены."
+        },
+        {
+          "label": "Пенсионный фонд Народного банка — театр",
+          "pdf_pages": [
+            58,
+            59
+          ],
+          "printed_pages": [
+            57,
+            58
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-terazije-theatre"
+          ],
+          "note": "Открытие кинотеатра 1940, акустика, вместимость, рельеф Загороднюка; прим.245 М. Просен."
+        },
+        {
+          "label": "Третья гимназия — выставка Колесникова",
+          "pdf_pages": [
+            60
+          ],
+          "printed_pages": [
+            59
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-third-gymnasium-russian-school"
+          ],
+          "note": "Персональная выставка 1921; преподавание рисования и чистописания."
+        },
+        {
+          "label": "Цвиета Зузорич — выставка 1930",
+          "pdf_pages": [
+            60
+          ],
+          "printed_pages": [
+            59
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-cvijeta-zuzoric-russian-art-pavilion"
+          ],
+          "note": "100 участников; авторы включая Ольгу Романову, Рериха, Репина, Малевича; место подтверждено ранее S03 PDF142."
+        },
+        {
+          "label": "Национальный театр",
+          "pdf_pages": [
+            60,
+            62,
+            63,
+            64,
+            65
+          ],
+          "printed_pages": [
+            59,
+            61,
+            62,
+            63,
+            64
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-national-theatre"
+          ],
+          "note": "Эскизы 1920–1922, росписи 1924–1926; режиссура и сценография, балет. Раннее сотрудничество 1913–1914."
+        },
+        {
+          "label": "Манеж — Югославский драматический театр",
+          "pdf_pages": [
+            63
+          ],
+          "printed_pages": [
+            62
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-yugoslav-drama-theatre"
+          ],
+          "note": "Ранний Манеж до пожара 1927, сценография Леонида и Риммы Браиловских; не относить постановки к позднейшему зданию."
+        },
+        {
+          "label": "Вознесенская церковь",
+          "pdf_pages": [
+            62,
+            66
+          ],
+          "printed_pages": [
+            61,
+            65
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-ascension-church"
+          ],
+          "note": "Биценко 1937 и хор Гринкова."
+        },
+        {
+          "label": "Рождественская церковь Земуна",
+          "pdf_pages": [
+            66
+          ],
+          "printed_pages": [
+            65
+          ],
+          "action": "updated",
+          "place_ids": [
+            "zemun-theotokos-nativity-church"
+          ],
+          "note": "Русский хор Евгения Маслова, пение на отпевании Александра I."
+        },
+        {
+          "label": "Покровская церковь",
+          "pdf_pages": [
+            57
+          ],
+          "printed_pages": [
+            56
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-protection-theotokos-church"
+          ],
+          "note": "Алтарные фрески Дикого, дополнительная библиография; русский архитектор не установлен."
+        },
+        {
+          "label": "Гостиница Балкан",
+          "pdf_pages": [
+            58
+          ],
+          "printed_pages": [
+            57
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-hotel-balkan"
+          ],
+          "note": "Атрибуция фасада Папкову в S03; прежние оговорки о распределении ролей сохранены."
+        },
+        {
+          "label": "Старый Генеральный штаб",
+          "pdf_pages": [
+            56
+          ],
+          "printed_pages": [
+            55
+          ],
+          "action": "updated",
+          "place_ids": [
+            "belgrade-old-general-staff"
+          ],
+          "note": "Дополнительный источник: Баумгартен, завершение 1928."
+        },
+        {
+          "label": "Институт Батута — Рамзин",
+          "pdf_pages": [
+            53
+          ],
+          "printed_pages": [
+            52
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-batut-public-health-institute-ramzin"
+          ],
+          "note": "Рамзин с 1926, лаборатории, прим.214 Обрадович 2007 с.187–196; история и контакт института подтверждают преемственность и современный Dr Subotića Starijeg 5. Точная историческая лаборатория не определена."
+        },
+        {
+          "label": "Гостиница Палас — Колесников",
+          "pdf_pages": [
+            60
+          ],
+          "printed_pages": [
+            59
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-hotel-palace-kolesnikov"
+          ],
+          "note": "Работы для холлов и залов, прим.249 Б. Вуйович, 1978. Официальный адрес Topličin venac 23; сохранность картин неизвестна."
+        },
+        {
+          "label": "Экспортный банк — Колесников",
+          "pdf_pages": [
+            60
+          ],
+          "printed_pages": [
+            59
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-export-bank-kolesnikov"
+          ],
+          "note": "Настенные и потолочные композиции. С. Недич, Наслеђе IX 2008 с.226, адрес Terazije 5, 1921–1923; внешний screenshot недоступен. Повреждение 1941, послевоенная перестройка; судьба росписей неизвестна."
+        },
+        {
+          "label": "Городская больница Звездара — Колесников",
+          "pdf_pages": [
+            61
+          ],
+          "printed_pages": [
+            60
+          ],
+          "action": "inserted",
+          "place_ids": [
+            "belgrade-zvezdara-city-hospital-kolesnikov"
+          ],
+          "note": "Три полотна для отмененной выставки 1944, по S03 сохранены в больнице; KBC Zvezdara официальный адрес Dimitrija Tucovića 161 и открытие 01.12.1935. Не доказана сохранность полотен в 2026, конкретный корпус."
+        },
+        {
+          "label": "Дворцы Краснова",
+          "pdf_pages": [
+            56
+          ],
+          "printed_pages": [
+            55
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-government-palace",
+            "belgrade-foreign-affairs-palace",
+            "belgrade-state-archives",
+            "belgrade-parliament"
+          ],
+          "note": "Повторные атрибуции, архивные и интерьерные работы; дополнительная детализация в предыдущих итерациях."
+        },
+        {
+          "label": "Храмы Св. Саввы, Георгия, Гавриила, Введения",
+          "pdf_pages": [
+            57
+          ],
+          "printed_pages": [
+            56
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-small-saint-sava-church",
+            "belgrade-banovo-brdo-st-george",
+            "belgrade-archangel-gabriel-church",
+            "belgrade-vavedenje-monastery"
+          ],
+          "note": "Существующие карточки; не устранять неопределенность соавторства."
+        },
+        {
+          "label": "Храмы Невского, Ружица, Жарково",
+          "pdf_pages": [
+            57
+          ],
+          "printed_pages": [
+            56
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-alexander-nevsky-church",
+            "belgrade-ruzica-church",
+            "belgrade-zarkovo-ascension-church"
+          ],
+          "note": "Повторные упоминания."
+        },
+        {
+          "label": "Модерна гаража, Главпочтамт, Военно-географический институт",
+          "pdf_pages": [
+            58
+          ],
+          "printed_pages": [
+            57
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-modern-garage",
+            "belgrade-main-post-office",
+            "belgrade-military-museum"
+          ],
+          "note": "Гараж 1929, Андросов, Васильев. Даты 1924–1926 для ВГИ расходятся с официальной хронологией 1924–1928, оставлена прежняя статья."
+        },
+        {
+          "label": "Опленац",
+          "pdf_pages": [
+            62
+          ],
+          "printed_pages": [
+            61
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "topola-oplenac-church"
+          ],
+          "note": "Русская группа копировала фрески и участвовала в декоративной программе; не считать всех перечисленных художников авторами каждой мозаики."
+        },
+        {
+          "label": "Русский дом, отмененная выставка 1944",
+          "pdf_pages": [
+            61
+          ],
+          "printed_pages": [
+            60
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-russian-house"
+          ],
+          "note": "Связь с полотнами Колесникова; отдельная карточка больницы."
+        },
+        {
+          "label": "Копии средневековых фресок и дворцовые интерьеры",
+          "pdf_pages": [
+            62
+          ],
+          "printed_pages": [
+            61
+          ],
+          "action": "matched_existing",
+          "place_ids": [
+            "belgrade-royal-palace",
+            "belgrade-royal-chapel"
+          ],
+          "note": "Компоненты: около 300 копий из около 60 храмов 1922–1927; точные храмы и нынешнее хранение копий не перечислены."
+        },
+        {
+          "label": "Главная военная больница — Федор Вербицкий",
+          "pdf_pages": [
+            53
+          ],
+          "printed_pages": [
+            52
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Личный врач Александра I 1929–1934, интернист. Установить конкретное отделение и исторический корпус."
+        },
+        {
+          "label": "Государственная прозектура — Рамзин",
+          "pdf_pages": [
+            53
+          ],
+          "printed_pages": [
+            52
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Назначение в феврале 1921; адрес и корпус не установлены."
+        },
+        {
+          "label": "Санитарная служба Белграда — Рамзин",
+          "pdf_pages": [
+            53
+          ],
+          "printed_pages": [
+            52
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Руководитель общественной гигиены 1930, директор санслужбы при оккупации; найти помещения."
+        },
+        {
+          "label": "Исторический корпус Центрального гигиенического института",
+          "pdf_pages": [
+            53
+          ],
+          "printed_pages": [
+            52
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Современный институт внесен, но конкретный корпус/лаборатория 1926–1928 не доказаны."
+        },
+        {
+          "label": "Архитектурное отделение Министерства строительства",
+          "pdf_pages": [
+            54,
+            55
+          ],
+          "printed_pages": [
+            53,
+            54
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Сведения о штатах и договорах, Краснов/Андросов/Лукомский/Сташевский/Верховской; установить исторические помещения."
+        },
+        {
+          "label": "Архитектурный отдел Технического факультета",
+          "pdf_pages": [
+            55
+          ],
+          "printed_pages": [
+            54
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Анагности с 1931, Самойлов с 1932. Проверить корпус Bulevar kralja Aleksandra 73 и даты работы."
+        },
+        {
+          "label": "Архив строительных дел русских архитекторов",
+          "pdf_pages": [
+            55
+          ],
+          "printed_pages": [
+            54
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Латинчич и Ракочевич: Сташевский 1044, Билинский 295, Георгий Сташевский 129, Фесенков 105, Папков 103 дел; не равнять дела и реализованные объекты. Нужен отдельный систематический разбор."
+        },
+        {
+          "label": "Бюро генерального плана и кадастровый отдел",
+          "pdf_pages": [
+            55,
+            56
+          ],
+          "printed_pages": [
+            54,
+            55
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Ковалевский с 1920, руководитель бюро с 1922; адрес учреждения не установлен."
+        },
+        {
+          "label": "Проекты Ковалевского: прогулочная зона Калемегдана, Савский порт, пространство Скупщины",
+          "pdf_pages": [
+            56
+          ],
+          "printed_pages": [
+            55
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Планы 1928, 1933, 1937; выяснить, что реализовано и какая геометрия."
+        },
+        {
+          "label": "Проекты Ковалевского: Прокоп, юго-восточный Белград, Земун и Бежания",
+          "pdf_pages": [
+            56
+          ],
+          "printed_pages": [
+            55
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Планы 1930–1943; не создавать точки для нереализованного стадиона/общих планов."
+        },
+        {
+          "label": "Индивидуальные виллы Чиновничьей колонии",
+          "pdf_pages": [
+            56
+          ],
+          "printed_pages": [
+            55
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Установить адреса и архивные номера отдельных домов; >230 проектов не равняется >230 сохранившихся вилл."
+        },
+        {
+          "label": "Дворец Государственного совета / Министерство финансов",
+          "pdf_pages": [
+            56
+          ],
+          "printed_pages": [
+            55
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Сверить ID и отдельный объект; не смешивать с дворцом правительства."
+        },
+        {
+          "label": "Проекты Св. Марка и Св. Саввы на Врачаре",
+          "pdf_pages": [
+            57,
+            58
+          ],
+          "printed_pages": [
+            56,
+            57
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Конкурсные проекты Дероко/Самойлова, Рика, Папкова с Злоковичем, Андросова; не приписывать осуществленные здания."
+        },
+        {
+          "label": "Часовня Св. Петки — проект Леонида Макшеева",
+          "pdf_pages": [
+            57
+          ],
+          "printed_pages": [
+            56
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Архивный проект не равнозначен осуществленной часовне Коруновича."
+        },
+        {
+          "label": "Евангелическая церковь / БИТЕФ",
+          "pdf_pages": [
+            58
+          ],
+          "printed_pages": [
+            57
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "ИАБ ОГБ ТД 7–13–40; Георгий Сташевский, переработка Отто Бартнинга. Проверить реализацию и отдельную существующую запись до INSERT."
+        },
+        {
+          "label": "Римско-католическая церковь на Крунской",
+          "pdf_pages": [
+            58
+          ],
+          "printed_pages": [
+            57
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "ИАБ ОГБ ТД 7–21–24, проект; автор, идентичность и осуществление требуют проверки."
+        },
+        {
+          "label": "Костница защитников Белграда 1914–1915",
+          "pdf_pages": [
+            58
+          ],
+          "printed_pages": [
+            57
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Верховской, проверить конкретный ID существующей карточки, не путать с Русской славой."
+        },
+        {
+          "label": "Неосуществленный дворец Влады Теокаровича",
+          "pdf_pages": [
+            59
+          ],
+          "printed_pages": [
+            58
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Проект Самойлова 1940 на месте будущей Београджанки, не атрибутировать современную башню."
+        },
+        {
+          "label": "Выставка русских архитекторов 1922",
+          "pdf_pages": [
+            59
+          ],
+          "printed_pages": [
+            58
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Каталог называет 'новое здание университета (ныне Капетан-Мишино здание)'; потенциальное расхождение с новым корпусом Studentski trg 3, сверить первичный источник А. Кадиевича и адрес; не добавлять наугад."
+        },
+        {
+          "label": "Выставки 1924 и 1928",
+          "pdf_pages": [
+            59
+          ],
+          "printed_pages": [
+            58
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Площадки не названы, выяснить, не смешивать с выставкой 1930."
+        },
+        {
+          "label": "Ядранско-подунавский банк — Колесников",
+          "pdf_pages": [
+            60
+          ],
+          "printed_pages": [
+            59
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Определить историческое помещение банка и судьбу росписей."
+        },
+        {
+          "label": "Народный музей Кралево — полотно На Каймакчалане",
+          "pdf_pages": [
+            60
+          ],
+          "printed_pages": [
+            59
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Каталог указывает хранение, найти музейную инвентарную запись и подтвердить ID/адрес."
+        },
+        {
+          "label": "Работы Колесникова в частных коллекциях и музеях",
+          "pdf_pages": [
+            60,
+            61
+          ],
+          "printed_pages": [
+            59,
+            60
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Проверить конкретные собрания; не добавлять частные адреса без доказательств."
+        },
+        {
+          "label": "Межвоенный Военный музей — здания 1 и 2",
+          "pdf_pages": [
+            61
+          ],
+          "printed_pages": [
+            60
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Гулевич, Садиков, Алексей Васильев, дары Краснова, Смирнова, Жедринского. Не переносить довоенную экспозицию автоматически в корпус бывшего ВГИ, переезд музея 1955."
+        },
+        {
+          "label": "Копии фресок средневековых храмов 1922–1927",
+          "pdf_pages": [
+            62
+          ],
+          "printed_pages": [
+            61
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Список около 60 храмов отсутствует; искать каталоги и экспедиционную документацию."
+        },
+        {
+          "label": "Малая церковь Св. Саввы — росписи Дикого и Образкова 1938",
+          "pdf_pages": [
+            62
+          ],
+          "printed_pages": [
+            61
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Уточнить точную идентичность храма, не относить к большому храму без независимого подтверждения."
+        },
+        {
+          "label": "Балетная школа Елены Поляковой",
+          "pdf_pages": [
+            65
+          ],
+          "printed_pages": [
+            64
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Проверить адрес и годы."
+        },
+        {
+          "label": "Касина — балет Сobarеva metla 1923",
+          "pdf_pages": [
+            64
+          ],
+          "printed_pages": [
+            63
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Проверить историческую площадку и существующие записи о гостинице Касина; постановка Исаченко и Поляковой."
+        },
+        {
+          "label": "Издательские предприятия Народна просвета и Русь",
+          "pdf_pages": [
+            67
+          ],
+          "printed_pages": [
+            66
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Анатолий Прицкер и Александр Ивкович; издательские/типографские адреса, Мика Миш, Стрип, Панорама."
+        },
+        {
+          "label": "Редакции Политики и Политикин забавник",
+          "pdf_pages": [
+            67
+          ],
+          "printed_pages": [
+            66
+          ],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Лобачев и русские художники комикса; установить довоенные помещения и не считать нынешнее здание прежним."
+        },
+        {
+          "label": "Фото-разворот главы о войне",
+          "pdf_pages": [
+            69,
+            70
+          ],
+          "printed_pages": [],
+          "action": "pending_identity",
+          "place_ids": [],
+          "note": "Фотография строя на фоне храма; место, дата и архивная подпись не установлены, не приписывать по визуальному сходству."
+        },
+        {
+          "label": "Межвоенная архитектурная статистика, искусство и заключение",
+          "pdf_pages": [
+            54,
+            55,
+            59,
+            64,
+            65,
+            67,
+            68
+          ],
+          "printed_pages": [
+            53,
+            54,
+            58,
+            63,
+            64,
+            66,
+            67
+          ],
+          "action": "excluded_context",
+          "place_ids": [],
+          "note": "Общие данные о профессиях и творчестве, не самостоятельные места."
+        },
+        {
+          "label": "Пустая страница после разделителя",
+          "pdf_pages": [
+            71
+          ],
+          "printed_pages": [],
+          "action": "excluded_context",
+          "place_ids": [],
+          "note": "Визуально пустая."
+        },
+        {
+          "label": "Первые страницы военного раздела — переписи 1929 и 1941",
+          "pdf_pages": [
+            72
+          ],
+          "printed_pages": [],
+          "action": "excluded_context",
+          "place_ids": [],
+          "note": "Статистика населения, архивные шифры; продолжение на PDF73. Нет самостоятельного физического объекта."
         }
       ],
-      "next": "PDF 53 (printed 52), medical sciences continued; prior pending tasks remain.",
+      "next": "PDF 73, continuation of wartime chapter; open leads remain.",
       "page_numbering": "PDF 8 onward = printed page minus offset: printed = PDF - 1; front matter PDF 1–7 unnumbered.",
       "bibliography": "Алексеј Тимофејев, Милана Живановић, Слободан Мандић. Руска емиграција у Београду од 1920-их до 1950-их. Историјски архив Београда, 2021, ISBN 978-86-80481-54-8.",
       "counts": {
-        "updated": 27,
-        "inserted": 9,
-        "pending_identity": 57,
-        "matched_existing": 7,
+        "updated": 43,
+        "inserted": 13,
+        "pending_identity": 88,
+        "matched_existing": 14,
         "excluded_outside_scope": 2,
-        "excluded_context": 3,
+        "excluded_context": 6,
         "deferred_navigation": 1,
         "linked_component": 1
       },
@@ -2098,6 +2946,228 @@
             44
           ],
           "note": "Групповая театральная фотография, подпись отсутствует; сопоставить в каталожном разделе."
+        },
+        {
+          "label": "Главная военная больница — Федор Вербицкий",
+          "pdf_pages": [
+            53
+          ],
+          "note": "Личный врач Александра I 1929–1934, интернист. Установить конкретное отделение и исторический корпус."
+        },
+        {
+          "label": "Государственная прозектура — Рамзин",
+          "pdf_pages": [
+            53
+          ],
+          "note": "Назначение в феврале 1921; адрес и корпус не установлены."
+        },
+        {
+          "label": "Санитарная служба Белграда — Рамзин",
+          "pdf_pages": [
+            53
+          ],
+          "note": "Руководитель общественной гигиены 1930, директор санслужбы при оккупации; найти помещения."
+        },
+        {
+          "label": "Исторический корпус Центрального гигиенического института",
+          "pdf_pages": [
+            53
+          ],
+          "note": "Современный институт внесен, но конкретный корпус/лаборатория 1926–1928 не доказаны."
+        },
+        {
+          "label": "Архитектурное отделение Министерства строительства",
+          "pdf_pages": [
+            54,
+            55
+          ],
+          "note": "Сведения о штатах и договорах, Краснов/Андросов/Лукомский/Сташевский/Верховской; установить исторические помещения."
+        },
+        {
+          "label": "Архитектурный отдел Технического факультета",
+          "pdf_pages": [
+            55
+          ],
+          "note": "Анагности с 1931, Самойлов с 1932. Проверить корпус Bulevar kralja Aleksandra 73 и даты работы."
+        },
+        {
+          "label": "Архив строительных дел русских архитекторов",
+          "pdf_pages": [
+            55
+          ],
+          "note": "Латинчич и Ракочевич: Сташевский 1044, Билинский 295, Георгий Сташевский 129, Фесенков 105, Папков 103 дел; не равнять дела и реализованные объекты. Нужен отдельный систематический разбор."
+        },
+        {
+          "label": "Бюро генерального плана и кадастровый отдел",
+          "pdf_pages": [
+            55,
+            56
+          ],
+          "note": "Ковалевский с 1920, руководитель бюро с 1922; адрес учреждения не установлен."
+        },
+        {
+          "label": "Проекты Ковалевского: прогулочная зона Калемегдана, Савский порт, пространство Скупщины",
+          "pdf_pages": [
+            56
+          ],
+          "note": "Планы 1928, 1933, 1937; выяснить, что реализовано и какая геометрия."
+        },
+        {
+          "label": "Проекты Ковалевского: Прокоп, юго-восточный Белград, Земун и Бежания",
+          "pdf_pages": [
+            56
+          ],
+          "note": "Планы 1930–1943; не создавать точки для нереализованного стадиона/общих планов."
+        },
+        {
+          "label": "Индивидуальные виллы Чиновничьей колонии",
+          "pdf_pages": [
+            56
+          ],
+          "note": "Установить адреса и архивные номера отдельных домов; >230 проектов не равняется >230 сохранившихся вилл."
+        },
+        {
+          "label": "Дворец Государственного совета / Министерство финансов",
+          "pdf_pages": [
+            56
+          ],
+          "note": "Сверить ID и отдельный объект; не смешивать с дворцом правительства."
+        },
+        {
+          "label": "Проекты Св. Марка и Св. Саввы на Врачаре",
+          "pdf_pages": [
+            57,
+            58
+          ],
+          "note": "Конкурсные проекты Дероко/Самойлова, Рика, Папкова с Злоковичем, Андросова; не приписывать осуществленные здания."
+        },
+        {
+          "label": "Часовня Св. Петки — проект Леонида Макшеева",
+          "pdf_pages": [
+            57
+          ],
+          "note": "Архивный проект не равнозначен осуществленной часовне Коруновича."
+        },
+        {
+          "label": "Евангелическая церковь / БИТЕФ",
+          "pdf_pages": [
+            58
+          ],
+          "note": "ИАБ ОГБ ТД 7–13–40; Георгий Сташевский, переработка Отто Бартнинга. Проверить реализацию и отдельную существующую запись до INSERT."
+        },
+        {
+          "label": "Римско-католическая церковь на Крунской",
+          "pdf_pages": [
+            58
+          ],
+          "note": "ИАБ ОГБ ТД 7–21–24, проект; автор, идентичность и осуществление требуют проверки."
+        },
+        {
+          "label": "Костница защитников Белграда 1914–1915",
+          "pdf_pages": [
+            58
+          ],
+          "note": "Верховской, проверить конкретный ID существующей карточки, не путать с Русской славой."
+        },
+        {
+          "label": "Неосуществленный дворец Влады Теокаровича",
+          "pdf_pages": [
+            59
+          ],
+          "note": "Проект Самойлова 1940 на месте будущей Београджанки, не атрибутировать современную башню."
+        },
+        {
+          "label": "Выставка русских архитекторов 1922",
+          "pdf_pages": [
+            59
+          ],
+          "note": "Каталог называет 'новое здание университета (ныне Капетан-Мишино здание)'; потенциальное расхождение с новым корпусом Studentski trg 3, сверить первичный источник А. Кадиевича и адрес; не добавлять наугад."
+        },
+        {
+          "label": "Выставки 1924 и 1928",
+          "pdf_pages": [
+            59
+          ],
+          "note": "Площадки не названы, выяснить, не смешивать с выставкой 1930."
+        },
+        {
+          "label": "Ядранско-подунавский банк — Колесников",
+          "pdf_pages": [
+            60
+          ],
+          "note": "Определить историческое помещение банка и судьбу росписей."
+        },
+        {
+          "label": "Народный музей Кралево — полотно На Каймакчалане",
+          "pdf_pages": [
+            60
+          ],
+          "note": "Каталог указывает хранение, найти музейную инвентарную запись и подтвердить ID/адрес."
+        },
+        {
+          "label": "Работы Колесникова в частных коллекциях и музеях",
+          "pdf_pages": [
+            60,
+            61
+          ],
+          "note": "Проверить конкретные собрания; не добавлять частные адреса без доказательств."
+        },
+        {
+          "label": "Межвоенный Военный музей — здания 1 и 2",
+          "pdf_pages": [
+            61
+          ],
+          "note": "Гулевич, Садиков, Алексей Васильев, дары Краснова, Смирнова, Жедринского. Не переносить довоенную экспозицию автоматически в корпус бывшего ВГИ, переезд музея 1955."
+        },
+        {
+          "label": "Копии фресок средневековых храмов 1922–1927",
+          "pdf_pages": [
+            62
+          ],
+          "note": "Список около 60 храмов отсутствует; искать каталоги и экспедиционную документацию."
+        },
+        {
+          "label": "Малая церковь Св. Саввы — росписи Дикого и Образкова 1938",
+          "pdf_pages": [
+            62
+          ],
+          "note": "Уточнить точную идентичность храма, не относить к большому храму без независимого подтверждения."
+        },
+        {
+          "label": "Балетная школа Елены Поляковой",
+          "pdf_pages": [
+            65
+          ],
+          "note": "Проверить адрес и годы."
+        },
+        {
+          "label": "Касина — балет Сobarеva metla 1923",
+          "pdf_pages": [
+            64
+          ],
+          "note": "Проверить историческую площадку и существующие записи о гостинице Касина; постановка Исаченко и Поляковой."
+        },
+        {
+          "label": "Издательские предприятия Народна просвета и Русь",
+          "pdf_pages": [
+            67
+          ],
+          "note": "Анатолий Прицкер и Александр Ивкович; издательские/типографские адреса, Мика Миш, Стрип, Панорама."
+        },
+        {
+          "label": "Редакции Политики и Политикин забавник",
+          "pdf_pages": [
+            67
+          ],
+          "note": "Лобачев и русские художники комикса; установить довоенные помещения и не считать нынешнее здание прежним."
+        },
+        {
+          "label": "Фото-разворот главы о войне",
+          "pdf_pages": [
+            69,
+            70
+          ],
+          "note": "Фотография строя на фоне храма; место, дата и архивная подпись не установлены, не приписывать по визуальному сходству."
         }
       ],
       "external_verification": "S03 local original and page renders inspected; independent Solonsky PDF full extracted text, screenshot failed; historical modern numbering resolved 133→57 and 139→63; no coordinate decisions."
@@ -6570,34 +7640,34 @@
   },
   "metrics": {
     "pdf_total": 1613,
-    "pdf_read_this_iteration": 22,
-    "pdf_fully_processed": 24,
-    "inserted": 21,
-    "updated": 87,
+    "pdf_read_this_iteration": 20,
+    "pdf_fully_processed": 26,
+    "inserted": 25,
+    "updated": 103,
     "counts": {
-      "updated": 87,
-      "inserted": 21,
-      "pending_identity": 139,
-      "matched_existing": 36,
+      "updated": 103,
+      "inserted": 25,
+      "pending_identity": 170,
+      "matched_existing": 43,
       "excluded_outside_scope": 5,
-      "excluded_context": 10,
+      "excluded_context": 13,
       "deferred_navigation": 3,
       "linked_component": 39,
       "excluded_nonidentifiable": 1
     },
     "before": {
-      "total": 908,
-      "coordinates": 489,
-      "missing": 419,
+      "total": 921,
+      "coordinates": 494,
+      "missing": 427,
       "public": 0
     },
     "after": {
-      "total": 917,
-      "coordinates": 494,
-      "missing": 423,
+      "total": 934,
+      "coordinates": 504,
+      "missing": 430,
       "public": 0
     },
-    "pdf_read_cumulative": 166,
+    "pdf_read_cumulative": 186,
     "spot_checked_pdf_pages": 1
   },
   "limitations": [
@@ -6909,6 +7979,64 @@
       "concurrent_changes": "5 other inserts, 5 net coordinate additions",
       "checks": "Independent SELECT 17/17 research/nonpublic, no duplicate URLs, unused/unsourced or missing footnotes. All four new rows missing/null.",
       "limitations": "Historical numbers not reconciled for Brankova 15, Deligradska 37, Krunska 77 and dormitories. External PDF screenshots unavailable. Opening of congress located, other sessions pending. No own coordinate/queue/schema changes. One image-only divider PDF44 unidentified. Same building Knez Mihailova 36, two distinct institutes on different floors."
+    },
+    {
+      "iteration": 7,
+      "date": "2026-12-16",
+      "source": "S03",
+      "read_pdf": [
+        53,
+        72
+      ],
+      "new_mentions": 61,
+      "counts": {
+        "updated": 16,
+        "inserted": 4,
+        "matched_existing": 7,
+        "pending_identity": 31,
+        "excluded_context": 3
+      },
+      "inserted": 4,
+      "updated": 16,
+      "inserted_ids": [
+        "belgrade-batut-public-health-institute-ramzin",
+        "belgrade-hotel-palace-kolesnikov",
+        "belgrade-export-bank-kolesnikov",
+        "belgrade-zvezdara-city-hospital-kolesnikov"
+      ],
+      "updated_ids": [
+        "belgrade-sanu-palace",
+        "belgrade-artisans-home",
+        "belgrade-cinovnicka-kolonija",
+        "belgrade-royal-palace",
+        "belgrade-royal-chapel",
+        "belgrade-patriarchate",
+        "belgrade-terazije-theatre",
+        "belgrade-third-gymnasium-russian-school",
+        "belgrade-cvijeta-zuzoric-russian-art-pavilion",
+        "belgrade-national-theatre",
+        "belgrade-yugoslav-drama-theatre",
+        "belgrade-ascension-church",
+        "zemun-theotokos-nativity-church",
+        "belgrade-protection-theotokos-church",
+        "belgrade-hotel-balkan",
+        "belgrade-old-general-staff"
+      ],
+      "before": {
+        "total": 921,
+        "coordinates": 494,
+        "missing": 427,
+        "public": 0
+      },
+      "after": {
+        "total": 934,
+        "coordinates": 504,
+        "missing": 430,
+        "public": 0
+      },
+      "concurrent_changes": "9 other inserts and 10 net coordinate additions; no own coordinate changes.",
+      "checks": "Independent SELECT 20/20 research and nonpublic, all four new missing/null coords. One preexisting duplicate Wikidata URL in patriarchate row merged retaining CC0 and source roles; second readback zero duplicate URLs, missing/unused/unsourced footnotes.",
+      "limitations": "External Export Bank PDF screenshot unavailable, extracted text read. KBC official general history blocked, used accessible clinic history and contact. No exact historical laboratory, picture placement/survival, prewar military museum geometry confirmed. Image spread PDF69–70 not identified. No coordinates, queue, schema or publication changed; main untouched."
     }
   ]
 }
