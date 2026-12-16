@@ -2338,11 +2338,11 @@
             28,
             39
           ],
-          "action": "inserted",
+          "action": "matched_existing",
           "place_ids": [
             "belgrade-first-russian-orthodox-worship-site"
           ],
-          "note": "Близ современного храма; первая служба 7.09.1920; нет адреса. S03 печ.23/PDF24 уточняет первый адрес, последующие временные места; новая запись итерации 5. Точный участок остается открытым."
+          "note": "Близ современного храма; первая служба 7.09.1920; нет адреса. S03 печ.23/PDF24 уточняет первый адрес, последующие временные места; новая запись итерации 5. Точный участок остается открытым. Вставка учтена только в S03, чтобы не удваивать результат."
         },
         {
           "label": "Походная церковь Черняева 1876–1877",
@@ -5136,8 +5136,8 @@
       ],
       "counts": {
         "updated": 60,
-        "inserted": 13,
-        "matched_existing": 28,
+        "inserted": 12,
+        "matched_existing": 29,
         "pending_identity": 83,
         "linked_component": 37,
         "excluded_outside_scope": 3,
@@ -5495,9 +5495,9 @@
     "updated": 74,
     "counts": {
       "updated": 74,
-      "inserted": 18,
+      "inserted": 17,
       "pending_identity": 108,
-      "matched_existing": 30,
+      "matched_existing": 31,
       "excluded_outside_scope": 4,
       "excluded_context": 8,
       "deferred_navigation": 3,
