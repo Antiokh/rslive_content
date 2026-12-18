@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "title": "Русский след в Сербии / Руски траг у Србији",
+  "status": "research-only",
+  "baseline": {
+    "path": "map-data/snapshots/google-mymaps/1GobqFwJp0QiRJcMYpBKIusIVxUI43kE.geojson",
+    "featureCount": 30,
+    "comparison": "По названиям сохранённых отметок, не по всем описаниям. not_explicit не означает доказанного отсутствия объекта в исходной карте."
+  },
+  "coordinatePolicy": "Координаты не копируются из исходной карты. geometryReference — только указатель для проверки. Публикация после сверки физического объекта, координат и условий распространения.",
+  "places": [
+    {
+      "id": "belgrade-krasnov-monument",
+      "names": {
+        "ru": "Памятник Николаю Краснову",
+        "srLatn": "Spomenik Nikolaju Krasnovu",
+        "en": "Monument to Nikolay Krasnov"
+      },
+      "category": "memorial",
+      "locality": "Beograd",
+      "address": "Mali Tašmajdan",
+      "year": 2019,
+      "descriptionRu": "Памятник русскому архитектору открыт в 2019 году в парке Мали-Ташмайдан.",
+      "sources": [
+        {
+          "url": "https://www.beograd.rs/cir/beoinfo-vesti/a62098/Otkriven-spomenik-arhitekti-Nikolaju-Krasnovu-u-parku-Mali-Tasmajdan.html",
+          "kind": "institution",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "not_explicit",
+      "coordinates": null,
+      "geometryReference": "https://www.openstreetmap.org/node/11739172431",
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "belgrade-nicholas-ii-monument",
+      "names": {
+        "ru": "Памятник Николаю II",
+        "srLatn": "Spomenik caru Nikolaju II",
+        "en": "Monument to Emperor Nicholas II"
+      },
+      "category": "memorial",
+      "locality": "Beograd",
+      "address": "Park Aleksandrov, Kralja Milana",
+      "year": 2014,
+      "descriptionRu": "Памятник российскому императору открыт в 2014 году в парке Александрова.",
+      "sources": [
+        {
+          "url": "https://www.beograd.rs/lat/zivot-u-beogradu/beogradska-riznica/a85228/Spomenici-u-Beogradu-za-koje-treba-da-znate.html",
+          "kind": "institution",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "not_explicit",
+      "coordinates": null,
+      "geometryReference": "https://www.openstreetmap.org/node/5053504755",
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "belgrade-parliament",
+      "names": {
+        "ru": "Здание Народной скупщины",
+        "srLatn": "Dom Narodne skupštine",
+        "en": "National Assembly building"
+      },
+      "category": "architecture",
+      "locality": "Beograd",
+      "address": null,
+      "year": null,
+      "descriptionRu": "Русский архитектор Николай Краснов участвовал в завершении проектирования здания. Его вклад необходимо отличать от авторства первоначального проекта.",
+      "sources": [
+        {
+          "url": "https://www.beograd.rs/lat/upoznajte-beograd/a1095/Znamenitosti-Beograda.html",
+          "kind": "institution",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "explicit",
+      "coordinates": null,
+      "geometryReference": null,
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "belgrade-russian-church",
+      "names": {
+        "ru": "Русский храм Святой Троицы",
+        "srLatn": "Ruska crkva Svete Trojice",
+        "en": "Russian Holy Trinity Church"
+      },
+      "category": "religion",
+      "locality": "Beograd",
+      "address": "Tašmajdan, iza crkve Svetog Marka",
+      "year": null,
+      "descriptionRu": "Русская церковь находится в Ташмайданском парке за храмом Святого Марка.",
+      "sources": [
+        {
+          "url": "https://www.beograd.rs/lat/zivot-u-beogradu/beogradska-riznica/a85633/Tasmajdanski-park-nezaobilazno-mesto-za-druzenje-u-centru-Beograda.html",
+          "kind": "institution",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "explicit",
+      "coordinates": null,
+      "geometryReference": null,
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "belgrade-russian-house",
+      "names": {
+        "ru": "Русский дом",
+        "srLatn": "Ruski dom",
+        "en": "Russian House"
+      },
+      "category": "culture",
+      "locality": "Beograd",
+      "address": null,
+      "year": 1933,
+      "descriptionRu": "Учреждение основано в 1933 году по инициативе русских переселенцев при поддержке властей Королевства Югославия.",
+      "sources": [
+        {
+          "url": "https://www.beograd.rs/lat/beoinfo-vesti/a23801/Proslava-75.-godisnjice-Ruskog-doma.html",
+          "kind": "institution",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "explicit",
+      "coordinates": null,
+      "geometryReference": null,
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "belgrade-liberators-cemetery",
+      "names": {
+        "ru": "Кладбище освободителей Белграда",
+        "srLatn": "Groblje oslobodilaca Beograda",
+        "en": "Cemetery of the Liberators of Belgrade"
+      },
+      "category": "burial",
+      "locality": "Beograd",
+      "address": "Ruzveltova / Preradovićeva",
+      "year": 1954,
+      "descriptionRu": "Мемориальный комплекс открыт в 1954 году; здесь похоронены советские и югославские воины, погибшие при освобождении Белграда в 1944 году.",
+      "sources": [
+        {
+          "url": "https://www.beograd.rs/cir/zivot-u-beogradu/beogradska-riznica/a86857/Groblje-oslobodilaca-Beograda-secanje-na-vise-od-2000-boraca.html",
+          "kind": "institution",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "possible",
+      "coordinates": null,
+      "geometryReference": null,
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "bela-crkva-museum",
+      "names": {
+        "ru": "Народный музей Белой Церкви",
+        "srLatn": "Narodni muzej Bela Crkva",
+        "en": "National Museum of Bela Crkva"
+      },
+      "category": "culture",
+      "locality": "Bela Crkva",
+      "address": null,
+      "year": null,
+      "descriptionRu": "Историческое собрание музея включает материалы русской эмиграции, в том числе форменные блузы кадетов и мемориальную доску генерала Врангеля. Наличие предметов в постоянной экспозиции требует отдельной проверки.",
+      "sources": [
+        {
+          "url": "https://muzejbc.org.rs/zbirke_istorija.php",
+          "kind": "institution",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "not_explicit",
+      "coordinates": null,
+      "geometryReference": "https://www.wikidata.org/wiki/Q97194894",
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "bela-crkva-russian-church",
+      "names": {
+        "ru": "Русская церковь Иоанна Богослова",
+        "srLatn": "Ruska crkva Svetog Jovana Bogoslova",
+        "en": "Russian Church of St John the Theologian"
+      },
+      "category": "religion",
+      "locality": "Bela Crkva",
+      "address": null,
+      "year": 1932,
+      "descriptionRu": "По данным местной туристической организации, русская церковь Иоанна Богослова построена в 1932 году.",
+      "sources": [
+        {
+          "url": "https://www.belacrkvato.org/o-beloj-crkvi/parkovi-i-trgovi/?rstr=cyr",
+          "kind": "institution",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "not_explicit",
+      "coordinates": null,
+      "geometryReference": null,
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "bela-crkva-cadet-barracks",
+      "names": {
+        "ru": "Бывшие казармы русского кадетского корпуса",
+        "srLatn": "Nekadašnja kasarna ruskog kadetskog korpusa",
+        "en": "Former Russian cadet corps barracks"
+      },
+      "category": "education",
+      "locality": "Bela Crkva",
+      "address": null,
+      "year": null,
+      "descriptionRu": "В местных казармах с 1922 года продолжали обучение русские кадеты; школа действовала до 1944 года. Точный корпус здания и современное состояние требуют проверки.",
+      "sources": [
+        {
+          "url": "https://rtv.rs/sr_lat/ruski-kadetski-korpusi-u-beloj-crkvi",
+          "kind": "public_broadcaster",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "not_explicit",
+      "coordinates": null,
+      "geometryReference": null,
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "sremski-karlovci-church-museum",
+      "names": {
+        "ru": "Ризница Музея Сербской православной церкви",
+        "srLatn": "Riznica Muzeja Srpske pravoslavne crkve",
+        "en": "Treasury of the Serbian Orthodox Church Museum"
+      },
+      "category": "culture",
+      "locality": "Sremski Karlovci",
+      "address": "Trg Branka Radičevića 8",
+      "year": null,
+      "descriptionRu": "В собрании ризницы в бывшем Патриаршем дворце представлены богослужебные книги из России XVI–XIX веков.",
+      "sources": [
+        {
+          "url": "https://karlovci.rs/?sk_location_code=riznica-pravoslavne-crkve",
+          "kind": "institution",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "not_explicit",
+      "coordinates": null,
+      "geometryReference": null,
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "gornji-adrovac-trinity-church",
+      "names": {
+        "ru": "Мемориальный храм Святой Троицы в Горнем Адровце",
+        "srLatn": "Spomen-hram Svete Trojice u Gornjem Adrovcu",
+        "en": "Holy Trinity memorial church in Gornji Adrovac"
+      },
+      "category": "religion",
+      "locality": "Gornji Adrovac",
+      "address": null,
+      "year": null,
+      "descriptionRu": "Храм возведён на месте гибели русского добровольца Николая Раевского в сербско-турецкой войне 1876 года. Министерство культуры сообщало о работах по его восстановлению.",
+      "sources": [
+        {
+          "url": "https://kultura.gov.rs/vest/sr/19323/selakovic-obnova-crkve-svete-trojice-u-gornjem-adrovcu-do-2026-godine.php",
+          "kind": "institution",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "explicit",
+      "coordinates": null,
+      "geometryReference": "https://www.openstreetmap.org/way/498216193",
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "djunis-raevsky-monument",
+      "names": {
+        "ru": "Памятник Николаю Раевскому в Джунисе",
+        "srLatn": "Spomenik Nikolaju Nikolajeviču Rajevskom u Đunisu",
+        "en": "Monument to Nikolay Rayevsky in Đunis"
+      },
+      "category": "memorial",
+      "locality": "Đunis",
+      "address": null,
+      "year": 2026,
+      "descriptionRu": "Министерство культуры Сербии сообщило об открытии памятника в Джунисе 2 сентября 2026 года в рамках мероприятий к 150-летию битвы при Адровце.",
+      "sources": [
+        {
+          "url": "https://www.kultura.gov.rs/vest/sr/30031/selakovic-na-obelezavanju-150-godina-od-bitke-na-adrovcu-i-otkrivanju-spomenika-grofu-nikolaju-nikolajevicu-rajevskom.php",
+          "kind": "institution",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "not_explicit",
+      "coordinates": null,
+      "geometryReference": null,
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "djunis-saint-roman-monastery",
+      "names": {
+        "ru": "Монастырь Святого Романа — место первоначального погребения Раевского",
+        "srLatn": "Manastir Svetog Romana — mesto prvobitnog groba Rajevskog",
+        "en": "Saint Roman Monastery — original burial site of Rayevsky"
+      },
+      "category": "burial",
+      "locality": "Đunis",
+      "address": null,
+      "year": null,
+      "descriptionRu": "В монастыре проводится поминовение русского добровольца Николая Раевского; местные сообщения указывают на его первоначальное захоронение здесь. Не утверждать, что останки находятся здесь сейчас.",
+      "sources": [
+        {
+          "url": "https://www.aleksinac.net/lat/aleksinac/obelezena-149-godisnjica-boja-na-gornjem-adrovcu-i-pogibije-pukovnika-rajevskog.html",
+          "kind": "local_media",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "not_explicit",
+      "coordinates": null,
+      "geometryReference": null,
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "vitkovac-cossack-memorial",
+      "names": {
+        "ru": "Памятный знак казачьим добровольцам в Витковаце",
+        "srLatn": "Spomen-obeležje kozacima u Vitkovcu",
+        "en": "Cossack volunteers memorial in Vitkovac"
+      },
+      "category": "memorial",
+      "locality": "Vitkovac",
+      "address": null,
+      "year": null,
+      "descriptionRu": "Местное издание сообщает об установке памятного знака казакам, участвовавшим в войне 1876 года. Необходима дополнительная проверка у муниципалитета и точного местоположения.",
+      "sources": [
+        {
+          "url": "https://www.aleksinac.net/lat/drustvo/secanje-na-kozacke-dobrovoljce.html",
+          "kind": "local_media",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "not_explicit",
+      "coordinates": null,
+      "geometryReference": null,
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "sumatovac-cossack-memorial",
+      "names": {
+        "ru": "Памятный знак казачьим добровольцам в Шуматовце",
+        "srLatn": "Spomen-obeležje kozacima na Šumatovcu",
+        "en": "Cossack volunteers memorial at Šumatovac"
+      },
+      "category": "memorial",
+      "locality": "Šumatovac",
+      "address": null,
+      "year": null,
+      "descriptionRu": "Местное издание сообщает об установке памятного знака казакам, участвовавшим в войне 1876 года. Необходима дополнительная проверка у муниципалитета и точного местоположения.",
+      "sources": [
+        {
+          "url": "https://www.aleksinac.net/lat/drustvo/secanje-na-kozacke-dobrovoljce.html",
+          "kind": "local_media",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "not_explicit",
+      "coordinates": null,
+      "geometryReference": null,
+      "reviewStatus": "research",
+      "public": false
+    },
+    {
+      "id": "gornji-adrovac-cossack-memorial",
+      "names": {
+        "ru": "Памятный знак казачьим добровольцам в Горнем Адровце",
+        "srLatn": "Spomen-obeležje kozacima u Gornjem Adrovcu",
+        "en": "Cossack volunteers memorial in Gornji Adrovac"
+      },
+      "category": "memorial",
+      "locality": "Gornji Adrovac",
+      "address": null,
+      "year": null,
+      "descriptionRu": "Местное издание сообщает об отдельном памятном кресте казакам, участвовавшим в войне 1876 года. Не объединять его с мемориальным храмом Раевского без проверки.",
+      "sources": [
+        {
+          "url": "https://www.aleksinac.net/lat/drustvo/secanje-na-kozacke-dobrovoljce.html",
+          "kind": "local_media",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "baselineMatch": "not_explicit",
+      "coordinates": null,
+      "geometryReference": null,
+      "reviewStatus": "research",
+      "public": false
+    }
+  ]
+}
