@@ -2029,18 +2029,6 @@ pages:
       - "the request is about: Written lease, handover record, inventory, meters, utility bills, repairs, landlord visits and deposit return."
       - "information is needed about “Taking possession of and returning a rented apartment”"
     anchors: []
-  - url: "/en/ark-business-alta-map/"
-    title: "Ark Business: map of businesses listed after ALTA banka"
-    locale: "en"
-    description: "An external Ark Business map of businesses listed as affected by the withdrawal of ALTA banka's licence, with source attribution and a note on the organisers' Russian foreign-agent status."
-    keywords: ["Ark Business Serbia map", "Kovcheg Business ALTA banka", "Serbia Russian businesses ALTA", "Ark foreign agent Russia"]
-    tags: ["английский", "Ark Business Serbia map", "Kovcheg Business ALTA banka", "Serbia Russian businesses ALTA", "Ark foreign agent Russia"]
-    aliases: ["Ark Business ALTA map", "Kovcheg Business Serbia map"]
-    link_when:
-      - "an English-speaking reader is looking for the third-party Ark Business map after ALTA banka"
-      - "the request is about: An external Ark Business map of businesses listed as affected by the withdrawal of ALTA banka's licence, with source attribution and a note on the organisers' Russian foreign-agent status."
-      - "information is needed about “Ark Business: map of businesses listed after ALTA banka”"
-    anchors: []
   - url: "/en/beli-karton/"
     title: "Beli karton: registering a foreigner's stay in Serbia"
     locale: "en"
@@ -3915,18 +3903,6 @@ pages:
       - "запрос связан с темой: Картографические сервисы и полезные пользовательские карты по Сербии: PlanPlus, Google Карты, Яндекс Карты и подборки мест."
       - "нужна информация по теме «Карты»"
     anchors: []
-  - url: "/map/ark-business/"
-    title: "«Ковчег Бизнес»: карта предприятий после ALTA banka"
-    description: "Внешняя карта предприятий, которые организаторы проекта «Ковчег Бизнес» относят к пострадавшим после отзыва лицензии у ALTA banka, и порядок добавления на карту."
-    keywords: ["Ковчег Бизнес карта Сербия", "ALTA banka карта бизнесов", "пострадавшие бизнесы Сербия", "Ковчег Бизнес Google Maps"]
-    tags: ["карта", "Ковчег Бизнес карта Сербия", "ALTA banka карта бизнесов", "пострадавшие бизнесы Сербия", "Ковчег Бизнес Google Maps"]
-    aliases: ["Карта Ковчег Бизнес", "Карта пострадавших от ALTA"]
-    link_when:
-      - "нужна оригинальная карта проекта «Ковчег Бизнес» после ALTA banka"
-      - "хочешь подать заявку в подборку пострадавших предприятий"
-      - "запрос связан с темой: Внешняя карта предприятий, которые организаторы проекта «Ковчег Бизнес» относят к пострадавшим после отзыва лицензии у ALTA banka, и порядок добавления на карту."
-      - "нужна информация по теме ««Ковчег Бизнес»: карта предприятий после ALTA banka»"
-    anchors: []
   - url: "/map/blacklist/"
     title: "Черный список квартир"
     description: "Карта квартир в Сербии с негативным опытом аренды по отзывам сообщества Relocate Help Black List."
@@ -4678,18 +4654,6 @@ pages:
     link_when:
       - "упит је о теми: Прелазак са КД 2010 на КД 2025, аутоматско усклађивање АПР-а, бесплатна корекција, рокови и ризик раста паушалне основице."
       - "потребне су информације о теми „КД 2025: замена шифара делатности у 2027. години“"
-    anchors: []
-  - url: "/sr/kovceg-biznis-alta-mapa/"
-    title: "„Ковчег Бизнес“: мапа предузећа после ALTA banka"
-    locale: "sr"
-    description: "Спољна мапа предузећа која иницијатива „Ковчег Бизнес“ наводи као погођена одузимањем дозволе ALTA banka, са изворима и упозорењем о статусу организатора у Русији."
-    keywords: ["Ковчег Бизнес мапа Србија", "ALTA banka предузећа мапа", "руски бизниси ALTA", "Ковчег страни агент Русија"]
-    tags: ["сербский", "Ковчег Бизнес мапа Србија", "ALTA banka предузећа мапа", "руски бизниси ALTA", "Ковчег страни агент Русија"]
-    aliases: ["Мапа Ковчег Бизнес", "Мапа предузећа после ALTA banka"]
-    link_when:
-      - "читаоцу треба српска страница са спољном мапом иницијативе Ковчег Бизнес"
-      - "упит је о теми: Спољна мапа предузећа која иницијатива „Ковчег Бизнес“ наводи као погођена одузимањем дозволе ALTA banka, са изворима и упозорењем о статусу организатора у Русији."
-      - "потребне су информације о теми „„Ковчег Бизнес“: мапа предузећа после ALTA banka“"
     anchors: []
   - url: "/sr/mape/"
     title: "Мапе Србије"
