@@ -2101,14 +2101,14 @@ pages:
       - "information is needed about “Foods familiar to Russians: alternatives and where to buy them in Serbia”"
     anchors: []
   - url: "/en/familiar-foods-belgrade/"
-    title: "Russian and Eastern European groceries in Belgrade"
+    title: "Russian and Eastern European groceries in Belgrade and Novi Sad"
     locale: "en"
-    description: "Map: Russian and Eastern European groceries in Belgrade."
+    description: "Map: Russian and Eastern European groceries in Belgrade and Novi Sad."
     tags: ["английский"]
     aliases: []
     link_when:
-      - "the request is about: Map: Russian and Eastern European groceries in Belgrade."
-      - "information is needed about “Russian and Eastern European groceries in Belgrade”"
+      - "the request is about: Map: Russian and Eastern European groceries in Belgrade and Novi Sad."
+      - "information is needed about “Russian and Eastern European groceries in Belgrade and Novi Sad”"
     anchors: []
   - url: "/en/first-basic-court/"
     title: "First Basic Court in Belgrade"
@@ -3940,16 +3940,16 @@ pages:
       - "нужна информация по теме «Танцевальные залы»"
     anchors: []
   - url: "/map/familiar-foods/"
-    title: "Где искать привычные продукты в Белграде"
-    description: "Карта магазинов Белграда, где искать гречку, селёдку, квас, пельмени, бородинский хлеб, чай и другие привычные продукты."
+    title: "Где искать привычные продукты в Белграде и Нови-Саде"
+    description: "Карта магазинов Белграда и Нови-Сада, где искать гречку, селёдку, квас, пельмени, бородинский хлеб, чай и другие привычные продукты."
     keywords: ["русские продукты Белград", "русский магазин Белград", "гречка Белград", "пельмени Белград", "квас Белград", "бородинский хлеб Белград", "восточноевропейские продукты Белград"]
     tags: ["карта", "русские продукты Белград", "русский магазин Белград", "гречка Белград", "пельмени Белград", "квас Белград", "бородинский хлеб Белград", "восточноевропейские продукты Белград", "еда", "магазины"]
     aliases: []
     link_when:
-      - "ищешь русские или восточноевропейские продукты в Белграде"
+      - "ищешь русские или восточноевропейские продукты в Белграде и Нови-Саде"
       - "нужно найти рядом магазин с гречкой, пельменями, квасом или бородинским хлебом"
-      - "запрос связан с темой: Карта магазинов Белграда, где искать гречку, селёдку, квас, пельмени, бородинский хлеб, чай и другие привычные продукты."
-      - "нужна информация по теме «Где искать привычные продукты в Белграде»"
+      - "запрос связан с темой: Карта магазинов Белграда и Нови-Сада, где искать гречку, селёдку, квас, пельмени, бородинский хлеб, чай и другие привычные продукты."
+      - "нужна информация по теме «Где искать привычные продукты в Белграде и Нови-Саде»"
     anchors: []
   - url: "/map/nosmoke/"
     title: "Некурящие заведения"
@@ -4768,14 +4768,14 @@ pages:
       - "потребне су информације о теми „Професионално признавање (нострификација) стране дипломе“"
     anchors: []
   - url: "/sr/prodavnice-ruskih-proizvoda/"
-    title: "Руске и источноевропске намирнице у Београду"
+    title: "Руске и источноевропске намирнице у Београду и Новом Саду"
     locale: "sr"
-    description: "Мапа: Руске и источноевропске намирнице у Београду."
+    description: "Мапа: Руске и источноевропске намирнице у Београду и Новом Саду."
     tags: ["сербский"]
     aliases: []
     link_when:
-      - "упит је о теми: Мапа: Руске и источноевропске намирнице у Београду."
-      - "потребне су информације о теми „Руске и источноевропске намирнице у Београду“"
+      - "упит је о теми: Мапа: Руске и источноевропске намирнице у Београду и Новом Саду."
+      - "потребне су информације о теми „Руске и источноевропске намирнице у Београду и Новом Саду“"
     anchors: []
   - url: "/sr/provera-stana-pre-najma/"
     title: "Контролна листа за преглед стана пре закупа"
