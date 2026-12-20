@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
   "hours": 24,
-  "generated_at": "2026-12-20T18:48:57.134Z",
-  "commit_count": 1,
+  "generated_at": "2026-12-20T18:56:22.091Z",
+  "commit_count": 2,
   "article_count": 6,
   "articles": [
     {
@@ -18,7 +18,8 @@
       "title": "Привычные продукты в Сербии: чем заменить и где купить",
       "live_url": "https://rslive.ru/lifestyle/familiar-foods/",
       "summaries": [
-        "Расширили встроенную карту привычных продуктов: теперь на ней есть магазины Белграда и Нови-Сада."
+        "Расширили встроенную карту привычных продуктов: теперь на ней есть магазины Белграда и Нови-Сада.",
+        "Добавили варианты майонеза и варёной колбасы для оливье, шпроты, крабовые палочки, красную икру, солёную рыбу и тарталетки: конкретные марки, сербские названия и места покупки."
       ]
     },
     {
@@ -34,7 +35,8 @@
       "title": "Foods familiar to Russians: alternatives and where to buy them in Serbia",
       "live_url": "https://rslive.ru/en/familiar-foods-and-alternatives/",
       "summaries": [
-        "Expanded the embedded grocery map to include stores in Novi Sad as well as Belgrade."
+        "Expanded the embedded grocery map to include stores in Novi Sad as well as Belgrade.",
+        "Added shopping alternatives for Olivier salad, mayonnaise, cooked sausage, smoked sprats, surimi, salmon roe, salted fish and tartlet shells, including Serbian search terms and specific products."
       ]
     },
     {
@@ -50,7 +52,8 @@
       "title": "Намирнице на које су Руси навикли: замене и места куповине у Србији",
       "live_url": "https://rslive.ru/sr/ruske-namirnice-i-zamene/",
       "summaries": [
-        "Проширили смо мапу продавница у водичу: сада обухвата Београд и Нови Сад."
+        "Проширили смо мапу продавница у водичу: сада обухвата Београд и Нови Сад.",
+        "Додали смо конкретне производе и називе за претрагу мајонеза, куване кобасице, димљених папалина, суримија, икре лососа, усољене рибе и јестивих корпица."
       ]
     }
   ]
