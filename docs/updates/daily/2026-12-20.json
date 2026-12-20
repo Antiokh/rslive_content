@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-20",
+  "hours": 24,
+  "generated_at": "2026-12-20T18:48:57.134Z",
+  "commit_count": 1,
+  "article_count": 6,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/map/familiar-foods/index.mdx",
+      "title": "Где искать привычные продукты в Белграде и Нови-Саде",
+      "live_url": "https://rslive.ru/map/familiar-foods/",
+      "summaries": [
+        "Добавили шесть магазинов: один в Белграде и пять в Нови-Саде. На карте теперь 37 точек с описаниями ассортимента на русском, английском и сербском."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/familiar-foods/index.mdx",
+      "title": "Привычные продукты в Сербии: чем заменить и где купить",
+      "live_url": "https://rslive.ru/lifestyle/familiar-foods/",
+      "summaries": [
+        "Расширили встроенную карту привычных продуктов: теперь на ней есть магазины Белграда и Нови-Сада."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/familiar-foods-belgrade/index.mdx",
+      "title": "Russian and Eastern European groceries in Belgrade and Novi Sad",
+      "live_url": "https://rslive.ru/en/familiar-foods-belgrade/",
+      "summaries": [
+        "Added six stores, one in Belgrade and five in Novi Sad, bringing the map to 37 locations with clear descriptions of the products sold."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/familiar-foods-and-alternatives/index.mdx",
+      "title": "Foods familiar to Russians: alternatives and where to buy them in Serbia",
+      "live_url": "https://rslive.ru/en/familiar-foods-and-alternatives/",
+      "summaries": [
+        "Expanded the embedded grocery map to include stores in Novi Sad as well as Belgrade."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/prodavnice-ruskih-proizvoda/index.mdx",
+      "title": "Руске и источноевропске намирнице у Београду и Новом Саду",
+      "live_url": "https://rslive.ru/sr/prodavnice-ruskih-proizvoda/",
+      "summaries": [
+        "Додали смо шест продавница, једну у Београду и пет у Новом Саду. На мапи је сада 37 локација са описима асортимана на руском, енглеском и српском."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/ruske-namirnice-i-zamene/index.mdx",
+      "title": "Намирнице на које су Руси навикли: замене и места куповине у Србији",
+      "live_url": "https://rslive.ru/sr/ruske-namirnice-i-zamene/",
+      "summaries": [
+        "Проширили смо мапу продавница у водичу: сада обухвата Београд и Нови Сад."
+      ]
+    }
+  ]
+}
