@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-23",
+  "hours": 24,
+  "generated_at": "2026-12-23T18:22:00.000Z",
+  "commit_count": 1,
+  "article_count": 1,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/drive/parking/index.mdx",
+      "title": "Парковка в Сербии",
+      "live_url": "https://rslive.ru/drive/parking/",
+      "summaries": [
+        "Добавили ссылку на интерактивную карту Белграда, которая помогает владельцам льготной парковочной карты (PPK) найти улицы и совместимые подзоны для парковки без дополнительной почасовой оплаты."
+      ]
+    }
+  ]
+}
