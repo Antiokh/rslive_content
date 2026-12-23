@@ -2,8 +2,8 @@
   "date": "2026-12-23",
   "hours": 24,
   "generated_at": "2026-12-23T18:22:00.000Z",
-  "commit_count": 1,
-  "article_count": 1,
+  "commit_count": 2,
+  "article_count": 3,
   "articles": [
     {
       "repo_path": "src/content/docs/drive/parking/index.mdx",
@@ -11,6 +11,22 @@
       "live_url": "https://rslive.ru/drive/parking/",
       "summaries": [
         "Добавили ссылку на интерактивную карту Белграда, которая помогает владельцам льготной парковочной карты (PPK) найти улицы и совместимые подзоны для парковки без дополнительной почасовой оплаты."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/srpski/index.mdx",
+      "title": "Изучение сербского языка",
+      "live_url": "https://rslive.ru/adaptation/srpski/",
+      "summaries": [
+        "Добавили Srpske reči — приложение для изучения сербской лексики по уровням A1–B2 с переводом на русский и упражнениями на падежи и фразы."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/srpski/self-study/index.mdx",
+      "title": "Самостоятельное изучение сербского по уровням A1–C2",
+      "live_url": "https://rslive.ru/adaptation/srpski/self-study/",
+      "summaries": [
+        "Добавили ресурс для самостоятельного пополнения словарного запаса по уровням A1–B2."
       ]
     }
   ]
