@@ -2,8 +2,8 @@
   "date": "2026-12-25",
   "hours": 24,
   "generated_at": "2026-12-25T16:26:24.543Z",
-  "commit_count": 2,
-  "article_count": 6,
+  "commit_count": 3,
+  "article_count": 8,
   "articles": [
     {
       "repo_path": "src/content/docs/arrival/boravak/index.mdx",
@@ -51,6 +51,22 @@
       "live_url": "https://rslive.ru/integration/driver_license/professional/",
       "summaries": [
         "Добавили инструкцию по оформлению CPC и квалификационной карты для категорий C, CE и D, включая документы иностранца, переходные правила экзамена до конца 2027 года, тарифы, сроки и периодическое обучение."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/blog/kogda_serbija_budet_v_es/index.mdx",
+      "title": "Когда Сербия будет в ЕС?",
+      "live_url": "https://rslive.ru/blog/kogda_serbija_budet_v_es/",
+      "summaries": [
+        "Добавили сведения о практической евроинтеграции через EU INTEGRA, первые гранты и карту проектов ЕС."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/municipal-development/index.mdx",
+      "title": "Планы развития городов и общин Сербии",
+      "live_url": "https://rslive.ru/gov/municipal-development/",
+      "summaries": [
+        "Добавили инструкцию по проверке муниципальных проектов через планы развития, бюджеты, публичные закупки и CEOP, а также перечень первых проектов EU INTEGRA."
       ]
     }
   ]
