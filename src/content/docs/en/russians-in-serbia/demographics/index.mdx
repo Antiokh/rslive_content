@@ -101,34 +101,20 @@ The SORS data allow direct comparison of male and female migration flows.[^5][^6
 
 ## Residence statistics by year
 
-<DataChart
+<SupabaseChart
+  table="data_rus_demography"
+  select="year,rvp_total,pmzh_total"
+  order="year"
   type="bar"
-  x="Year"
+  x="year"
   title="Russian citizens: temporary and permanent residence"
   locale="en-US"
+  sourceLabel="Annual migration profiles of the Republic of Serbia"
   tableOpen={false}
   series={[
-    { key: 'Temporary residence', format: 'integer' },
-    { key: 'Permanent residence', format: 'integer' },
+    { key: 'rvp_total', label: 'Temporary residence', format: 'integer' },
+    { key: 'pmzh_total', label: 'Permanent residence', format: 'integer' },
   ]}
-  data={`
-    ["Year" "Temporary residence" "Permanent residence"]
-    {{2011}{1398}{834}}
-    {{2012}{1743}{806}}
-    {{2013}{2005}{803}}
-    {{2014}{2429}{562}}
-    {{2015}{3430}{554}}
-    {{2016}{2677}{620}}
-    {{2017}{2795}{684}}
-    {{2018}{2976}{785}}
-    {{2019}{4125}{943}}
-    {{2020}{3887}{824}}
-    {{2021}{3538}{1264}}
-    {{2022}{22351}{1355}}
-    {{2023}{41644}{1749}}
-    {{2024}{51203}{2700}}
-    {{2025}{54917}{7032}}
-  `}
 />
 
 The sharp break after 2021 reflects the post-2022 migration wave. In 2025 the stock of temporary residents continued to grow, but much more slowly than in 2022–2024, while the number of permanent residents increased sharply. The timing is consistent with part of the post-2022 population reaching the three-year residence threshold introduced by the amended Foreigners Act, but this is an interpretation of the timing rather than a published individual-level causal analysis.[^1]
@@ -143,82 +129,78 @@ The report states that the displayed 2025 residence data were generated on **25 
 
 ## Acquisition of Serbian citizenship
 
-The annual migration profiles published a separate number of people admitted to Serbian citizenship whose previous citizenship was that of the Russian Federation through 2024:
+The main series counts people admitted to Serbian citizenship whose previous citizenship was Russian. It uses annual migration profiles for 2011–2021 and the direct Ministry of the Interior (MUP) response for 2022–2025. Where both sources exist, priority is given to the direct response from the responsible department, which includes more detailed breakdowns. These are not passport issuance counts.[^1][^2][^4]
 
-<DataChart
+<SupabaseChart
+  table="data_russian_citizenship_preferred"
+  select="year,preferred_profile_people,mup_people"
+  order="year"
   type="bar"
-  x="Year"
-  title="Admission to Serbian citizenship: migration profiles (2011–2024)"
+  x="year"
+  title="Admission to Serbian citizenship: people with previous Russian citizenship"
   locale="en-US"
+  sourceLabel="Serbian Ministry of the Interior (reply No. 204-2482/26-R, 19 October 2026); annual migration profiles"
   tableOpen={false}
-  series={[{ key: 'Citizenship', format: 'integer' }]}
-  data={`
-    ["Year" "Citizenship"]
-    {{2011}{47}}
-    {{2012}{166}}
-    {{2013}{52}}
-    {{2014}{89}}
-    {{2015}{99}}
-    {{2016}{67}}
-    {{2017}{82}}
-    {{2018}{145}}
-    {{2019}{135}}
-    {{2020}{174}}
-    {{2021}{197}}
-    {{2022}{275}}
-    {{2023}{532}}
-    {{2024}{191}}
-  `}
+  series={[
+    { key: 'preferred_profile_people', label: 'Migration profiles (when MUP data unavailable)', format: 'integer' },
+    { key: 'mup_people', label: 'Ministry of the Interior (MUP)', format: 'integer' },
+  ]}
 />
 
-The 2025 Migration Profile does **not** publish Russia as a separate row in the citizenship table; Russia is included in “Other”. The chart based on the migration profiles therefore ends in 2024. Separate official figures for 2022–2025 from the Ministry of the Interior are presented below.[^1][^2][^4]
+The 2025 Migration Profile groups Russia under “Other” in the citizenship table. The figure for that year comes from the MUP response.[^1][^4]
 
 ### Official Ministry of the Interior data (2022–2025)
 
 In its response to a request for access to information of public importance, Serbia's Ministry of the Interior (MUP) reported the number of people **whose previous citizenship was that of the Russian Federation** and who were covered by decisions admitting them to Serbian citizenship in 2022–2025. These figures count people covered by admission decisions, not passports issued.[^4]
 
-| Year | People | Adults | Minors | Decisions |
-| --- | ---: | ---: | ---: | ---: |
-| 2022 | 267 | 225 | 42 | 233 |
-| 2023 | 531 | 389 | 142 | 453 |
-| 2024 | 188 | 98 | 90 | 130 |
-| 2025 | 188 | 129 | 59 | 154 |
-| **Total** | **1,174** | **841** | **333** | **970** |
-
-<DataChart
+<SupabaseChart
+  table="data_russian_citizenship_mup"
+  select="year,people,adults,minors,decisions"
+  order="year"
   type="bar"
-  x="Year"
-  title="Admission to Serbian citizenship: people with previous Russian citizenship — MUP"
+  x="year"
+  title="Annual MUP data"
   locale="en-US"
-  sourceLabel="Serbian Ministry of the Interior, response No. 204-2482/26-R of 19 October 2026"
-  sourcePeriod="2022–2025"
-  tableOpen={false}
-  series={[{ key: 'People', format: 'integer' }]}
-  data={`
-    ["Year" "People"]
-    {{2022}{267}}
-    {{2023}{531}}
-    {{2024}{188}}
-    {{2025}{188}}
-  `}
+  sourceLabel="Serbian Ministry of the Interior, reply No. 204-2482/26-R dated 19 October 2026"
+  tableOpen={true}
+  engine="none"
+  series={[
+    { key: 'people', label: 'People', format: 'integer' },
+    { key: 'adults', label: 'Adults', format: 'integer' },
+    { key: 'minors', label: 'Minors', format: 'integer' },
+    { key: 'decisions', label: 'Decisions', format: 'integer' },
+  ]}
 />
+
+In 2022–2025, **1,174 people** (841 adults and 333 minors) were covered by 970 decisions.[^4]
 
 #### Legal grounds for admission to citizenship
 
 The Ministry also provided a breakdown by grounds under the Serbian Citizenship Act. All figures in this table count **people, not decisions**.[^4]
 
-| Ground | 2022 | 2023 | 2024 | 2025 |
-| --- | ---: | ---: | ---: | ---: |
-| Admission of foreigners (Arts. 14, 17, 19(2) and 20) | 186 | 314 | 84 | 79 |
-| Admission in the state interest of Serbia (Art. 19) | 49 | 90 | 92 | 109 |
-| Membership of the Serbian people (Art. 23(1)) | 28 | 121 | 12 | — |
-| Admission of emigrants (Art. 18) | 3 | 6 | — | — |
-| Reacquisition of citizenship (Art. 34) | 1 | — | — | — |
-| **Total** | **267** | **531** | **188** | **188** |
+<SupabaseChart
+  table="data_russian_citizenship_mup"
+  select="year,foreigners,state_interest,serbian_people,emigrants,reacquisition"
+  order="year"
+  type="bar"
+  x="year"
+  title="Legal grounds for admission to citizenship"
+  locale="en-US"
+  sourceLabel="Serbian Ministry of the Interior, reply No. 204-2482/26-R dated 19 October 2026"
+  tableOpen={true}
+  engine="none"
+  series={[
+    { key: 'foreigners', label: 'Admission of foreigners (Arts. 14, 17, 19(2), 20)', format: 'integer' },
+    { key: 'state_interest', label: 'State interest (Art. 19)', format: 'integer' },
+    { key: 'serbian_people', label: 'Membership of the Serbian people (Art. 23(1))', format: 'integer' },
+    { key: 'emigrants', label: 'Admission of emigrants (Art. 18)', format: 'integer' },
+    { key: 'reacquisition', label: 'Reacquisition (Art. 34)', format: 'integer' },
+  ]}
+/>
 
 A dash indicates that the Ministry did not provide a numerical value for that category in the corresponding year.
 
-**Why the figures differ from the chart above.** The migration profiles report 275, 532 and 191 people in 2022, 2023 and 2024 respectively; the Ministry's response gives 267, 531 and 188. The available documents do not explain these differences. The two series are therefore presented separately rather than combined.[^1][^2][^4]
+**Differences between sources.** The migration profiles report 275, 532 and 191 people for 2022, 2023 and 2024 respectively, while the direct MUP response gives 267, 531 and 188. Both sources rely on MUP information, but the available documents do not explain the differences. The main chart uses the direct response; the original profile figures are preserved here for comparison. The two series are not added together.[^1][^2][^4]
 
 The data do not establish whether these people retained Russian citizenship after admission to Serbian citizenship. The reference to **previous citizenship** should not be interpreted as confirmation that they renounced or lost it.
 
