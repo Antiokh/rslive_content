@@ -20,40 +20,26 @@ linking:
     - "запрос связан с темой: Статистика РВП, ПМЖ, гражданства и распределения россиян по городам Сербии"
 ---
 
-## Иммиграция и эмиграция граждан России (2012–2024)
+## Иммиграция и эмиграция граждан России
 
 За 2022–2024 годы Республиканское управление статистики Сербии (РЗС) учло **59 081 иммигранта и 8 626 эмигрантов с гражданством РФ**. Миграционное сальдо за эти три года составило +50 455 человек. В 2024 году число иммигрантов снизилось до 17 103, а число эмигрантов выросло до 5 421.[^4][^5]
 
-<DataChart
+<SupabaseChart
+  table="data_russian_migration_flows"
+  select="year,immigration,emigration,net_migration"
+  order="year"
   type="bar"
-  x="Год"
+  x="year"
   title="Миграционные потоки граждан России"
   locale="ru-RU"
   sourceLabel="Республиканское управление статистики Сербии (РЗС)"
   sourceUrl="https://stat.gov.rs/sr-latn/oblasti/stanovnistvo/migracije-stanovnistva/"
-  sourcePeriod="2012–2024"
   tableOpen={false}
   series={[
-    { key: 'Иммиграция', format: 'integer' },
-    { key: 'Эмиграция', format: 'integer' },
-    { key: 'Сальдо', format: 'integer' },
+    { key: 'immigration', label: 'Иммиграция', format: 'integer' },
+    { key: 'emigration', label: 'Эмиграция', format: 'integer' },
+    { key: 'net_migration', label: 'Сальдо', format: 'integer' },
   ]}
-  data={`
-    ["Год" "Иммиграция" "Эмиграция" "Сальдо"]
-    {{2012}{491}{null}{null}}
-    {{2013}{611}{146}{465}}
-    {{2014}{708}{192}{516}}
-    {{2015}{621}{313}{308}}
-    {{2016}{543}{305}{238}}
-    {{2017}{554}{259}{295}}
-    {{2018}{722}{246}{476}}
-    {{2019}{1830}{355}{1475}}
-    {{2020}{929}{1050}{-121}}
-    {{2021}{976}{738}{238}}
-    {{2022}{19041}{459}{18582}}
-    {{2023}{22937}{2746}{20191}}
-    {{2024}{17103}{5421}{11682}}
-  `}
 />
 
 РЗС относит к иммигрантам иностранцев, получивших РВП не менее чем на год, достигших непрерывного срока проживания не менее года за счёт продлений РВП либо получивших ПМЖ. Эмиграция учитывается при прекращении действия РВП, ранее непрерывно действовавшего более года. Это административный показатель долгосрочной миграции, а не учёт пересечений границы или фактических дат отъезда.[^6]
@@ -66,21 +52,48 @@ linking:
 
 ### Распределение иммигрантов по регионам
 
-| Год | Белградский регион | Воеводина | Остальная Сербия |
-| --- | ---: | ---: | ---: |
-| 2022 | 12780 | 5323 | 938 |
-| 2023 | 14073 | 7481 | 1383 |
-| 2024 | 10007 | 6175 | 921 |
+<SupabaseChart
+  table="data_russian_migration_flows"
+  select="year,immigration_belgrade,immigration_vojvodina,immigration_rest"
+  order="year"
+  type="bar"
+  x="year"
+  title="Распределение по регионам"
+  locale="ru-RU"
+  sourceLabel="Республиканское управление статистики Сербии (РЗС)"
+  sourceUrl="https://data.stat.gov.rs/Home/Result/1811010104?languageCode=sr-Latn"
+  tableOpen={true}
+  engine="none"
+  series={[
+    { key: 'immigration_belgrade', label: 'Белградский регион', format: 'integer' },
+    { key: 'immigration_vojvodina', label: 'Воеводина', format: 'integer' },
+    { key: 'immigration_rest', label: 'Остальная Сербия', format: 'integer' },
+  ]}
+/>
 
 Это распределение новых долгосрочных иммигрантов, а не всех проживающих граждан РФ. Полные данные по муниципалитетам и полу доступны в исходных таблицах РЗС.[^4]
 
 ### Миграционные потоки по полу
 
-| Год | Иммиграция: мужчины | Иммиграция: женщины | Эмиграция: мужчины | Эмиграция: женщины |
-| --- | ---: | ---: | ---: | ---: |
-| 2022 | 10755 | 8286 | 234 | 225 |
-| 2023 | 12487 | 10450 | 1600 | 1146 |
-| 2024 | 9118 | 7985 | 3162 | 2259 |
+<SupabaseChart
+  table="data_russian_migration_flows"
+  select="year,immigration_men,immigration_women,emigration_men,emigration_women"
+  order="year"
+  type="bar"
+  x="year"
+  title="Миграционные потоки по полу"
+  locale="ru-RU"
+  sourceLabel="Республиканское управление статистики Сербии (РЗС)"
+  sourceUrl="https://stat.gov.rs/sr-latn/oblasti/stanovnistvo/migracije-stanovnistva/"
+  tableOpen={true}
+  engine="none"
+  series={[
+    { key: 'immigration_men', label: 'Иммиграция: мужчины', format: 'integer' },
+    { key: 'immigration_women', label: 'Иммиграция: женщины', format: 'integer' },
+    { key: 'emigration_men', label: 'Эмиграция: мужчины', format: 'integer' },
+    { key: 'emigration_women', label: 'Эмиграция: женщины', format: 'integer' },
+  ]}
+/>
 
 Данные РЗС позволяют отдельно сопоставить мужские и женские миграционные потоки.[^4][^5]
 
