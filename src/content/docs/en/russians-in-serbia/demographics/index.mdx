@@ -22,6 +22,70 @@ At the end of 2025, Russian citizens were the largest group of foreign nationals
 
 These numbers do not mean that there were exactly 61,949 “Russians in Serbia”. The two residence categories are distinct administrative stocks, while citizens who acquired Serbian citizenship, short-term visitors, people who declared Russian ethnicity and Russian-speaking citizens of other states are measured differently.
 
+## Immigration and emigration of Russian citizens (2012–2024)
+
+In 2022–2024, the Statistical Office of the Republic of Serbia (SORS) recorded **59,081 immigrants and 8,626 emigrants holding Russian citizenship**. Net migration over those three years was +50,455. In 2024, immigration decreased to 17,103 while emigration increased to 5,421.[^5][^6]
+
+<DataChart
+  type="bar"
+  x="Year"
+  title="Migration flows of Russian citizens"
+  locale="en-US"
+  sourceLabel="Statistical Office of the Republic of Serbia (SORS)"
+  sourceUrl="https://stat.gov.rs/sr-latn/oblasti/stanovnistvo/migracije-stanovnistva/"
+  sourcePeriod="2012–2024"
+  tableOpen={false}
+  series={[
+    { key: 'Immigration', format: 'integer' },
+    { key: 'Emigration', format: 'integer' },
+    { key: 'Net migration', format: 'integer' },
+  ]}
+  data={`
+    ["Year" "Immigration" "Emigration" "Net migration"]
+    {{2012}{491}{null}{null}}
+    {{2013}{611}{146}{465}}
+    {{2014}{708}{192}{516}}
+    {{2015}{621}{313}{308}}
+    {{2016}{543}{305}{238}}
+    {{2017}{554}{259}{295}}
+    {{2018}{722}{246}{476}}
+    {{2019}{1830}{355}{1475}}
+    {{2020}{929}{1050}{-121}}
+    {{2021}{976}{738}{238}}
+    {{2022}{19041}{459}{18582}}
+    {{2023}{22937}{2746}{20191}}
+    {{2024}{17103}{5421}{11682}}
+  `}
+/>
+
+SORS counts foreign nationals who obtain temporary residence for at least one year, reach at least one year of continuous temporary residence through renewals, or obtain permanent residence as immigrants. Emigration is recorded when a temporary residence permit ceases to be valid after more than one year of continuous validity. This is an administrative measure of long-term migration, not a count of border crossings or actual departure dates.[^7]
+
+<Aside type="note">
+  The ratio of departures to arrivals (8,626 to 59,081) is 14.6%, but it does not measure the proportion of the 2022–2024 arrival cohort that left. Some emigrants may have arrived earlier, while people who leave with a still-valid permit may not yet appear in the emigration figures. Net migration is not the number of Russian citizens living in Serbia at the end of the period.
+</Aside>
+
+The emigration series does not cover 2012; missing values are not zero. As of 25 December 2026, the latest available year in these SORS tables was 2024. The data exclude Kosovo and Metohija.[^5][^6]
+
+### Regional distribution of immigrants
+
+| Year | Belgrade region | Vojvodina | Rest of Serbia |
+| --- | ---: | ---: | ---: |
+| 2022 | 12780 | 5323 | 938 |
+| 2023 | 14073 | 7481 | 1383 |
+| 2024 | 10007 | 6175 | 921 |
+
+These figures describe new long-term immigrants, not all resident Russian citizens. The original SORS tables provide municipal and sex breakdowns.[^5]
+
+### Migration flows by sex
+
+| Year | Immigration: men | Immigration: women | Emigration: men | Emigration: women |
+| --- | ---: | ---: | ---: | ---: |
+| 2022 | 10755 | 8286 | 234 | 225 |
+| 2023 | 12487 | 10450 | 1600 | 1146 |
+| 2024 | 9118 | 7985 | 3162 | 2259 |
+
+The SORS data allow direct comparison of male and female migration flows.[^5][^6]
+
 ## Residence statistics by year
 
 <DataChart
@@ -182,3 +246,7 @@ A Serbian citizen of Russian ancestry may appear in the census category but not 
 [^2]: [Migration Profile of the Republic of Serbia for 2024](https://kirs.gov.rs/media/uploads/Migracioni%20profil%20Republike%20Srbije%20za%202024-%20godinu.pdf).
 [^3]: [Statistical Office of the Republic of Serbia — 2022 Census](https://popis2022.stat.gov.rs/).
 [^4]: Ministry of the Interior of the Republic of Serbia (MUP), Police Directorate, Administrative Affairs Directorate, Department for Citizenship, Supervision and Records: official response to a request for access to information of public importance, dated 19 October 2026, No. 204-2482/26-R (03.9.2). Received by email on 4 November 2026. The scanned document has not been published.
+
+[^5]: [SORS, Immigration of foreigners by municipality, sex and citizenship (2012–2024)](https://data.stat.gov.rs/Home/Result/1811010104?languageCode=sr-Latn).
+[^6]: [SORS, Emigration of foreigners by municipality, sex and citizenship (2013–2024)](https://data.stat.gov.rs/Home/Result/1811010204?languageCode=sr-Latn).
+[^7]: [SORS, Immigration and emigration of foreigners, 2024, table 5 and methodological notes](https://publikacije.stat.gov.rs/G2026/HtmlL/G20261105.html).
