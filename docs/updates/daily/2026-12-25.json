@@ -1,9 +1,9 @@
 {
   "date": "2026-12-25",
   "hours": 24,
-  "generated_at": "2026-12-25T07:20:00.000Z",
-  "commit_count": 1,
-  "article_count": 3,
+  "generated_at": "2026-12-25T16:26:24.543Z",
+  "commit_count": 2,
+  "article_count": 6,
   "articles": [
     {
       "repo_path": "src/content/docs/arrival/boravak/index.mdx",
@@ -27,6 +27,30 @@
       "live_url": "https://rslive.ru/integration/stalni/",
       "summaries": [
         "Уточнили общий комплект для ПМЖ и документы по прежнему основанию РВП; отдельно разобрали местную практику и возможные дозапросы."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/jobs/in-demand/index.mdx",
+      "title": "Востребованные профессии в Сербии",
+      "live_url": "https://rslive.ru/arrival/jobs/in-demand/",
+      "summaries": [
+        "Добавили обзор востребованных профессий по ноябрьскому бюллетеню NSZ, сербские названия должностей, актуальные данные RZS о зарплатах и рекомендации по проверке требований к иностранным специалистам."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/license/index.mdx",
+      "title": "Лицензированная деятельность",
+      "live_url": "https://rslive.ru/gov/law/license/",
+      "summaries": [
+        "Добавили справочник профессиональных допусков, компетентных органов и реестров для инженеров, архитекторов, медиков, ветеринаров, водителей, адвокатов, аудиторов и бухгалтерских услуг."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/driver_license/professional/index.mdx",
+      "title": "Работа профессиональным водителем в Сербии",
+      "live_url": "https://rslive.ru/integration/driver_license/professional/",
+      "summaries": [
+        "Добавили инструкцию по оформлению CPC и квалификационной карты для категорий C, CE и D, включая документы иностранца, переходные правила экзамена до конца 2027 года, тарифы, сроки и периодическое обучение."
       ]
     }
   ]
