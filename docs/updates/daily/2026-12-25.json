@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-25",
+  "hours": 24,
+  "generated_at": "2026-12-25T07:20:00.000Z",
+  "commit_count": 1,
+  "article_count": 3,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/arrival/boravak/index.mdx",
+      "title": "РВП и ВНЖ в Сербии",
+      "live_url": "https://rslive.ru/arrival/boravak/",
+      "summaries": [
+        "Добавили чек-лист документов по основаниям РВП, исключения для подтверждения средств и страхования и раскрывающиеся блоки с практикой отдельных отделений МВД."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/jedinstvena-dozvola/index.mdx",
+      "title": "Единое разрешение на проживание и работу",
+      "live_url": "https://rslive.ru/arrival/jedinstvena-dozvola/",
+      "summaries": [
+        "Добавили обязательный перечень документов для каждого рабочего подоснования, разъяснили, какие справки не нужно готовить заранее, и выделили практику дозапросов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/stalni/index.mdx",
+      "title": "Постоянное проживание",
+      "live_url": "https://rslive.ru/integration/stalni/",
+      "summaries": [
+        "Уточнили общий комплект для ПМЖ и документы по прежнему основанию РВП; отдельно разобрали местную практику и возможные дозапросы."
+      ]
+    }
+  ]
+}
