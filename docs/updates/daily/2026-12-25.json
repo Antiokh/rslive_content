@@ -2,8 +2,8 @@
   "date": "2026-12-25",
   "hours": 24,
   "generated_at": "2026-12-25T22:37:39.385Z",
-  "commit_count": 6,
-  "article_count": 10,
+  "commit_count": 7,
+  "article_count": 12,
   "articles": [
     {
       "repo_path": "src/content/docs/arrival/boravak/index.mdx",
@@ -89,6 +89,22 @@
       "live_url": "https://rslive.ru/adaptation/psy/",
       "summaries": [
         "Добавили интерактивную самооценку депрессивных и тревожных симптомов, психологической и социокультурной адаптации, миграционных трудностей и персональные ссылки на помощь; ответы не требуется отправлять на сервер."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/serbia-eu/index.mdx",
+      "title": "Сербия и Европейский союз",
+      "live_url": "https://rslive.ru/gov/serbia-eu/",
+      "summaries": [
+        "Подготовили справочник об отношениях Сербии с ЕС: статус переговоров по докладу 2026 года, торговля и инвестиции, программы финансирования, визы и права жителей, результаты опросов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/municipal-development/index.mdx",
+      "title": "Планы развития городов и общин Сербии",
+      "live_url": "https://rslive.ru/gov/municipal-development/",
+      "summaries": [
+        "Добавили инструкцию по проверке муниципальных проектов через планы развития, бюджеты, публичные закупки и CEOP, а также перечень первых проектов EU INTEGRA."
       ]
     }
   ]
