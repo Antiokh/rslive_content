@@ -1,12 +1,12 @@
 ---
 title: "Психологическая помощь"
-description: "Экстренная, бесплатная и профессиональная психологическая помощь эмигрантам в Сербии."
+description: "Самооценка депрессивных и тревожных симптомов, психологической и социокультурной адаптации и миграционных трудностей; помощь в Сербии."
 tableOfContents: false
 ogSticker: psychology
 sidebar:
   order: 40
-keywords: ["психологическая помощь эмиграция", "адаптация в Сербии", "психолог Сербия", "психотерапевт Сербия", "психиатр Сербия", "русскоязычный психолог", "русскоязычный психиатр", "бесплатная психологическая помощь", "телефон доверия Сербия", "тревога эмиграция", "культурный шок"]
-sourceCheckedAt: 2026-09-22
+keywords: ["психологический тест эмигранта", "PHQ-9", "GAD-7", "адаптация в эмиграции", "психологическая помощь эмиграция", "адаптация в Сербии", "психолог Сербия", "психотерапевт Сербия", "психиатр Сербия", "русскоязычный психолог", "русскоязычный психиатр", "бесплатная психологическая помощь", "телефон доверия Сербия", "тревога эмиграция", "культурный шок"]
+sourceCheckedAt: 2026-12-25
 live: "https://rslive.ru/adaptation/psy/"
 linking:
   when:
@@ -14,187 +14,510 @@ linking:
     - "нужна информация по теме «Психологическая помощь при эмиграции»"
 ---
 
-
 <Aside type="caution" title="Если помощь нужна прямо сейчас">
-  Если вы боитесь причинить себе вред или не уверены, что сможете оставаться в безопасности, перейдите на страницу [Я не хочу жить](/adaptation/psy/crisis/). При непосредственной опасности звоните **194** или **112**.
+  Если вы боитесь причинить себе вред или не уверены, что сможете оставаться в безопасности, перейдите на страницу [Я не хочу жить](/adaptation/psy/crisis/). При непосредственной опасности звоните **194** или **112**.[^1]
 </Aside>
 
 <span id="психологическая-помощь-при-эмиграции"></span>
 
-Если трудно справляться с происходящим, начните с наиболее подходящего для вашей ситуации маршрута. Для многих форм бесплатной поддержки диагноз не требуется; условия конкретной программы уточняйте перед записью.
+Проверьте, как вы справляетесь с переездом: какие симптомы беспокоят, насколько удалось адаптироваться и какие жизненные обстоятельства требуют внимания. Опросник предназначен для самостоятельной оценки взрослыми, не ставит диагноз и не заменяет консультацию специалиста.
 
-- [Я не хочу жить](/adaptation/psy/crisis/) — Срочная помощь и действия для безопасности.
-- [Как помочь близкому](/adaptation/psy/help-other/) — Что делать, когда в кризисе другой человек.
-- [Бесплатная поддержка](/adaptation/psy/support/) — Психологическая, социальная и материальная помощь.
-- [Способы самопомощи](/adaptation/psy/self-help/) — Упражнения и бесплатные материалы.
-- [Я — психолог, хочу помочь](/adaptation/psy/volunteer/) — Возможности участия в существующих проектах.
-- [Где найти специалиста](/adaptation/psy/specialists/) — Каталог психологов, психотерапевтов и психиатров.
-- [Что переживают эмигранты](/adaptation/experiences/) — Коллективная травма, идентичность, работа, семья и окружение.
+<PsychologicalAssessment groups={[
+  {
+    "id": "phq9",
+    "title": "Депрессивные симптомы (PHQ-9)",
+    "prompt": "Как часто за последние 2 недели Вас беспокоили следующие проблемы?",
+    "mode": "sum",
+    "options": [
+      {
+        "label": "Ни разу",
+        "value": 0
+      },
+      {
+        "label": "Несколько дней",
+        "value": 1
+      },
+      {
+        "label": "Более недели",
+        "value": 2
+      },
+      {
+        "label": "Почти каждый день",
+        "value": 3
+      }
+    ],
+    "questions": [
+      {
+        "id": "phq1",
+        "text": "Вам не хотелось ничего делать"
+      },
+      {
+        "id": "phq2",
+        "text": "У Вас было плохое настроение. Вы были подавлены или испытывали чувство безысходности"
+      },
+      {
+        "id": "phq3",
+        "text": "Вам было трудно заснуть, у Вас был прерывистый сон, или Вы слишком много спали"
+      },
+      {
+        "id": "phq4",
+        "text": "Вы были утомлены, или у Вас было мало сил"
+      },
+      {
+        "id": "phq5",
+        "text": "У Вас был плохой аппетит, или Вы переедали"
+      },
+      {
+        "id": "phq6",
+        "text": "Вы плохо о себе думали: считали себя неудачником (неудачницей), или были в себе разочарованы, или считали, что подвели свою семью"
+      },
+      {
+        "id": "phq7",
+        "text": "Вам было трудно сосредоточиться (например, на чтении газеты или на просмотре телепередач)"
+      },
+      {
+        "id": "phq8",
+        "text": "Вы двигались или говорили настолько медленно, что окружающие это замечали? Или, наоборот, Вы были настолько суетливы или возбуждены, что двигались гораздо больше обычного"
+      },
+      {
+        "id": "phq9-item9",
+        "text": "Вас посещали мысли о том, что Вам лучше было бы умереть, или о том, чтобы причинить себе какой-нибудь вред",
+        "crisis": true
+      }
+    ],
+    "bands": [
+      {
+        "min": 0,
+        "label": "Минимальная выраженность симптомов"
+      },
+      {
+        "min": 5,
+        "label": "Лёгкая выраженность симптомов"
+      },
+      {
+        "min": 10,
+        "label": "Умеренная выраженность симптомов"
+      },
+      {
+        "min": 15,
+        "label": "Умеренно тяжёлые симптомы"
+      },
+      {
+        "min": 20,
+        "label": "Тяжёлые симптомы"
+      }
+    ],
+    "action": {
+      "min": 10,
+      "label": "Обсудить симптомы со специалистом",
+      "href": "/adaptation/psy/specialists/"
+    }
+  },
+  {
+    "id": "gad7",
+    "title": "Тревожные симптомы (GAD-7)",
+    "prompt": "Как часто Вас за последние 14 дней беспокоили следующие проблемы?",
+    "mode": "sum",
+    "options": [
+      {
+        "label": "Ни разу",
+        "value": 0
+      },
+      {
+        "label": "Несколько дней",
+        "value": 1
+      },
+      {
+        "label": "Более недели",
+        "value": 2
+      },
+      {
+        "label": "Почти каждый день",
+        "value": 3
+      }
+    ],
+    "questions": [
+      {
+        "id": "gad1",
+        "text": "Вы нервничали, тревожились или испытывали сильный стресс"
+      },
+      {
+        "id": "gad2",
+        "text": "Вы были неспособны успокоиться или контролировать свое волнение"
+      },
+      {
+        "id": "gad3",
+        "text": "Вы слишком сильно волновались по различным поводам"
+      },
+      {
+        "id": "gad4",
+        "text": "Вам было трудно расслабиться"
+      },
+      {
+        "id": "gad5",
+        "text": "Вы были настолько суетливы, что Вам было тяжело усидеть на месте"
+      },
+      {
+        "id": "gad6",
+        "text": "Вы легко злились или раздражались"
+      },
+      {
+        "id": "gad7-item7",
+        "text": "Вы испытывали страх, словно должно произойти нечто ужасное"
+      }
+    ],
+    "bands": [
+      {
+        "min": 0,
+        "label": "Минимальная выраженность симптомов"
+      },
+      {
+        "min": 5,
+        "label": "Лёгкая выраженность симптомов"
+      },
+      {
+        "min": 10,
+        "label": "Умеренная выраженность симптомов"
+      },
+      {
+        "min": 15,
+        "label": "Тяжёлые симптомы"
+      }
+    ],
+    "action": {
+      "min": 10,
+      "label": "Обсудить симптомы со специалистом",
+      "href": "/adaptation/psy/specialists/"
+    }
+  },
+  {
+    "id": "bpas",
+    "title": "Психологическая адаптация (BPAS)",
+    "prompt": "Подумайте о жизни в Сербии. Как часто за последние две недели вы испытывали указанные чувства?",
+    "mode": "mean",
+    "options": [
+      {
+        "label": "1 — никогда",
+        "value": 1
+      },
+      {
+        "label": "2",
+        "value": 2
+      },
+      {
+        "label": "3",
+        "value": 3
+      },
+      {
+        "label": "4",
+        "value": 4
+      },
+      {
+        "label": "5",
+        "value": 5
+      },
+      {
+        "label": "6",
+        "value": 6
+      },
+      {
+        "label": "7 — всегда",
+        "value": 7
+      }
+    ],
+    "questions": [
+      {
+        "id": "bp1",
+        "text": "Воодушевление от пребывания в Сербии"
+      },
+      {
+        "id": "bp2",
+        "text": "Ощущение, что вы здесь не на своём месте, не вписываетесь в местную культуру",
+        "reverse": true
+      },
+      {
+        "id": "bp3",
+        "text": "Грусть от того, что вы далеко от родной страны",
+        "reverse": true
+      },
+      {
+        "id": "bp4",
+        "text": "Волнение из-за того, что не знаете, как вести себя в определённых ситуациях",
+        "reverse": true
+      },
+      {
+        "id": "bp5",
+        "text": "Одиночество без близких и друзей из родной страны рядом",
+        "reverse": true
+      },
+      {
+        "id": "bp6",
+        "text": "Тоска по дому при мыслях о родной стране",
+        "reverse": true
+      },
+      {
+        "id": "bp7",
+        "text": "Разочарование из-за трудностей адаптации к жизни в Сербии",
+        "reverse": true
+      },
+      {
+        "id": "bp8",
+        "text": "Радость от повседневной жизни в Сербии"
+      }
+    ]
+  },
+  {
+    "id": "bsas",
+    "title": "Социокультурная адаптация (BSAS)",
+    "prompt": "Подумайте о жизни в Сербии. Насколько легко или сложно вам приспособиться к этому аспекту жизни?",
+    "mode": "mean",
+    "options": [
+      {
+        "label": "1 — очень трудно",
+        "value": 1
+      },
+      {
+        "label": "2",
+        "value": 2
+      },
+      {
+        "label": "3",
+        "value": 3
+      },
+      {
+        "label": "4",
+        "value": 4
+      },
+      {
+        "label": "5",
+        "value": 5
+      },
+      {
+        "label": "6",
+        "value": 6
+      },
+      {
+        "label": "7 — очень легко",
+        "value": 7
+      }
+    ],
+    "questions": [
+      {
+        "id": "bs1",
+        "text": "Климат (температура, осадки, влажность)"
+      },
+      {
+        "id": "bs2",
+        "text": "Природная среда (растения и животные, загрязнение, пейзажи)"
+      },
+      {
+        "id": "bs3",
+        "text": "Социальная среда (размер сообщества, ритм жизни, шум)"
+      },
+      {
+        "id": "bs4",
+        "text": "Быт (гигиена, привычки сна, ощущение безопасности)"
+      },
+      {
+        "id": "bs5",
+        "text": "Повседневные дела (передвижение, общественный транспорт, покупки)"
+      },
+      {
+        "id": "bs6",
+        "text": "Еда и питание (что и как едят, время приёмов пищи)"
+      },
+      {
+        "id": "bs7",
+        "text": "Семейная жизнь (близость членов семьи, время, проведённое вместе)"
+      },
+      {
+        "id": "bs8",
+        "text": "Социальные нормы (поведение на людях, одежда, чувство юмора)"
+      },
+      {
+        "id": "bs9",
+        "text": "Ценности и убеждения (отношение к религии, политике, представления о добре и зле)"
+      },
+      {
+        "id": "bs10",
+        "text": "Люди (доброжелательность, напряжённость или спокойствие, отношение к иностранцам)"
+      },
+      {
+        "id": "bs11",
+        "text": "Друзья (знакомства, частота общения, способы отдыха и развлечений)"
+      },
+      {
+        "id": "bs12",
+        "text": "Язык (изучение языка, понимание окружающих, возможность объясниться)"
+      }
+    ]
+  },
+  {
+    "id": "living",
+    "title": "Миграционные трудности",
+    "prompt": "Насколько серьёзной проблемой для вас было следующее за последний месяц? Если проблема вас не коснулась, выберите «Нет проблемы».",
+    "mode": "items",
+    "options": [
+      {
+        "label": "Нет проблемы",
+        "value": 0
+      },
+      {
+        "label": "Небольшая проблема",
+        "value": 1
+      },
+      {
+        "label": "Заметная проблема",
+        "value": 2
+      },
+      {
+        "label": "Серьёзная проблема",
+        "value": 3
+      },
+      {
+        "label": "Очень серьёзная проблема",
+        "value": 4
+      }
+    ],
+    "questions": [
+      {
+        "id": "m1",
+        "text": "Недостаток денег или нестабильный доход",
+        "href": "/adaptation/experiences/poverty/"
+      },
+      {
+        "id": "m2",
+        "text": "Поиск работы или потеря прежней профессиональной роли",
+        "href": "/adaptation/experiences/job-loss/"
+      },
+      {
+        "id": "m3",
+        "text": "Нестабильное жильё или утрата имущества",
+        "href": "/adaptation/experiences/property-loss/"
+      },
+      {
+        "id": "m4",
+        "text": "Неопределённость документов, статуса или планов на будущее",
+        "href": "/adaptation/experiences/uncertainty/"
+      },
+      {
+        "id": "m5",
+        "text": "Отсутствие людей, на которых можно рассчитывать",
+        "href": "/adaptation/experiences/loneliness/"
+      },
+      {
+        "id": "m6",
+        "text": "Разлука с близкими или трудности в семье",
+        "href": "/adaptation/experiences/family/"
+      },
+      {
+        "id": "m7",
+        "text": "Тоска по прежней жизни или невозможность вернуться",
+        "href": "/adaptation/experiences/homesickness/"
+      },
+      {
+        "id": "m8",
+        "text": "Ощущение утраты своей идентичности или места в обществе",
+        "href": "/adaptation/experiences/identity/"
+      },
+      {
+        "id": "m9",
+        "text": "Сложности с языком и общением в местной среде",
+        "href": "/adaptation/experiences/community/"
+      },
+      {
+        "id": "m10",
+        "text": "Неприязнь, дискриминация или исключение из общения",
+        "href": "/adaptation/psy/support/"
+      },
+      {
+        "id": "m11",
+        "text": "Трудности с доступом к медицинской, психологической или социальной поддержке",
+        "href": "/adaptation/psy/support/"
+      }
+    ]
+  }
+]} />
 
 ## Темы и материалы
 
-<Accordion>
-<AccordionItem title="Все темы и ссылки на разделы" open={true}>
+Для многих форм бесплатной поддержки диагноз не требуется. Условия конкретной программы уточняйте перед записью.
 
-## Основные понятия
+<CardGrid>
+  <LinkCard title="Я не хочу жить" href="/adaptation/psy/crisis/" description="Срочная помощь и действия для безопасности." />
+  <LinkCard title="Как помочь близкому" href="/adaptation/psy/help-other/" description="Что сделать, если в кризисе другой человек." />
+  <LinkCard title="Бесплатная поддержка" href="/adaptation/psy/support/" description="Психологическая, социальная и материальная помощь." />
+  <LinkCard title="Способы самопомощи" href="/adaptation/psy/self-help/" description="Упражнения и бесплатные материалы." />
+  <LinkCard title="Где найти специалиста" href="/adaptation/psy/specialists/" description="Психологи, психотерапевты и психиатры." />
+  <LinkCard title="Что переживают эмигранты" href="/adaptation/experiences/" description="Травма, идентичность, семья, работа и окружение." />
+  <LinkCard title="Я — психолог, хочу помочь" href="/adaptation/psy/volunteer/" description="Волонтёрская поддержка и действующие проекты." />
+</CardGrid>
 
-<a href="/adaptation/experiences/research/#rslive-section-concepts" data-rslive-fragment-redirect="true"><span id="user-content-fn-1"></span><span id="user-content-fnref-1"></span>Основные понятия</a>
+## На чём основан тест
 
-## Статистика переездов
+- **PHQ-9 и GAD-7** — скрининговые опросники депрессивных и тревожных симптомов за две недели. Использованы опубликованные русскоязычные формы с разрешением на воспроизведение. PHQ-9: 0–27 баллов; GAD-7: 0–21. Выраженность симптомов интерпретируется по исходным диапазонам отдельно, а положительный ответ на девятый пункт PHQ-9 требует профессиональной оценки риска независимо от суммы.[^2][^3][^4]
+- **BPAS и BSAS** — две независимые краткие шкалы Демес и Гираерта, оценивающие эмоциональную и практическую адаптацию. Использованы финальные 8 и 12 пунктов из исходной публикации, со шкалой 1–7 и обратным кодированием шести отрицательных пунктов BPAS. Результат каждой — среднее значение; клинических границ нет. Это собственный перевод RSLive с английского оригинала (CC BY 3.0), который не проходил психометрическую проверку. Отдельная русская версия Ооки и Вачкова (2022) была апробирована на 294 респондентах, но её формулировки здесь не воспроизводятся.[^5][^6]
+- **Миграционные трудности** — редакционный перечень одиннадцати обстоятельств, основанный на направлениях Post-Migration Living Difficulties (PMLD), исследованиях постмиграционного стресса и [научном обзоре RSLive](/adaptation/experiences/research/). Это не сокращённая валидированная версия PMLD: ответы используются только для подбора материалов и не суммируются.[^7][^8]
 
-<a href="/adaptation/experiences/research/#rslive-section-migration-statistics" data-rslive-fragment-redirect="true">Статистика переездов</a>
+Результаты разных шкал нельзя складывать. Ни одна из них не устанавливает причину симптомов. Для людей, переехавших именно в Сербию, отдельной валидации этого сочетания не проводилось. Даже низкие баллы не означают, что помощь не нужна.
 
-## Трудности адаптации
+Если хотите отдельно оценить психологическое благополучие, воспользуйтесь [русскоязычным опросником WHO-5 на сайте ВОЗ](https://www.who.int/ru/publications/m/item/WHO-UCN-MSD-MHE-2024.01). Он не встроен сюда из-за ограничений лицензии ВОЗ.[^9]
 
-<a href="/adaptation/experiences/research/#rslive-section-adaptation-difficulties" data-rslive-fragment-redirect="true">Трудности адаптации</a>
-
-### Культурный шок
-
-<a href="/adaptation/experiences/research/#rslive-section-culture-shock" data-rslive-fragment-redirect="true">Культурный шок</a>
-
-### Стадии адаптации
-
-<a href="/adaptation/experiences/research/#rslive-section-adaptation-stages" data-rslive-fragment-redirect="true">Модели адаптации</a>
-
-## Факторы, которые облегчают адаптацию
-
-<a href="/adaptation/experiences/research/#rslive-section-adaptation-factors" data-rslive-fragment-redirect="true"><span id="факторы-успешной-адаптации"></span>Факторы адаптации</a>
-
-### Внутренние факторы
-
-<a href="/adaptation/experiences/research/#rslive-section-internal-factors" data-rslive-fragment-redirect="true">Внутренние факторы</a>
-
-### Внешние факторы
-
-<a href="/adaptation/experiences/research/#rslive-section-external-factors" data-rslive-fragment-redirect="true">Внешние факторы</a>
-
-## Особенности психологической работы с мигрантами
-
-<a href="/adaptation/experiences/research/#rslive-section-working-with-migrants" data-rslive-fragment-redirect="true">Психологическая работа с мигрантами</a>
-
-### Практические задачи
-
-<a href="/adaptation/experiences/research/#rslive-section-practical-tasks" data-rslive-fragment-redirect="true"><span id="задачи-мигранта"></span>Практические задачи мигрантов</a>
-
-### Частые проблемы
-
-<a href="/adaptation/experiences/research/#rslive-section-common-problems" data-rslive-fragment-redirect="true">Частые проблемы</a>
-
-## Особенности помощи беженцам
-
-<a href="/adaptation/experiences/research/#rslive-section-refugee-support" data-rslive-fragment-redirect="true"><span id="особенности-психологической-работы-с-беженцами"></span>Особенности помощи беженцам</a>
-
-### Возможные реакции на вынужденный переезд
-
-<a href="/adaptation/experiences/research/#rslive-section-possible-reactions" data-rslive-fragment-redirect="true"><span id="синдром-беженца"></span><span id="возможные-реакции-синдром-беженца-в-исходном-материале"></span>Реакции на вынужденный переезд</a>
-
-### Что помогает на первом этапе
-
-<a href="/adaptation/experiences/research/#rslive-section-first-stage" data-rslive-fragment-redirect="true"><span id="стратегии-работы"></span>Что помогает на первом этапе</a>
-
-## Проблемы, связанные с релокацией семьи
-
-<a href="/adaptation/experiences/research/#rslive-section-family-adaptation" data-rslive-fragment-redirect="true"><span id="проблемы-связанные-с-релокацией"></span>Проблемы семейной адаптации</a>
-
-## Куда обратиться за поддержкой
-
-<a href="/adaptation/psy/support/#rslive-section-support-options" data-rslive-fragment-redirect="true"><span id="благотворительные-организации-и-поддержка"></span>Виды поддержки</a>
-
-### Срочная кризисная помощь
-
-<a href="/adaptation/psy/crisis/#rslive-section-urgent-help" data-rslive-fragment-redirect="true">Срочная кризисная помощь</a>
-
-### Бесплатная помощь на русском языке
-
-<a href="/adaptation/psy/support/#rslive-section-russian-support" data-rslive-fragment-redirect="true"><span id="user-content-fn-2"></span><span id="user-content-fnref-2"></span><span id="user-content-fn-3"></span><span id="user-content-fnref-3"></span>Бесплатная помощь на русском языке</a>
-
-### Бесплатная помощь в Сербии
-
-<a href="/adaptation/psy/support/#rslive-section-serbian-support" data-rslive-fragment-redirect="true">Бесплатная помощь в Сербии</a>
-
-### Помощь детям, молодёжи и родителям
-
-<a href="/adaptation/psy/support/#rslive-section-children-support" data-rslive-fragment-redirect="true">Помощь детям, молодёжи и родителям</a>
-
-### Помощь при насилии и преступлении
-
-<a href="/adaptation/psy/support/#rslive-section-violence-support" data-rslive-fragment-redirect="true">Помощь при насилии</a>
-
-### Государственная психиатрическая помощь
-
-<a href="/adaptation/psy/support/#rslive-section-public-psychiatry" data-rslive-fragment-redirect="true">Государственная психиатрическая помощь</a>
-
-## Поиск психолога
-
-<a href="/adaptation/psy/specialists/#rslive-section-find-specialist" data-rslive-fragment-redirect="true"><span id="поиск-психологов"></span>Поиск специалиста</a>
-
-### Как устроен каталог
-
-<a href="/adaptation/psy/specialists/#rslive-section-directory-categories" data-rslive-fragment-redirect="true">Как устроен каталог</a>
-
-### Русскоязычные психиатры в Сербии и онлайн
-
-<a href="/adaptation/psy/specialists/#rslive-section-psychiatrists" data-rslive-fragment-redirect="true">Психиатры</a>
-
-### Русскоязычные психотерапевты в Сербии и онлайн
-
-<a href="/adaptation/psy/specialists/#rslive-section-psychotherapists" data-rslive-fragment-redirect="true">Психотерапевты</a>
-
-### Русскоязычные психологи в Сербии и онлайн
-
-<a href="/adaptation/psy/specialists/#rslive-section-psychologists" data-rslive-fragment-redirect="true"><span id="русскоязычные-психологи-в-сербии"></span><span id="russkojazychnye_psixologi"></span>Психологи</a>
-
-### Проекты и профессиональные сообщества
-
-<a href="/adaptation/psy/specialists/#rslive-section-professional-communities" data-rslive-fragment-redirect="true">Профессиональные сообщества</a>
-
-### Медицинские и профессиональные источники
-
-<a href="/adaptation/psy/specialists/#rslive-section-medical-sources" data-rslive-fragment-redirect="true">Медицинские и профессиональные источники</a>
-
-### Платформы и каталоги для поиска кандидатов
-
-<a href="/adaptation/psy/specialists/#rslive-section-platforms" data-rslive-fragment-redirect="true">Платформы и каталоги</a>
-
-### Платформы и каталоги
-
-<a href="/adaptation/psy/specialists/#rslive-section-platforms" data-rslive-fragment-redirect="true">Платформы и каталоги</a>
-
-### Как выбрать специалиста
-
-<a href="/adaptation/psy/specialists/#rslive-section-choose-specialist" data-rslive-fragment-redirect="true">Выбор специалиста</a>
-
-## Психологические сообщества, каналы и блоги
-
-<a href="/adaptation/psy/support/#rslive-section-communities" data-rslive-fragment-redirect="true">Психологические сообщества</a>
-
-## Упражнения по снижению тревоги
-
-<a href="/adaptation/psy/self-help/#rslive-section-anxiety-exercises" data-rslive-fragment-redirect="true"><span id="user-content-fn-4"></span><span id="user-content-fnref-4"></span>Упражнения по снижению тревоги</a>
-
-### Телесные упражнения
-
-<a href="/adaptation/psy/self-help/#rslive-section-body-exercises" data-rslive-fragment-redirect="true">Телесные упражнения</a>
-
-### Психологические упражнения
-
-<a href="/adaptation/psy/self-help/#rslive-section-psychological-exercises" data-rslive-fragment-redirect="true">Психологические упражнения</a>
-
-### Письменные упражнения
-
-<a href="/adaptation/psy/self-help/#rslive-section-writing-exercises" data-rslive-fragment-redirect="true">Письменные упражнения</a>
-
-## Видео по теме
-
-<a href="/adaptation/psy/self-help/#rslive-section-video" data-rslive-fragment-redirect="true">Видео с упражнениями</a>
-
-## Примечания
-
-<a href="/adaptation/experiences/research/#rslive-section-sources" data-rslive-fragment-redirect="true"><span id="footnote-label"></span>Исследования и источники</a>
-
-</AccordionItem>
-</Accordion>
+Компонент не отправляет ответы на сервер, не записывает их в локальное хранилище и не требует регистрации. При перезагрузке ответы исчезают. Скачать результаты можно по собственному выбору; учитывайте, что файл содержит чувствительные сведения.
 
 <Aside type="note" title="Гайд">
   [Гайд психологического сообщества Сербии](https://longhaired-cup-9d6.notion.site/888d35e078c44d79ab3da0e3086438d9).
 </Aside>
+
+{/* Compatibility: historical heading IDs and explicit aliases for moved sections. Keep links for rslive-fragment-redirects.js, but do not display a second navigation list. */}
+<div hidden aria-hidden="true" data-pagefind-ignore>
+<a href="/adaptation/experiences/research/#rslive-section-concepts" data-rslive-fragment-redirect="true"><span id="основные-понятия"></span><span id="user-content-fn-1"></span><span id="user-content-fnref-1"></span>Основные понятия</a>
+<a href="/adaptation/experiences/research/#rslive-section-migration-statistics" data-rslive-fragment-redirect="true"><span id="статистика-переездов"></span>Статистика переездов</a>
+<a href="/adaptation/experiences/research/#rslive-section-adaptation-difficulties" data-rslive-fragment-redirect="true"><span id="трудности-адаптации"></span>Трудности адаптации</a>
+<a href="/adaptation/experiences/research/#rslive-section-culture-shock" data-rslive-fragment-redirect="true"><span id="культурный-шок"></span>Культурный шок</a>
+<a href="/adaptation/experiences/research/#rslive-section-adaptation-stages" data-rslive-fragment-redirect="true"><span id="стадии-адаптации"></span>Модели адаптации</a>
+<a href="/adaptation/experiences/research/#rslive-section-adaptation-factors" data-rslive-fragment-redirect="true"><span id="факторы-которые-облегчают-адаптацию"></span><span id="факторы-успешной-адаптации"></span>Факторы адаптации</a>
+<a href="/adaptation/experiences/research/#rslive-section-internal-factors" data-rslive-fragment-redirect="true"><span id="внутренние-факторы"></span>Внутренние факторы</a>
+<a href="/adaptation/experiences/research/#rslive-section-external-factors" data-rslive-fragment-redirect="true"><span id="внешние-факторы"></span>Внешние факторы</a>
+<a href="/adaptation/experiences/research/#rslive-section-working-with-migrants" data-rslive-fragment-redirect="true"><span id="особенности-психологической-работы-с-мигрантами"></span>Психологическая работа с мигрантами</a>
+<a href="/adaptation/experiences/research/#rslive-section-practical-tasks" data-rslive-fragment-redirect="true"><span id="практические-задачи"></span><span id="задачи-мигранта"></span>Практические задачи мигрантов</a>
+<a href="/adaptation/experiences/research/#rslive-section-common-problems" data-rslive-fragment-redirect="true"><span id="частые-проблемы"></span>Частые проблемы</a>
+<a href="/adaptation/experiences/research/#rslive-section-refugee-support" data-rslive-fragment-redirect="true"><span id="особенности-помощи-беженцам"></span><span id="особенности-психологической-работы-с-беженцами"></span>Особенности помощи беженцам</a>
+<a href="/adaptation/experiences/research/#rslive-section-possible-reactions" data-rslive-fragment-redirect="true"><span id="возможные-реакции-на-вынужденный-переезд"></span><span id="синдром-беженца"></span><span id="возможные-реакции-синдром-беженца-в-исходном-материале"></span>Реакции на вынужденный переезд</a>
+<a href="/adaptation/experiences/research/#rslive-section-first-stage" data-rslive-fragment-redirect="true"><span id="что-помогает-на-первом-этапе"></span><span id="стратегии-работы"></span>Что помогает на первом этапе</a>
+<a href="/adaptation/experiences/research/#rslive-section-family-adaptation" data-rslive-fragment-redirect="true"><span id="проблемы-связанные-с-релокацией-семьи"></span><span id="проблемы-связанные-с-релокацией"></span>Проблемы семейной адаптации</a>
+<a href="/adaptation/psy/support/#rslive-section-support-options" data-rslive-fragment-redirect="true"><span id="куда-обратиться-за-поддержкой"></span><span id="благотворительные-организации-и-поддержка"></span>Виды поддержки</a>
+<a href="/adaptation/psy/crisis/#rslive-section-urgent-help" data-rslive-fragment-redirect="true"><span id="срочная-кризисная-помощь"></span>Срочная кризисная помощь</a>
+<a href="/adaptation/psy/support/#rslive-section-russian-support" data-rslive-fragment-redirect="true"><span id="бесплатная-помощь-на-русском-языке"></span><span id="user-content-fn-2"></span><span id="user-content-fnref-2"></span><span id="user-content-fn-3"></span><span id="user-content-fnref-3"></span>Бесплатная помощь на русском языке</a>
+<a href="/adaptation/psy/support/#rslive-section-serbian-support" data-rslive-fragment-redirect="true"><span id="бесплатная-помощь-в-сербии"></span>Бесплатная помощь в Сербии</a>
+<a href="/adaptation/psy/support/#rslive-section-children-support" data-rslive-fragment-redirect="true"><span id="помощь-детям-молодёжи-и-родителям"></span>Помощь детям, молодёжи и родителям</a>
+<a href="/adaptation/psy/support/#rslive-section-violence-support" data-rslive-fragment-redirect="true"><span id="помощь-при-насилии-и-преступлении"></span>Помощь при насилии</a>
+<a href="/adaptation/psy/support/#rslive-section-public-psychiatry" data-rslive-fragment-redirect="true"><span id="государственная-психиатрическая-помощь"></span>Государственная психиатрическая помощь</a>
+<a href="/adaptation/psy/specialists/#rslive-section-find-specialist" data-rslive-fragment-redirect="true"><span id="поиск-психолога"></span><span id="поиск-психологов"></span>Поиск специалиста</a>
+<a href="/adaptation/psy/specialists/#rslive-section-directory-categories" data-rslive-fragment-redirect="true"><span id="как-устроен-каталог"></span>Как устроен каталог</a>
+<a href="/adaptation/psy/specialists/#rslive-section-psychiatrists" data-rslive-fragment-redirect="true"><span id="русскоязычные-психиатры-в-сербии-и-онлайн"></span>Психиатры</a>
+<a href="/adaptation/psy/specialists/#rslive-section-psychotherapists" data-rslive-fragment-redirect="true"><span id="русскоязычные-психотерапевты-в-сербии-и-онлайн"></span>Психотерапевты</a>
+<a href="/adaptation/psy/specialists/#rslive-section-psychologists" data-rslive-fragment-redirect="true"><span id="русскоязычные-психологи-в-сербии-и-онлайн"></span><span id="русскоязычные-психологи-в-сербии"></span><span id="russkojazychnye_psixologi"></span>Психологи</a>
+<a href="/adaptation/psy/specialists/#rslive-section-professional-communities" data-rslive-fragment-redirect="true"><span id="проекты-и-профессиональные-сообщества"></span>Профессиональные сообщества</a>
+<a href="/adaptation/psy/specialists/#rslive-section-medical-sources" data-rslive-fragment-redirect="true"><span id="медицинские-и-профессиональные-источники"></span>Медицинские и профессиональные источники</a>
+<a href="/adaptation/psy/specialists/#rslive-section-platforms" data-rslive-fragment-redirect="true"><span id="платформы-и-каталоги-для-поиска-кандидатов"></span>Платформы и каталоги</a>
+<a href="/adaptation/psy/specialists/#rslive-section-platforms" data-rslive-fragment-redirect="true"><span id="платформы-и-каталоги"></span>Платформы и каталоги</a>
+<a href="/adaptation/psy/specialists/#rslive-section-choose-specialist" data-rslive-fragment-redirect="true"><span id="как-выбрать-специалиста"></span>Выбор специалиста</a>
+<a href="/adaptation/psy/support/#rslive-section-communities" data-rslive-fragment-redirect="true"><span id="психологические-сообщества-каналы-и-блоги"></span>Психологические сообщества</a>
+<a href="/adaptation/psy/self-help/#rslive-section-anxiety-exercises" data-rslive-fragment-redirect="true"><span id="упражнения-по-снижению-тревоги"></span><span id="user-content-fn-4"></span><span id="user-content-fnref-4"></span>Упражнения по снижению тревоги</a>
+<a href="/adaptation/psy/self-help/#rslive-section-body-exercises" data-rslive-fragment-redirect="true"><span id="телесные-упражнения"></span>Телесные упражнения</a>
+<a href="/adaptation/psy/self-help/#rslive-section-psychological-exercises" data-rslive-fragment-redirect="true"><span id="психологические-упражнения"></span>Психологические упражнения</a>
+<a href="/adaptation/psy/self-help/#rslive-section-writing-exercises" data-rslive-fragment-redirect="true"><span id="письменные-упражнения"></span>Письменные упражнения</a>
+<a href="/adaptation/psy/self-help/#rslive-section-video" data-rslive-fragment-redirect="true"><span id="видео-по-теме"></span>Видео с упражнениями</a>
+<a href="/adaptation/experiences/research/#rslive-section-sources" data-rslive-fragment-redirect="true"><span id="примечания"></span><span id="footnote-label"></span>Исследования и источники</a>
+</div>
+
+[^1]: [Правительство Сербии — номера экстренных служб](https://www.srbija.gov.rs/vest/182468/od-1-januara-novi-brojevi-policije-i-hitnih-sluzbi.php).
+[^2]: Spitzer, Williams, Kroenke et al. [PHQ-9, русский бланк](https://www.ecfs.eu/sites/default/files/general-content-files/working-groups/Mental%20Health/PHQ9_Russian%20for%20Russia.pdf); [GAD-7, русский бланк](https://projectteachny.org/app/uploads/2022/07/GAD7_Russian-for-Russia.pdf). Разработаны при образовательной поддержке Pfizer; воспроизведение и распространение разрешены.
+[^3]: Kroenke et al., 2010. [Systematic review of PHQ-9 and GAD-7](https://pubmed.ncbi.nlm.nih.gov/20633738/); [PHQ/GAD instructions and scoring](https://manual.jointcommission.org/pub/BHCInstruments/RomInstr00054/instructions_PHQ.pdf).
+[^4]: University of Washington, National HIV Curriculum: [PHQ-9 — интерпретация девятого пункта](https://www.hiv.uw.edu/page/mental-health-screening/phq-9).
+[^5]: Demes, K. A., Geeraert, N. (2014). [Measures Matter: Scales for Adaptation, Cultural Distance, and Acculturation Orientation Revisited](https://repository.essex.ac.uk/6879/). Journal of Cross-Cultural Psychology, 45(1), 91–109. DOI: 10.1177/0022022113487590. Оригинал распространяется по [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); использован собственный русский перевод пунктов и подстановка Сербии в контекст принимающей страны.
+[^6]: Ооки К. А., Вачков И. В. (2022). [Русскоязычные версии кратких шкал адаптации и аккультурационных ориентаций Демес и Гираерт](https://psyjournals.ru/journals/cpp/archive/2022_n3/Ooki_Vachkov). DOI: 10.17759/cpp.2022300308. Публикация CC BY-NC 4.0.
+[^7]: [Post-migration factors and mental health outcomes in asylum-seeking and refugee populations: a systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7717836/), 2020.
+[^8]: [Influence of post-migration living difficulties on mental health among refugees and asylum seekers: A scoping-review on clinical tools](https://pubmed.ncbi.nlm.nih.gov/39049583/), 2024. Исследования преимущественно касаются беженцев и лиц, ищущих убежище; перенос результатов на эмигрантов в Сербии требует проверки.
+[^9]: [WHO-5, ВОЗ (2024)](https://www.who.int/publications/m/item/WHO-UCN-MSD-MHE-2024.01), CC BY-NC-SA 3.0 IGO.
