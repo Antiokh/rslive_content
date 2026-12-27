@@ -356,8 +356,9 @@ async function checkRentalBlacklistPoi() {
       fail(`Черный список аренды: ${name}: некорректный признак связи через редакцию`);
     }
     const responseFields = ['reviewResponse', 'reviewResponseEn', 'reviewResponseSr', 'reviewResponseDate'];
+    const scopeFields = ['reviewScope', 'reviewScopeEn', 'reviewScopeSr'];
     if (status === undefined) {
-      if (responseFields.some((key) => p[key] !== undefined)) fail(`Черный список аренды: ${name}: ответ без статуса`);
+      if ([...responseFields, ...scopeFields, 'reviewDisputePoints'].some((key) => p[key] !== undefined)) fail(`Черный список аренды: ${name}: ответ без статуса`);
       continue;
     }
     const colors = { disputed: '#e0aa24', resolved: '#37945b' };
@@ -368,6 +369,25 @@ async function checkRentalBlacklistPoi() {
     if (p.markerColor !== colors[status]) fail(`Черный список аренды: ${name}: цвет не соответствует статусу`);
     for (const key of responseFields) {
       if (typeof p[key] !== 'string' || !p[key].trim()) fail(`Черный список аренды: ${name}: отсутствует ${key}`);
+    }
+    if (scopeFields.some((key) => p[key] !== undefined)) {
+      for (const key of scopeFields) {
+        if (typeof p[key] !== 'string' || !p[key].trim()) fail(`Черный список аренды: ${name}: отсутствует ${key}`);
+      }
+    }
+    if (p.reviewDisputePoints !== undefined) {
+      const points = p.reviewDisputePoints;
+      if (!Array.isArray(points) || points.length === 0) {
+        fail(`Черный список аренды: ${name}: reviewDisputePoints должен быть непустым массивом`);
+      } else {
+        for (const [index, point] of points.entries()) {
+          for (const key of ['claim', 'response', 'claimEn', 'responseEn', 'claimSr', 'responseSr']) {
+            if (typeof point?.[key] !== 'string' || !point[key].trim()) {
+              fail(`Черный список аренды: ${name}: reviewDisputePoints[${index}].${key} отсутствует`);
+            }
+          }
+        }
+      }
     }
     const date = p.reviewResponseDate;
     if (!isDate(date) || (p.reviewDate && date < p.reviewDate)) {
