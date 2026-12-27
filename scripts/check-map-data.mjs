@@ -341,6 +341,20 @@ async function checkRentalBlacklistPoi() {
     const p = feature.properties || {};
     const name = p.name || '(без названия)';
     const status = p.reviewStatus;
+    const isDate = (date) => typeof date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(date) && !Number.isNaN(Date.parse(date)) && new Date(date).toISOString().slice(0, 10) === date;
+    for (const key of ['reviewDate', 'reviewArchiveDate']) {
+      if (p[key] !== undefined && !isDate(p[key])) fail(`Черный список аренды: ${name}: некорректная ${key}`);
+    }
+    if (p.reviewDate && p.reviewArchiveDate && p.reviewDate > p.reviewArchiveDate) fail(`Черный список аренды: ${name}: дата отзыва позднее архивной даты`);
+    for (const key of ['reviewAuthorContactUrl', 'reviewOwnerContactUrl']) {
+      if (p[key] === undefined) continue;
+      let url;
+      try { if (typeof p[key] === 'string') url = new URL(p[key]); } catch {}
+      if (!url || url.protocol !== 'https:' || url.username || url.password) fail(`Черный список аренды: ${name}: некорректный контакт ${key}`);
+    }
+    if (p.reviewOwnerContactViaEditor !== undefined && (typeof p.reviewOwnerContactViaEditor !== 'boolean' || !p.reviewOwnerContactUrl)) {
+      fail(`Черный список аренды: ${name}: некорректный признак связи через редакцию`);
+    }
     const responseFields = ['reviewResponse', 'reviewResponseEn', 'reviewResponseSr', 'reviewResponseDate'];
     if (status === undefined) {
       if (responseFields.some((key) => p[key] !== undefined)) fail(`Черный список аренды: ${name}: ответ без статуса`);
@@ -356,7 +370,7 @@ async function checkRentalBlacklistPoi() {
       if (typeof p[key] !== 'string' || !p[key].trim()) fail(`Черный список аренды: ${name}: отсутствует ${key}`);
     }
     const date = p.reviewResponseDate;
-    if (typeof date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(date) || Number.isNaN(Date.parse(date)) || new Date(date).toISOString().slice(0, 10) !== date) {
+    if (!isDate(date) || (p.reviewDate && date < p.reviewDate)) {
       fail(`Черный список аренды: ${name}: некорректная дата ответа`);
     }
   }

@@ -10,7 +10,7 @@
       "title": "Черный список квартир",
       "live_url": "https://rslive.ru/map/blacklist/",
       "summaries": [
-        "Добавили обозначения оспариваемых и урегулированных отзывов, право на ответ и порядок обращения в редакцию."
+        "Добавили обозначения оспариваемых и урегулированных отзывов, право на ответ и порядок обращения в редакцию. В карточках отдельно показываются известные даты и доступные контакты сторон."
       ]
     },
     {
@@ -18,7 +18,7 @@
       "title": "Rental blacklist",
       "live_url": "https://rslive.ru/en/rental-blacklist/",
       "summaries": [
-        "Added disputed and resolved review markers, a right of reply and instructions for contacting the editors."
+        "Added disputed and resolved review markers, a right of reply and instructions for contacting the editors. Markers show known dates and available contact options separately."
       ]
     },
     {
@@ -26,7 +26,7 @@
       "title": "Црна листа станова",
       "live_url": "https://rslive.ru/sr/crna-lista-stanova/",
       "summaries": [
-        "Додали смо ознаке оспорених и решених спорова, право на одговор и упутство за обраћање редакцији."
+        "Додали смо ознаке оспорених и решених спорова, право на одговор и упутство за обраћање редакцији. У картицама се посебно приказују познати датуми и доступни контакти страна."
       ]
     }
   ]
