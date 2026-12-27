@@ -337,6 +337,29 @@ async function checkRentalBlacklistPoi() {
   if (document.properties?.sourceId) {
     fail(`Черный список аренды: root properties.sourceId не должен содержать provider sourceId в first-party runtime copy; найден ${document.properties.sourceId}`);
   }
+  for (const feature of document.features) {
+    const p = feature.properties || {};
+    const name = p.name || '(без названия)';
+    const status = p.reviewStatus;
+    const responseFields = ['reviewResponse', 'reviewResponseEn', 'reviewResponseSr', 'reviewResponseDate'];
+    if (status === undefined) {
+      if (responseFields.some((key) => p[key] !== undefined)) fail(`Черный список аренды: ${name}: ответ без статуса`);
+      continue;
+    }
+    const colors = { disputed: '#e0aa24', resolved: '#37945b' };
+    if (!Object.hasOwn(colors, status)) {
+      fail(`Черный список аренды: ${name}: неизвестный статус ${status}`);
+      continue;
+    }
+    if (p.markerColor !== colors[status]) fail(`Черный список аренды: ${name}: цвет не соответствует статусу`);
+    for (const key of responseFields) {
+      if (typeof p[key] !== 'string' || !p[key].trim()) fail(`Черный список аренды: ${name}: отсутствует ${key}`);
+    }
+    const date = p.reviewResponseDate;
+    if (typeof date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(date) || Number.isNaN(Date.parse(date)) || new Date(date).toISOString().slice(0, 10) !== date) {
+      fail(`Черный список аренды: ${name}: некорректная дата ответа`);
+    }
+  }
   return { features: document.features.length };
 }
 

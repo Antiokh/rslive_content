@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-27",
+  "hours": 24,
+  "generated_at": "2026-12-27T14:30:00.000Z",
+  "commit_count": 1,
+  "article_count": 3,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/map/blacklist/index.mdx",
+      "title": "Черный список квартир",
+      "live_url": "https://rslive.ru/map/blacklist/",
+      "summaries": [
+        "Добавили обозначения оспариваемых и урегулированных отзывов, право на ответ и порядок обращения в редакцию."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/rental-blacklist/index.mdx",
+      "title": "Rental blacklist",
+      "live_url": "https://rslive.ru/en/rental-blacklist/",
+      "summaries": [
+        "Added disputed and resolved review markers, a right of reply and instructions for contacting the editors."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/crna-lista-stanova/index.mdx",
+      "title": "Црна листа станова",
+      "live_url": "https://rslive.ru/sr/crna-lista-stanova/",
+      "summaries": [
+        "Додали смо ознаке оспорених и решених спорова, право на одговор и упутство за обраћање редакцији."
+      ]
+    }
+  ]
+}
