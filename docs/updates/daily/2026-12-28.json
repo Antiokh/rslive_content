@@ -1,9 +1,9 @@
 {
   "date": "2026-12-28",
   "hours": 24,
-  "generated_at": "2026-12-28T17:30:40.119Z",
-  "commit_count": 9,
-  "article_count": 64,
+  "generated_at": "2026-12-28T18:43:41.053Z",
+  "commit_count": 10,
+  "article_count": 70,
   "articles": [
     {
       "repo_path": "src/content/docs/en/serbian-fortresses/index.mdx",
@@ -517,6 +517,54 @@
       "live_url": "https://rslive.ru/lifestyle/travel/rtanj/",
       "summaries": [
         "Добавили ссылку на общий раздел пеших маршрутов Сербии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/index.mdx",
+      "title": "Добродошли!",
+      "live_url": "https://rslive.ru/",
+      "summaries": [
+        "Уточнили назначение «Инструкции по Сербии»: энциклопедия для русскоязычных иммигрантов, дополненная пошаговыми инструкциями, картами и инструментами."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/about/index.mdx",
+      "title": "О проекте RSLive",
+      "live_url": "https://rslive.ru/about/",
+      "summaries": [
+        "Уточнили назначение энциклопедии и редакционные принципы: собираем, сохраняем и проверяем знания, отделяя обязательные требования от личного опыта."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/index.mdx",
+      "title": "RSLive in English",
+      "live_url": "https://rslive.ru/en/",
+      "summaries": [
+        "Clarified RSLive’s primary audience and purpose as an encyclopedia, with step-by-step guides and practical tools."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/about/index.mdx",
+      "title": "About RSLive",
+      "live_url": "https://rslive.ru/en/about/",
+      "summaries": [
+        "Clarified the encyclopedia’s purpose and how RSLive checks advice, distinguishing legal requirements from individual experience."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/index.mdx",
+      "title": "RSLive на српском",
+      "live_url": "https://rslive.ru/sr/",
+      "summaries": [
+        "Појаснили смо коме је енциклопедија намењена и како је допуњују упутства корак по корак, мапе и практични алати."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/about/index.mdx",
+      "title": "О RSLive",
+      "live_url": "https://rslive.ru/sr/about/",
+      "summaries": [
+        "Појаснили смо сврху енциклопедије и начин провере савета, уз раздвајање законских обавеза од појединачних искустава."
       ]
     }
   ]
