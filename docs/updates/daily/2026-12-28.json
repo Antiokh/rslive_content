@@ -1,9 +1,9 @@
 {
   "date": "2026-12-28",
   "hours": 24,
-  "generated_at": "2026-12-27T23:17:18.261Z",
-  "commit_count": 1,
-  "article_count": 13,
+  "generated_at": "2026-12-28T07:14:00.489Z",
+  "commit_count": 2,
+  "article_count": 16,
   "articles": [
     {
       "repo_path": "src/content/docs/en/serbian-fortresses/index.mdx",
@@ -107,6 +107,30 @@
       "live_url": "https://rslive.ru/lifestyle/travel/sremski-karlovci/",
       "summaries": [
         "Добавили маршрут по Сремски-Карловцам: центральные достопримечательности, музеи, билеты и транспорт."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/about/app/index.mdx",
+      "title": "Приложение и офлайн-режим",
+      "live_url": "https://rslive.ru/about/app/",
+      "summaries": [
+        "Объяснили, как выбрать светлую, тёмную или системную тему."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/about/app/index.mdx",
+      "title": "App and offline mode",
+      "live_url": "https://rslive.ru/en/about/app/",
+      "summaries": [
+        "Explained how to choose a light, dark or system theme."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/about/app/index.mdx",
+      "title": "Апликација и офлајн режим",
+      "live_url": "https://rslive.ru/sr/about/app/",
+      "summaries": [
+        "Објаснили смо како да изаберете светлу, тамну или системску тему."
       ]
     }
   ]
