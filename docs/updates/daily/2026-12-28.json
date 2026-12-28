@@ -1,9 +1,9 @@
 {
   "date": "2026-12-28",
   "hours": 24,
-  "generated_at": "2026-12-28T17:30:40.119Z",
-  "commit_count": 9,
-  "article_count": 64,
+  "generated_at": "2026-12-28T18:43:41.053Z",
+  "commit_count": 10,
+  "article_count": 70,
   "articles": [
     {
       "repo_path": "src/content/docs/en/serbian-fortresses/index.mdx",
@@ -517,6 +517,54 @@
       "live_url": "https://rslive.ru/lifestyle/travel/rtanj/",
       "summaries": [
         "Добавили ссылку на общий раздел пеших маршрутов Сербии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/index.mdx",
+      "title": "Добродошли!",
+      "live_url": "https://rslive.ru/",
+      "summaries": [
+        "На главной уточнили позиционирование: энциклопедия с пошаговыми инструкциями и проверкой советов из гайдов по закону и практике."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/about/index.mdx",
+      "title": "О проекте RSLive",
+      "live_url": "https://rslive.ru/about/",
+      "summaries": [
+        "Уточнили редакционные принципы: сверяем чужие советы с первичными источниками и отделяем обязательные требования от личного опыта."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/index.mdx",
+      "title": "RSLive in English",
+      "live_url": "https://rslive.ru/en/",
+      "summaries": [
+        "Clarified that RSLive offers step-by-step guides and checks external advice against laws and official guidance."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/about/index.mdx",
+      "title": "About RSLive",
+      "live_url": "https://rslive.ru/en/about/",
+      "summaries": [
+        "Explained how RSLive checks advice from other guides, distinguishing legal requirements from individual experience."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/index.mdx",
+      "title": "RSLive на српском",
+      "live_url": "https://rslive.ru/sr/",
+      "summaries": [
+        "Појаснили смо да RSLive нуди упутства корак по корак и проверава савете из других извора."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/about/index.mdx",
+      "title": "О RSLive",
+      "live_url": "https://rslive.ru/sr/about/",
+      "summaries": [
+        "Објаснили смо како RSLive проверава савете из других водича и разликује законске обавезе од појединачних искустава."
       ]
     }
   ]
