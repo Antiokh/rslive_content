@@ -1,9 +1,9 @@
 {
   "date": "2026-12-28",
   "hours": 24,
-  "generated_at": "2026-12-28T18:43:41.053Z",
-  "commit_count": 10,
-  "article_count": 70,
+  "generated_at": "2026-12-28T20:26:33.979275Z",
+  "commit_count": 11,
+  "article_count": 77,
   "articles": [
     {
       "repo_path": "src/content/docs/en/serbian-fortresses/index.mdx",
@@ -565,6 +565,62 @@
       "live_url": "https://rslive.ru/sr/about/",
       "summaries": [
         "Појаснили смо сврху енциклопедије и начин провере савета, уз раздвајање законских обавеза од појединачних искустава."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/drive/electric-vehicles/index.mdx",
+      "title": "Электровелосипеды, электросамокаты и мопеды в Сербии",
+      "live_url": "https://rslive.ru/drive/electric-vehicles/",
+      "summaries": [
+        "Добавили инструкцию по категориям электровелосипедов, самокатов, мопедов и мотоциклов: наклейки, регистрация, льготы и переходные сроки 1 февраля и 1 марта 2027 года."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/drive/toll-roads/index.mdx",
+      "title": "Платные дороги Сербии и соседних стран: TAG и Toll4All",
+      "live_url": "https://rslive.ru/drive/toll-roads/",
+      "summaries": [
+        "Добавили инструкцию по расчёту путарины, покупке и подключению TAG к Toll4All, пяти совместимым системам оплаты, скидкам и рекламациям."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/drive/index.mdx",
+      "title": "Авто- мото- вело-",
+      "live_url": "https://rslive.ru/drive/",
+      "summaries": [
+        "Добавили ссылки на инструкции по электротранспорту и оплате платных дорог."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/pdd/index.mdx",
+      "title": "ПДД и автомобильные правила Сербии: отличия от России",
+      "live_url": "https://rslive.ru/move/pdd/",
+      "summaries": [
+        "Пояснили, для каких электросамокатов нужна наклейка ABS и когда электрический велосипед относится к мопедам или мотоциклам."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/visarun/index.mdx",
+      "title": "Визаран",
+      "live_url": "https://rslive.ru/arrival/visarun/",
+      "summaries": [
+        "Объяснили, как проверять очередь, допуск по гражданству и категории транспорта на погранпереходах; отдельно разобрали Horgoš II и мост Bratoljub."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/travel/index.mdx",
+      "title": "Как добраться до Сербии",
+      "live_url": "https://rslive.ru/move/travel/",
+      "summaries": [
+        "Добавили порядок проверки погранперехода, очереди и доступности для конкретного гражданства, ссылку на расчёт дорожных платежей."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/prevoz/railway/index.mdx",
+      "title": "Поезда в Сербии: билеты, классы и направления",
+      "live_url": "https://rslive.ru/arrival/prevoz/railway/",
+      "summaries": [
+        "Добавили порядок возврата обычных, онлайн- и международных билетов, правила удержаний и рекламаций. Уточнили новый график 2026/2027 и станции Нови-Сада."
       ]
     }
   ]
