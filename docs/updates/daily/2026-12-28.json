@@ -1,9 +1,9 @@
 {
   "date": "2026-12-28",
   "hours": 24,
-  "generated_at": "2026-12-28T10:18:47+01:00",
-  "commit_count": 4,
-  "article_count": 22,
+  "generated_at": "2026-12-28T11:03:20+01:00",
+  "commit_count": 5,
+  "article_count": 44,
   "articles": [
     {
       "repo_path": "src/content/docs/en/serbian-fortresses/index.mdx",
@@ -179,6 +179,182 @@
       "live_url": "https://rslive.ru/arrival/business/suspend/",
       "summaries": [
         "Добавили пошаговую электронную подачу в APR с иллюстрациями, действия после решения и порядок разморозки."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/doo/index.mdx",
+      "title": "Открытие общества с ограниченной ответственностью (D.O.O.)",
+      "live_url": "https://rslive.ru/arrival/business/doo/",
+      "summaries": [
+        "Уточнили обязательную электронную регистрацию D.O.O., подачу через представителя из-за рубежа и договор с директором вне трудовых отношений."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/index.mdx",
+      "title": "Государство и бюрократия",
+      "live_url": "https://rslive.ru/gov/",
+      "summaries": [
+        "Добавили сроки задержания подозреваемого, права потерпевшего, порядок сообщения о преступлении и обжалования отказа прокуратуры."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/lawyer/index.mdx",
+      "title": "Юристы и адвокаты",
+      "live_url": "https://rslive.ru/gov/lawyer/",
+      "summaries": [
+        "Разграничили государственную бесплатную юридическую помощь, обязательную защиту и назначение защитника при недостатке средств."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/index.mdx",
+      "title": "Законы Республики Сербия",
+      "live_url": "https://rslive.ru/gov/law/",
+      "summaries": [
+        "Добавили защиту от дискриминации по гражданству, национальности и языку, порядок подачи жалобы и пример решения Поверенного."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/embassy/index.mdx",
+      "title": "Посольство России в Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/embassy/",
+      "summaries": [
+        "Добавили добровольный консульский учёт и оформление свидетельства на возвращение в Россию при отсутствии действующего паспорта."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/family/index.mdx",
+      "title": "Брак и семейные документы в Сербии",
+      "live_url": "https://rslive.ru/gov/family/",
+      "summaries": [
+        "Добавили порядок регистрации смерти иностранца, организацию похорон и кремации, документы для перевозки тела или праха за границу."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/inheritance/index.mdx",
+      "title": "Наследство в Сербии",
+      "live_url": "https://rslive.ru/gov/law/inheritance/",
+      "summaries": [
+        "Добавили порядок наследования в Сербии, правила для граждан России, наследственные долги, отказ от наследства и налоги."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/russian-inheritance/index.mdx",
+      "title": "Наследство в России из Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/russian-inheritance/",
+      "summaries": [
+        "Добавили инструкцию принятия наследства в России без личной поездки: заявление, доверенность, шестимесячный срок и проверка долгов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/russian-procedures/index.mdx",
+      "title": "Российские документы и административные процедуры из Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/russian-procedures/",
+      "summaries": [
+        "Добавили актуальную процедуру снятия с регистрации в России из-за рубежа, навигацию по российским документам ЗАГС, гражданству и воинскому учёту, восстановление Госуслуг, эксперимент по цифровым услугам и экстренную консульскую помощь."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/civil-disputes/index.mdx",
+      "title": "Гражданские споры и взыскание долгов в Сербии",
+      "live_url": "https://rslive.ru/gov/law/civil-disputes/",
+      "summaries": [
+        "Добавили практическую навигацию по гражданским спорам, иску, судебным расходам, обжалованию, медиации и судебным исполнителям."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/boravak/refusal/index.mdx",
+      "title": "Отказ в РВП и ПМЖ, прекращение проживания и возвращение",
+      "live_url": "https://rslive.ru/arrival/boravak/refusal/",
+      "summaries": [
+        "Добавили порядок обжалования миграционных решений, сроки жалоб, различия между РВП, ПМЖ, возвращением и запретом на въезд. Уточнили полномочия МВД и Правительства Сербии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/misdemeanors/index.mdx",
+      "title": "Правонарушения и штрафы в Сербии",
+      "live_url": "https://rslive.ru/gov/law/misdemeanors/",
+      "summaries": [
+        "Добавили инструкцию по штрафным предписаниям, судебному рассмотрению правонарушений, срокам и последствиям неуплаты."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/personal-data/index.mdx",
+      "title": "Защита персональных данных в Сербии",
+      "live_url": "https://rslive.ru/gov/law/personal-data/",
+      "summaries": [
+        "Добавили порядок запроса, исправления и удаления персональных данных, проверки правового основания обработки и подачи жалобы Поверенному."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/family/cross-border/index.mdx",
+      "title": "Международные семейные споры и дети",
+      "live_url": "https://rslive.ru/gov/family/cross-border/",
+      "summaries": [
+        "Добавили правила международных семейных споров, смены места проживания ребёнка, процедуры возвращения детей и взыскания алиментов за рубежом."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/courts/foreign-decisions/index.mdx",
+      "title": "Признание и исполнение иностранных судебных решений",
+      "live_url": "https://rslive.ru/gov/courts/foreign-decisions/",
+      "summaries": [
+        "Добавили порядок признания и исполнения иностранных решений в обеих странах, условия договора 1962 года и комплект документов суда Белграда."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/extradition/index.mdx",
+      "title": "Экстрадиция и международный розыск в Сербии",
+      "live_url": "https://rslive.ru/gov/law/extradition/",
+      "summaries": [
+        "Добавили справку об экстрадиции, уведомлениях Интерпола, праве на защиту и различии между уголовной и миграционной процедурами."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/contracts/index.mdx",
+      "title": "Договоры и исковая давность в Сербии",
+      "live_url": "https://rslive.ru/gov/law/contracts/",
+      "summaries": [
+        "Добавили правила заключения и исполнения договоров, претензий, неустойки и сроки исковой давности с примерами судебной практики."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/damages/index.mdx",
+      "title": "Возмещение ущерба и морального вреда в Сербии",
+      "live_url": "https://rslive.ru/gov/law/damages/",
+      "summaries": [
+        "Добавили основания возмещения имущественного и неимущественного вреда, доказательства, упущенную выгоду, страховые случаи и сроки."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/liquidation/index.mdx",
+      "title": "Ликвидация D.O.O. в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/liquidation/",
+      "summaries": [
+        "Дополнили действующую инструкцию по ликвидации D.O.O. различиями между добровольной ликвидацией, банкротством и принудительной ликвидацией, ответственностью участников и директора."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/copyright/index.mdx",
+      "title": "Авторские права, программный код и лицензии в Сербии",
+      "live_url": "https://rslive.ru/gov/law/copyright/",
+      "summaries": [
+        "Добавили правила авторского права, распределения прав на заказные произведения и код, депонирования, лицензий и защиты от нарушений."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/trademarks-patents/index.mdx",
+      "title": "Товарные знаки, патенты и промышленный дизайн в Сербии",
+      "live_url": "https://rslive.ru/gov/law/trademarks-patents/",
+      "summaries": [
+        "Добавили порядок поиска и регистрации товарных знаков, патентов и промышленного дизайна, сроки защиты и официальные реестры."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/reputation/index.mdx",
+      "title": "Честь, достоинство и деловая репутация в Сербии",
+      "live_url": "https://rslive.ru/gov/law/reputation/",
+      "summaries": [
+        "Добавили защиту чести и деловой репутации, различие между критикой и ложными сведениями, право на ответ и исправление, судебную практику."
       ]
     }
   ]
