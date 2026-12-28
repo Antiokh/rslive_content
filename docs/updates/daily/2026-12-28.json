@@ -1,9 +1,9 @@
 {
   "date": "2026-12-28",
   "hours": 24,
-  "generated_at": "2026-12-28T20:26:33.979275Z",
-  "commit_count": 11,
-  "article_count": 77,
+  "generated_at": "2026-12-28T20:57:31.743125Z",
+  "commit_count": 12,
+  "article_count": 88,
   "articles": [
     {
       "repo_path": "src/content/docs/en/serbian-fortresses/index.mdx",
@@ -252,7 +252,8 @@
       "title": "Законы Республики Сербия",
       "live_url": "https://rslive.ru/gov/law/",
       "summaries": [
-        "Добавили защиту от дискриминации по гражданству, национальности и языку, порядок подачи жалобы и пример решения Поверенного."
+        "Добавили защиту от дискриминации по гражданству, национальности и языку, порядок подачи жалобы и пример решения Поверенного.",
+        "Добавили ссылку на инструкцию о правах при контакте с полицией."
       ]
     },
     {
@@ -260,7 +261,8 @@
       "title": "Посольство России в Сербии",
       "live_url": "https://rslive.ru/adaptation/russians/embassy/",
       "summaries": [
-        "Добавили добровольный консульский учёт и оформление свидетельства на возвращение в Россию при отсутствии действующего паспорта."
+        "Добавили добровольный консульский учёт и оформление свидетельства на возвращение в Россию при отсутствии действующего паспорта.",
+        "Расширили инструкции по консульскому учёту, утрате загранпаспорта и бесплатному СНВ, его срокам и транзиту."
       ]
     },
     {
@@ -596,7 +598,8 @@
       "title": "ПДД и автомобильные правила Сербии: отличия от России",
       "live_url": "https://rslive.ru/move/pdd/",
       "summaries": [
-        "Пояснили, для каких электросамокатов нужна наклейка ABS и когда электрический велосипед относится к мопедам или мотоциклам."
+        "Пояснили, для каких электросамокатов нужна наклейка ABS и когда электрический велосипед относится к мопедам или мотоциклам.",
+        "Добавили ссылку на права при контакте с полицией и порядок обжалования."
       ]
     },
     {
@@ -612,7 +615,8 @@
       "title": "Как добраться до Сербии",
       "live_url": "https://rslive.ru/move/travel/",
       "summaries": [
-        "Добавили порядок проверки погранперехода, очереди и доступности для конкретного гражданства, ссылку на расчёт дорожных платежей."
+        "Добавили порядок проверки погранперехода, очереди и доступности для конкретного гражданства, ссылку на расчёт дорожных платежей.",
+        "Добавили ссылку на оформление СНВ и условия транзита при утрате паспорта."
       ]
     },
     {
@@ -621,6 +625,94 @@
       "live_url": "https://rslive.ru/arrival/prevoz/railway/",
       "summaries": [
         "Добавили порядок возврата обычных, онлайн- и международных билетов, правила удержаний и рекламаций. Уточнили новый график 2026/2027 и станции Нови-Сада."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/cef/index.mdx",
+      "title": "ЭЦП, картицы, читач, челик",
+      "live_url": "https://rslive.ru/adaptation/cef/",
+      "summaries": [
+        "Обновили версии Čelik и TrustEdgeID до декабрьского выпуска, порядок чтения карточек иностранцев и условия выдачи электронного сертификата."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/eid/index.mdx",
+      "title": "Портал eID",
+      "live_url": "https://rslive.ru/adaptation/eid/",
+      "summaries": [
+        "Уточнили вход в электронные услуги APR через eID и порядок авторизации."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/boravak/index.mdx",
+      "title": "РВП и ВНЖ в Сербии",
+      "live_url": "https://rslive.ru/arrival/boravak/",
+      "summaries": [
+        "Добавили ссылку на порядок восстановления российского загранпаспорта."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/accounting/index.mdx",
+      "title": "Как выбрать и сменить бухгалтера в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/accounting/",
+      "summaries": [
+        "Пояснили делегирование электронного доступа бухгалтеру и отзыв полномочий."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/register/index.mdx",
+      "title": "Регистрация бизнеса в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/register/",
+      "summaries": [
+        "Уточнили переход электронных услуг APR на eID."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/post/index.mdx",
+      "title": "Почта, международные посылки и таможня",
+      "live_url": "https://rslive.ru/arrival/post/",
+      "summaries": [
+        "Добавили ePoštar, порядок электронного вручения и ограничения для получателей с EBS."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/police/index.mdx",
+      "title": "Полиция: проверка документов, досмотр и задержание",
+      "live_url": "https://rslive.ru/gov/law/police/",
+      "summaries": [
+        "Добавили инструкцию по проверке документов, досмотру, задержанию и жалобам, включая коммунальную милицию и контакты Кральева."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/taxes/borovak/index.mdx",
+      "title": "Госпошлины за РВП",
+      "live_url": "https://rslive.ru/gov/taxes/borovak/",
+      "summaries": [
+        "Добавили порядок возврата ошибочно перечисленной пошлины через JUM и отдельный порядок для платежей МВД."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/taxes/eporezi/index.mdx",
+      "title": "Портал ePorezi",
+      "live_url": "https://rslive.ru/gov/taxes/eporezi/",
+      "summaries": [
+        "Добавили инструкции по выдаче и отзыву полномочий бухгалтера через ePorezi или форму PEP."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/euprava/index.mdx",
+      "title": "Портал eUprava (сербские Госуслуги)",
+      "live_url": "https://rslive.ru/integration/euprava/",
+      "summaries": [
+        "Уточнили электронное вручение корреспонденции ePoštar и его отличие от eSanduče."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/map/prevodioci/index.mdx",
+      "title": "Судебные переводчики",
+      "live_url": "https://rslive.ru/map/prevodioci/",
+      "summaries": [
+        "Добавили государственные тарифы судебных переводчиков с мая 2026 года и порядок расчёта стоимости."
       ]
     }
   ]
