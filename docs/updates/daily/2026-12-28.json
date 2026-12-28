@@ -524,7 +524,7 @@
       "title": "Добродошли!",
       "live_url": "https://rslive.ru/",
       "summaries": [
-        "На главной уточнили позиционирование: энциклопедия с пошаговыми инструкциями и проверкой советов из гайдов по закону и практике."
+        "Уточнили назначение «Инструкции по Сербии»: энциклопедия для русскоязычных иммигрантов, дополненная пошаговыми инструкциями, картами и инструментами."
       ]
     },
     {
@@ -532,7 +532,7 @@
       "title": "О проекте RSLive",
       "live_url": "https://rslive.ru/about/",
       "summaries": [
-        "Уточнили редакционные принципы: сверяем чужие советы с первичными источниками и отделяем обязательные требования от личного опыта."
+        "Уточнили назначение энциклопедии и редакционные принципы: собираем, сохраняем и проверяем знания, отделяя обязательные требования от личного опыта."
       ]
     },
     {
@@ -540,7 +540,7 @@
       "title": "RSLive in English",
       "live_url": "https://rslive.ru/en/",
       "summaries": [
-        "Clarified that RSLive offers step-by-step guides and checks external advice against laws and official guidance."
+        "Clarified RSLive’s primary audience and purpose as an encyclopedia, with step-by-step guides and practical tools."
       ]
     },
     {
@@ -548,7 +548,7 @@
       "title": "About RSLive",
       "live_url": "https://rslive.ru/en/about/",
       "summaries": [
-        "Explained how RSLive checks advice from other guides, distinguishing legal requirements from individual experience."
+        "Clarified the encyclopedia’s purpose and how RSLive checks advice, distinguishing legal requirements from individual experience."
       ]
     },
     {
@@ -556,7 +556,7 @@
       "title": "RSLive на српском",
       "live_url": "https://rslive.ru/sr/",
       "summaries": [
-        "Појаснили смо да RSLive нуди упутства корак по корак и проверава савете из других извора."
+        "Појаснили смо коме је енциклопедија намењена и како је допуњују упутства корак по корак, мапе и практични алати."
       ]
     },
     {
@@ -564,7 +564,7 @@
       "title": "О RSLive",
       "live_url": "https://rslive.ru/sr/about/",
       "summaries": [
-        "Објаснили смо како RSLive проверава савете из других водича и разликује законске обавезе од појединачних искустава."
+        "Појаснили смо сврху енциклопедије и начин провере савета, уз раздвајање законских обавеза од појединачних искустава."
       ]
     }
   ]
