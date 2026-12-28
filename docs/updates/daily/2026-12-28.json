@@ -1,9 +1,9 @@
 {
   "date": "2026-12-28",
   "hours": 24,
-  "generated_at": "2026-12-28T07:14:00.489Z",
-  "commit_count": 2,
-  "article_count": 16,
+  "generated_at": "2026-12-28T07:56:46.501Z",
+  "commit_count": 3,
+  "article_count": 20,
   "articles": [
     {
       "repo_path": "src/content/docs/en/serbian-fortresses/index.mdx",
@@ -131,6 +131,38 @@
       "live_url": "https://rslive.ru/sr/about/app/",
       "summaries": [
         "Објаснили смо како да изаберете светлу, тамну или системску тему."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/familiar-foods/index.mdx",
+      "title": "Привычные продукты в Сербии: чем заменить и где купить",
+      "live_url": "https://rslive.ru/lifestyle/familiar-foods/",
+      "summaries": [
+        "Добавили конкретные марки творога, сметаны, кефира, круп, хлеба, рыбы, сгущёнки, кваса, полуфабрикатов и сладостей; пояснили различия местных аналогов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/map/familiar-foods/index.mdx",
+      "title": "Где искать привычные продукты в Белграде и Нови-Саде",
+      "live_url": "https://rslive.ru/map/familiar-foods/",
+      "summaries": [
+        "Добавили примеры ассортимента отдельных филиалов и ссылки на их каталоги."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/map/cuisine/index.mdx",
+      "title": "Национальные кухни Белграда",
+      "live_url": "https://rslive.ru/map/cuisine/",
+      "summaries": [
+        "Добавили на карту Big Daddy Smash Burgers, Panda Wok и Cattarissimo Gelato & Cakes."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/coffee-bakeries-desserts/index.mdx",
+      "title": "Кофе, пекарни и десерты в Белграде",
+      "live_url": "https://rslive.ru/lifestyle/coffee-bakeries-desserts/",
+      "summaries": [
+        "Добавили Cattarissimo у Вуковог споменика: итальянское джелато, сорбеты, торты и пирожные."
       ]
     }
   ]
