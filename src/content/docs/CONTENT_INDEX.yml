@@ -2466,6 +2466,17 @@ pages:
       - "the request is about: Serbian as a foreign language, language support for pupils, Russian as a second foreign language and school adaptation experiences."
       - "information is needed about “Languages and children's adaptation at school”"
     anchors: []
+  - url: "/en/serbian-fortresses/"
+    title: "Fortresses of Serbia: where to go and what to combine"
+    locale: "en"
+    description: "A practical guide to Serbian fortresses, regional itineraries and checking current access."
+    keywords: ["Serbian fortresses", "Golubac", "Smederevo", "Ram", "Petrovaradin", "Niš Fortress", "Maglič", "Stari Ras"]
+    tags: ["английский", "Serbian fortresses", "Golubac", "Smederevo", "Ram", "Petrovaradin", "Niš Fortress", "Maglič", "Stari Ras"]
+    aliases: []
+    link_when:
+      - "the request is about: A practical guide to Serbian fortresses, regional itineraries and checking current access."
+      - "information is needed about “Fortresses of Serbia: where to go and what to combine”"
+    anchors: []
   - url: "/en/serbian-spa-resorts/"
     title: "Serbian spas and thermal resorts"
     locale: "en"
@@ -2475,6 +2486,28 @@ pages:
     link_when:
       - "the request is about: Map: Serbian spas and thermal resorts."
       - "information is needed about “Serbian spas and thermal resorts”"
+    anchors: []
+  - url: "/en/serbian-wine-regions/"
+    title: "Serbian wine regions: planning wine tastings"
+    locale: "en"
+    description: "A practical guide to Serbian wine regions, grape varieties, winery bookings and safe transport for tastings."
+    keywords: ["Serbian wineries", "Serbian wine regions", "Fruška Gora wine", "Šumadija wine", "Župa wine", "Negotin wine", "Prokupac", "Tamjanika"]
+    tags: ["английский", "Serbian wineries", "Serbian wine regions", "Fruška Gora wine", "Šumadija wine", "Župa wine", "Negotin wine", "Prokupac", "Tamjanika"]
+    aliases: []
+    link_when:
+      - "the request is about: A practical guide to Serbian wine regions, grape varieties, winery bookings and safe transport for tastings."
+      - "information is needed about “Serbian wine regions: planning wine tastings”"
+    anchors: []
+  - url: "/en/short-nature-trips/"
+    title: "Short nature trips in Serbia"
+    locale: "en"
+    description: "Practical short trips to Zavoj Lake, Petnica Cave, Vujan, Bela Crkva lakes, Sirogojno and the Šargan Eight railway."
+    keywords: ["Zavoj Lake", "Zavojsko jezero", "Petnica Cave", "Vujan", "Sirogojno", "Šargan Eight", "Mokra Gora", "Serbia day trips"]
+    tags: ["английский", "Zavoj Lake", "Zavojsko jezero", "Petnica Cave", "Vujan", "Sirogojno", "Šargan Eight", "Mokra Gora", "Serbia day trips"]
+    aliases: []
+    link_when:
+      - "the request is about: Practical short trips to Zavoj Lake, Petnica Cave, Vujan, Bela Crkva lakes, Sirogojno and the Šargan Eight railway."
+      - "information is needed about “Short nature trips in Serbia”"
     anchors: []
   - url: "/en/solidarity-with-baric/"
     title: "Solidarity with Barič: how Serbia’s Russian-speaking community is helping"
@@ -2516,6 +2549,28 @@ pages:
     link_when:
       - "the request is about: City trips, historical monuments, national parks and regions of Serbia: planning routes and practical travel considerations."
       - "information is needed about “Travelling in Serbia”"
+    anchors: []
+  - url: "/en/winter-in-serbia/"
+    title: "Winter in Serbia: where to go for snow and skiing"
+    locale: "en"
+    description: "How to choose a Serbian winter resort by checking actual slope and lift operations rather than relying on the calendar."
+    keywords: ["winter Serbia", "skiing Serbia", "Kopaonik", "Tornik", "Zlatibor skiing", "Divčibare skiing", "Stara Planina skiing"]
+    tags: ["английский", "winter Serbia", "skiing Serbia", "Kopaonik", "Tornik", "Zlatibor skiing", "Divčibare skiing", "Stara Planina skiing"]
+    aliases: []
+    link_when:
+      - "the request is about: How to choose a Serbian winter resort by checking actual slope and lift operations rather than relying on the calendar."
+      - "information is needed about “Winter in Serbia: where to go for snow and skiing”"
+    anchors: []
+  - url: "/en/yugoslav-memorials/"
+    title: "Yugoslav monuments: memorial architecture in Serbia"
+    locale: "en"
+    description: "A documented catalogue of Serbian memorial architecture, creators, dates, commemorative context and visiting advice."
+    keywords: ["Yugoslav monuments", "spomenik Serbia", "Kadinjača", "Avala", "Čačak memorial", "Staro Sajmište", "memorial architecture"]
+    tags: ["английский", "Yugoslav monuments", "spomenik Serbia", "Kadinjača", "Avala", "Čačak memorial", "Staro Sajmište", "memorial architecture"]
+    aliases: []
+    link_when:
+      - "the request is about: A documented catalogue of Serbian memorial architecture, creators, dates, commemorative context and visiting advice."
+      - "information is needed about “Yugoslav monuments: memorial architecture in Serbia”"
     anchors: []
   - url: "/gov/"
     title: "Государство и бюрократия"
@@ -3749,6 +3804,19 @@ pages:
       - "запрос связан с темой: Маршруты по городам, историческим памятникам, национальным паркам и регионам Сербии: как спланировать поездку и что учитывать в дороге."
       - "нужна информация по теме «Путешествия по Сербии»"
     anchors: []
+  - url: "/lifestyle/travel/avala-kosmaj/"
+    title: "Авала и Космай: короткий выезд из Белграда"
+    description: "Сравнение Авалы и Космая для поездки на полдня или день: как добраться без машины, какие маршруты PSS выбрать, что смотреть и когда удобнее автомобиль."
+    keywords: ["Авала", "Космай", "Avala", "Kosmaj", "куда поехать из Белграда", "поход из Белграда", "пешие маршруты Белград", "Avalski toranj"]
+    tags: ["жизнь в Сербии", "Авала", "Космай", "Avala", "Kosmaj", "куда поехать из Белграда", "поход из Белграда", "пешие маршруты Белград", "Avalski toranj"]
+    aliases: []
+    link_when:
+      - "нужно выбрать короткий природный выезд из Белграда"
+      - "сравниваются Авала и Космай"
+      - "нужен пеший маршрут рядом с Белградом"
+      - "запрос связан с темой: Сравнение Авалы и Космая для поездки на полдня или день: как добраться без машины, какие маршруты PSS выбрать, что смотреть и когда удобнее автомобиль."
+      - "нужна информация по теме «Авала и Космай: короткий выезд из Белграда»"
+    anchors: []
   - url: "/lifestyle/travel/banje/"
     title: "Бани Сербии: куда ехать за термами и спокойным отдыхом"
     description: "Практический обзор сербских бань как туристических направлений: где находятся, чем отличаются по инфраструктуре и с чем совместить поездку."
@@ -3780,6 +3848,16 @@ pages:
     link_when:
       - "запрос связан с темой: Практический обзор крепостей Сербии с привязкой к городам и региональным маршрутам: что можно посмотреть по пути и где проверять текущий доступ."
       - "нужна информация по теме «Крепости Сербии: куда ехать и с чем совмещать»"
+    anchors: []
+  - url: "/lifestyle/travel/fruska-gora-hiking/"
+    title: "Фрушка-гора: пешие маршруты"
+    description: "Все 23 рекомендованных кольцевых маршрута национального парка Фрушка-гора: длина, набор высоты, ориентиры старта, GPX/KMZ и транспорт."
+    keywords: ["Фрушка гора пешие маршруты", "Fruška gora pešačke staze", "GPX Фрушка гора", "Стражилово", "Иришки венац", "Поповица", "хайкинг Воеводина"]
+    tags: ["жизнь в Сербии", "Фрушка гора пешие маршруты", "Fruška gora pešačke staze", "GPX Фрушка гора", "Стражилово", "Иришки венац", "Поповица", "хайкинг Воеводина"]
+    aliases: []
+    link_when:
+      - "запрос связан с темой: Все 23 рекомендованных кольцевых маршрута национального парка Фрушка-гора: длина, набор высоты, ориентиры старта, GPX/KMZ и транспорт."
+      - "нужна информация по теме «Фрушка-гора: пешие маршруты»"
     anchors: []
   - url: "/lifestyle/travel/fruska-gora-sremski-karlovci/"
     title: "Фрушка-гора и Сремски-Карловци"
@@ -3856,6 +3934,16 @@ pages:
     link_when:
       - "запрос связан с темой: Маршрут по Южному Банату на один или два дня: Вршац, Вршачки-Брег, озёра Бела-Црквы и правила поездки в Делиблатскую песчару после пожаров 2026 года."
       - "нужна информация по теме «Южный Банат: Вршац, Бела-Црква и Делиблатская песчара»"
+    anchors: []
+  - url: "/lifestyle/travel/sremski-karlovci/"
+    title: "Сремски-Карловци: что посмотреть за день"
+    description: "Пешеходный маршрут по Сремским-Карловцам на несколько часов или целый день: исторический центр, музеи, Капелла мира, смотровая площадка, билеты, карта и транспорт."
+    keywords: ["Сремски Карловци достопримечательности", "Sremski Karlovci", "Сремские Карловцы", "Карловацкая гимназия", "Капелла мира", "музеи Сремски Карловци"]
+    tags: ["жизнь в Сербии", "Сремски Карловци достопримечательности", "Sremski Karlovci", "Сремские Карловцы", "Карловацкая гимназия", "Капелла мира", "музеи Сремски Карловци"]
+    aliases: []
+    link_when:
+      - "запрос связан с темой: Пешеходный маршрут по Сремским-Карловцам на несколько часов или целый день: исторический центр, музеи, Капелла мира, смотровая площадка, билеты, карта и транспорт."
+      - "нужна информация по теме «Сремски-Карловци: что посмотреть за день»"
     anchors: []
   - url: "/lifestyle/travel/stari-ras-novi-pazar/"
     title: "Стари-Рас, Нови-Пазар и Пештер"
@@ -4683,6 +4771,17 @@ pages:
       - "упит је о теми: Српски као страни језик, језичка подршка ученицима, руски као други страни језик и искуство прилагођавања у школи."
       - "потребне су информације о теми „Језици и прилагођавање детета у школи“"
     anchors: []
+  - url: "/sr/jugoslovenski-spomenici/"
+    title: "Споменици Југославије: меморијална архитектура Србије"
+    locale: "sr"
+    description: "Проверљив каталог меморијалне архитектуре XX века у Србији: аутори, датуми, посвете и савети за посету."
+    keywords: ["споменици Југославије", "споменик Србија", "Кадињача", "Авала", "Чачак меморијал", "Старо сајмиште", "меморијална архитектура"]
+    tags: ["сербский", "споменици Југославије", "споменик Србија", "Кадињача", "Авала", "Чачак меморијал", "Старо сајмиште", "меморијална архитектура"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Проверљив каталог меморијалне архитектуре XX века у Србији: аутори, датуми, посвете и савети за посету."
+      - "потребне су информације о теми „Споменици Југославије: меморијална архитектура Србије“"
+    anchors: []
   - url: "/sr/kd2025/"
     title: "КД 2025: замена шифара делатности у 2027. години"
     locale: "sr"
@@ -4693,6 +4792,17 @@ pages:
     link_when:
       - "упит је о теми: Прелазак са КД 2010 на КД 2025, аутоматско усклађивање АПР-а, бесплатна корекција, рокови и ризик раста паушалне основице."
       - "потребне су информације о теми „КД 2025: замена шифара делатности у 2027. години“"
+    anchors: []
+  - url: "/sr/kratki-izleti-u-prirodu/"
+    title: "Кратки излети у природу по Србији"
+    locale: "sr"
+    description: "Практичан избор кратких излета до Завојског језера, Петничке пећине, Вујана, Белоцркванских језера, Сирогојна и Шарганске осмице."
+    keywords: ["Завојско језеро", "Петничка пећина", "Вујан", "Сирогојно", "Шарганска осмица", "Мокра гора", "излети Србија"]
+    tags: ["сербский", "Завојско језеро", "Петничка пећина", "Вујан", "Сирогојно", "Шарганска осмица", "Мокра гора", "излети Србија"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Практичан избор кратких излета до Завојског језера, Петничке пећине, Вујана, Белоцркванских језера, Сирогојна и Шарганске осмице."
+      - "потребне су информације о теми „Кратки излети у природу по Србији“"
     anchors: []
   - url: "/sr/mape/"
     title: "Мапе Србије"
@@ -5068,6 +5178,17 @@ pages:
       - "упит је о теми: Мапа: Судски тумачи за руски језик."
       - "потребне су информације о теми „Судски тумачи за руски језик“"
     anchors: []
+  - url: "/sr/tvrdjave-srbije/"
+    title: "Тврђаве Србије: куда ићи и са чиме спојити посету"
+    locale: "sr"
+    description: "Практичан преглед тврђава Србије, регионалних маршрута и провере актуелног приступа."
+    keywords: ["тврђаве Србије", "Голубац", "Смедерево", "Рам", "Петроварадин", "Нишка тврђава", "Маглич", "Стари Рас"]
+    tags: ["сербский", "тврђаве Србије", "Голубац", "Смедерево", "Рам", "Петроварадин", "Нишка тврђава", "Маглич", "Стари Рас"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Практичан преглед тврђава Србије, регионалних маршрута и провере актуелног приступа."
+      - "потребне су информације о теми „Тврђаве Србије: куда ићи и са чиме спојити посету“"
+    anchors: []
   - url: "/sr/uprava-za-strance/"
     title: "Управа за странце: адресе и контакти"
     locale: "sr"
@@ -5086,6 +5207,17 @@ pages:
     link_when:
       - "нужна страница пользователя Petro в сербской редакции"
       - "потребне су информације о теми „petro“"
+    anchors: []
+  - url: "/sr/vinski-regioni-srbije/"
+    title: "Вински региони Србије: како планирати дегустације"
+    locale: "sr"
+    description: "Практичан водич кроз винске регионе Србије, сорте грожђа, заказивање посета винаријама и безбедан превоз."
+    keywords: ["винарије Србије", "вински региони Србије", "Фрушка гора вино", "Шумадија вино", "Жупа вино", "Неготин вино", "прокупац", "тамјаника"]
+    tags: ["сербский", "винарије Србије", "вински региони Србије", "Фрушка гора вино", "Шумадија вино", "Жупа вино", "Неготин вино", "прокупац", "тамјаника"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Практичан водич кроз винске регионе Србије, сорте грожђа, заказивање посета винаријама и безбедан превоз."
+      - "потребне су информације о теми „Вински региони Србије: како планирати дегустације“"
     anchors: []
   - url: "/sr/zaposljavanje-stranaca/"
     title: "Како запослити страног радника у Србији"
@@ -5114,6 +5246,17 @@ pages:
       - "треба проверити да ли предузетник може касније да постане запослен код истог налогодавца"
       - "упит је о теми: Корак-по-корак прелазак са јединствене дозволе по основу samozapošljavanje на радни однос: сагласност NSZ, PPZ, CROSO, B2B прелаз, Test samostalnosti и већ обављени рад."
       - "потребне су информације о теми „Како прећи са предузетника на радни однос у Србији“"
+    anchors: []
+  - url: "/sr/zimska-srbija/"
+    title: "Зимска Србија: куда ићи на снег и скијање"
+    locale: "sr"
+    description: "Како изабрати зимско одредиште у Србији према стварном раду стаза и жичара, а не само према календару."
+    keywords: ["зима Србија", "скијање Србија", "Копаоник", "Торник", "Златибор скијање", "Дивчибаре скијање", "Стара планина скијање"]
+    tags: ["сербский", "зима Србија", "скијање Србија", "Копаоник", "Торник", "Златибор скијање", "Дивчибаре скијање", "Стара планина скијање"]
+    aliases: []
+    link_when:
+      - "упит је о теми: Како изабрати зимско одредиште у Србији према стварном раду стаза и жичара, а не само према календару."
+      - "потребне су информације о теми „Зимска Србија: куда ићи на снег и скијање“"
     anchors: []
   - url: "/uplatnica/"
     title: "Форма платёжки (Uplatnica)"

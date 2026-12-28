@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-28",
+  "hours": 24,
+  "generated_at": "2026-12-28T07:14:00.489Z",
+  "commit_count": 2,
+  "article_count": 16,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/en/serbian-fortresses/index.mdx",
+      "title": "Fortresses of Serbia: where to go and what to combine",
+      "live_url": "https://rslive.ru/en/serbian-fortresses/",
+      "summaries": [
+        "Added the English guide to Serbian fortresses, regional itineraries and practical visiting advice."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/serbian-wine-regions/index.mdx",
+      "title": "Serbian wine regions: planning wine tastings",
+      "live_url": "https://rslive.ru/en/serbian-wine-regions/",
+      "summaries": [
+        "Added the English guide to Serbian wine regions, winery visits and tasting logistics."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/short-nature-trips/index.mdx",
+      "title": "Short nature trips in Serbia",
+      "live_url": "https://rslive.ru/en/short-nature-trips/",
+      "summaries": [
+        "Added the English guide to short nature trips, lakes, trails and open-air museums."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/winter-in-serbia/index.mdx",
+      "title": "Winter in Serbia: where to go for snow and skiing",
+      "live_url": "https://rslive.ru/en/winter-in-serbia/",
+      "summaries": [
+        "Added the English guide to winter destinations, ski centres and checking slope conditions."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/yugoslav-memorials/index.mdx",
+      "title": "Yugoslav monuments: memorial architecture in Serbia",
+      "live_url": "https://rslive.ru/en/yugoslav-memorials/",
+      "summaries": [
+        "Added the English guide to Yugoslav memorial architecture, its history and visitor routes."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/tvrdjave-srbije/index.mdx",
+      "title": "Тврђаве Србије: куда ићи и са чиме спојити посету",
+      "live_url": "https://rslive.ru/sr/tvrdjave-srbije/",
+      "summaries": [
+        "Додали смо водич на српском о тврђавама, регионалним рутама и планирању посета."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/vinski-regioni-srbije/index.mdx",
+      "title": "Вински региони Србије: како планирати дегустације",
+      "live_url": "https://rslive.ru/sr/vinski-regioni-srbije/",
+      "summaries": [
+        "Додали смо водич на српском о винским регионима, посетама винаријама и дегустацијама."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/kratki-izleti-u-prirodu/index.mdx",
+      "title": "Кратки излети у природу по Србији",
+      "live_url": "https://rslive.ru/sr/kratki-izleti-u-prirodu/",
+      "summaries": [
+        "Додали смо водич на српском о кратким излетима у природу, језерима, стазама и музејима на отвореном."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/zimska-srbija/index.mdx",
+      "title": "Зимска Србија: куда ићи на снег и скијање",
+      "live_url": "https://rslive.ru/sr/zimska-srbija/",
+      "summaries": [
+        "Додали смо водич на српском о зимским одредиштима, скијалиштима и провери стања стаза."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/jugoslovenski-spomenici/index.mdx",
+      "title": "Споменици Југославије: меморијална архитектура Србије",
+      "live_url": "https://rslive.ru/sr/jugoslovenski-spomenici/",
+      "summaries": [
+        "Додали смо водич на српском о југословенској меморијалној архитектури, историји и рутама за посету."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/avala-kosmaj/index.mdx",
+      "title": "Авала и Космай: короткий выезд из Белграда",
+      "live_url": "https://rslive.ru/lifestyle/travel/avala-kosmaj/",
+      "summaries": [
+        "Добавили путеводитель по Авале и Космаю: транспорт, маркированные тропы, GPX и мемориалы."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/fruska-gora-hiking/index.mdx",
+      "title": "Фрушка-гора: пешие маршруты",
+      "live_url": "https://rslive.ru/lifestyle/travel/fruska-gora-hiking/",
+      "summaries": [
+        "Добавили отдельный справочник пеших маршрутов Фрушки-горы с транспортом, официальными треками и планированием походов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/sremski-karlovci/index.mdx",
+      "title": "Сремски-Карловци: что посмотреть за день",
+      "live_url": "https://rslive.ru/lifestyle/travel/sremski-karlovci/",
+      "summaries": [
+        "Добавили маршрут по Сремски-Карловцам: центральные достопримечательности, музеи, билеты и транспорт."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/about/app/index.mdx",
+      "title": "Приложение и офлайн-режим",
+      "live_url": "https://rslive.ru/about/app/",
+      "summaries": [
+        "Объяснили, как выбрать светлую, тёмную или системную тему."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/about/app/index.mdx",
+      "title": "App and offline mode",
+      "live_url": "https://rslive.ru/en/about/app/",
+      "summaries": [
+        "Explained how to choose a light, dark or system theme."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/about/app/index.mdx",
+      "title": "Апликација и офлајн режим",
+      "live_url": "https://rslive.ru/sr/about/app/",
+      "summaries": [
+        "Објаснили смо како да изаберете светлу, тамну или системску тему."
+      ]
+    }
+  ]
+}

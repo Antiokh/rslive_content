@@ -1,9 +1,9 @@
 {
   "date": "2026-12-27",
   "hours": 24,
-  "generated_at": "2026-12-27T22:52:00.148Z",
-  "commit_count": 2,
-  "article_count": 6,
+  "generated_at": "2026-12-27T14:30:00.000Z",
+  "commit_count": 1,
+  "article_count": 3,
   "articles": [
     {
       "repo_path": "src/content/docs/map/blacklist/index.mdx",
@@ -27,30 +27,6 @@
       "live_url": "https://rslive.ru/sr/crna-lista-stanova/",
       "summaries": [
         "Додали смо ознаке оспорених и решених спорова, право на одговор и упутство за обраћање редакцији. У картицама се посебно приказују познати датуми и доступни контакти страна."
-      ]
-    },
-    {
-      "repo_path": "src/content/docs/about/app/index.mdx",
-      "title": "Приложение и офлайн-режим",
-      "live_url": "https://rslive.ru/about/app/",
-      "summaries": [
-        "Объяснили, как выбрать светлую, тёмную или системную тему."
-      ]
-    },
-    {
-      "repo_path": "src/content/docs/en/about/app/index.mdx",
-      "title": "App and offline mode",
-      "live_url": "https://rslive.ru/en/about/app/",
-      "summaries": [
-        "Explained how to choose a light, dark or system theme."
-      ]
-    },
-    {
-      "repo_path": "src/content/docs/sr/about/app/index.mdx",
-      "title": "Апликација и офлајн режим",
-      "live_url": "https://rslive.ru/sr/about/app/",
-      "summaries": [
-        "Објаснили смо како да изаберете светлу, тамну или системску тему."
       ]
     }
   ]
