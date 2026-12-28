@@ -1,9 +1,9 @@
 {
   "date": "2026-12-28",
   "hours": 24,
-  "generated_at": "2026-12-28T07:56:46.501Z",
-  "commit_count": 3,
-  "article_count": 20,
+  "generated_at": "2026-12-28T10:40:05+01:00",
+  "commit_count": 4,
+  "article_count": 25,
   "articles": [
     {
       "repo_path": "src/content/docs/en/serbian-fortresses/index.mdx",
@@ -163,6 +163,46 @@
       "live_url": "https://rslive.ru/lifestyle/coffee-bakeries-desserts/",
       "summaries": [
         "Добавили Cattarissimo у Вуковог споменика: итальянское джелато, сорбеты, торты и пирожные."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/bank/index.mdx",
+      "title": "Банки и финансы",
+      "live_url": "https://rslive.ru/arrival/bank/",
+      "summaries": [
+        "Добавили рейтинг 19 банков по активам на 30 июня 2026 года, сведения о владельцах и системных буферах, обновили информацию об ограничениях API Bank и сделке Addiko."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/bank/alta/index.mdx",
+      "title": "Alta Banka",
+      "live_url": "https://rslive.ru/arrival/bank/alta/",
+      "summaries": [
+        "Добавили сведения о ликвидации ALTA Leasing, уголовном расследовании и ходе страховых выплат в декабре."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/bank/alta/refund/index.mdx",
+      "title": "Как вернуть деньги из ALTA banka после отзыва лицензии",
+      "live_url": "https://rslive.ru/arrival/bank/alta/refund/",
+      "summaries": [
+        "Уточнили порядок получения справок без визита в Белград, подачи рекламаций и судебных требований, доверенности, сроки и ход выплат на 23 декабря."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/bank/apibanka/index.mdx",
+      "title": "API Banka",
+      "live_url": "https://rslive.ru/arrival/bank/apibanka/",
+      "summaries": [
+        "Добавили разбор анкеты открытия счёта и примеры заполнения; предупредили о приостановке открытия новых счетов 24 декабря и ограничениях Visa в ЕС."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/bank/posted/index.mdx",
+      "title": "Банка Поштанска штедионица",
+      "live_url": "https://rslive.ru/arrival/bank/posted/",
+      "summaries": [
+        "Добавили примеры банковских анкет физлица и предпринимателя, оформления валютных переводов и выдачи справок вкладчикам ALTA."
       ]
     }
   ]
