@@ -1463,14 +1463,14 @@ pages:
     anchors: []
   - url: "/arrival/nostrifikacija/"
     title: "Профессиональное признание (нострификация) диплома"
-    description: "Процедура признания иностранного диплома в Сербии: stručno priznavanje strane visokoškolske isprave. Пошаговая инструкция, документы, сроки, оплата и отдельный профессиональный допуск для медиков."
+    description: "Процедура признания иностранного диплома в Сербии: profesionalno priznavanje strane visokoškolske isprave. Пошаговая инструкция, документы, сроки, оплата и отдельный профессиональный допуск для медиков."
     keywords: ["Нострификация диплома Сербия", "профессиональное признание", "ENIC/NARIC Сербия", "Agencija za kvalifikacije", "priznanje strane visokoškolske isprave", "работа врачом в Сербии", "лицензия врача Сербия", "stručni ispit zdravstveni radnik"]
     tags: ["переезд", "первые шаги", "Нострификация диплома Сербия", "профессиональное признание", "ENIC/NARIC Сербия", "Agencija za kvalifikacije", "priznanje strane visokoškolske isprave", "работа врачом в Сербии", "лицензия врача Сербия", "stručni ispit zdravstveni radnik"]
     aliases: []
     link_when:
-      - "запрос связан с темой: Процедура признания иностранного диплома в Сербии: stručno priznavanje strane visokoškolske isprave. Пошаговая инструкция, документы, сроки, оплата и официальные источники"
+      - "запрос связан с темой: Процедура признания иностранного диплома в Сербии: profesionalno priznavanje strane visokoškolske isprave. Пошаговая инструкция, документы, сроки, оплата и официальные источники"
       - "нужна информация по теме «Профессиональное признание (нострификация) диплома»"
-      - "запрос связан с темой: Процедура признания иностранного диплома в Сербии: stručno priznavanje strane visokoškolske isprave. Пошаговая инструкция, документы, сроки, оплата и отдельный профессиональный допуск для медиков."
+      - "запрос связан с темой: Процедура признания иностранного диплома в Сербии: profesionalno priznavanje strane visokoškolske isprave. Пошаговая инструкция, документы, сроки, оплата и отдельный профессиональный допуск для медиков."
     anchors: []
   - url: "/arrival/post/"
     title: "Почта, международные посылки и таможня"
