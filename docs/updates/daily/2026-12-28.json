@@ -1,9 +1,9 @@
 {
   "date": "2026-12-28",
   "hours": 24,
-  "generated_at": "2026-12-28T17:08:28.894Z",
-  "commit_count": 8,
-  "article_count": 58,
+  "generated_at": "2026-12-28T17:30:40.119Z",
+  "commit_count": 9,
+  "article_count": 64,
   "articles": [
     {
       "repo_path": "src/content/docs/en/serbian-fortresses/index.mdx",
@@ -90,7 +90,8 @@
       "title": "Авала и Космай: короткий выезд из Белграда",
       "live_url": "https://rslive.ru/lifestyle/travel/avala-kosmaj/",
       "summaries": [
-        "Добавили путеводитель по Авале и Космаю: транспорт, маркированные тропы, GPX и мемориалы."
+        "Добавили путеводитель по Авале и Космаю: транспорт, маркированные тропы, GPX и мемориалы.",
+        "Добавили ссылку на общий раздел пеших маршрутов Сербии."
       ]
     },
     {
@@ -98,7 +99,8 @@
       "title": "Фрушка-гора: пешие маршруты",
       "live_url": "https://rslive.ru/lifestyle/travel/fruska-gora-hiking/",
       "summaries": [
-        "Добавили отдельный справочник пеших маршрутов Фрушки-горы с транспортом, официальными треками и планированием походов."
+        "Добавили отдельный справочник пеших маршрутов Фрушки-горы с транспортом, официальными треками и планированием походов.",
+        "Добавили ссылку на общий раздел пеших маршрутов Сербии."
       ]
     },
     {
@@ -467,6 +469,54 @@
       "live_url": "https://rslive.ru/adaptation/ebs_jmbg_pib/",
       "summaries": [
         "Объяснили различие кодов регистра EBS при временном и постоянном проживании и что проверить после получения нового номера."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/culture/slava/index.mdx",
+      "title": "Слава — главный праздник",
+      "live_url": "https://rslive.ru/lifestyle/culture/slava/",
+      "summaries": [
+        "Расширили календарь семейных Слав до 53 дат и праздников, пояснили пост, обряды, наследование, право на выходной, подарки и поздравления."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/hiking/index.mdx",
+      "title": "Хайкинг в Сербии",
+      "live_url": "https://rslive.ru/lifestyle/travel/hiking/",
+      "summaries": [
+        "Добавили раздел пеших маршрутов с готовыми путеводителями, каталогом горных направлений, правилами посещения Увца и подготовкой к походу."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/index.mdx",
+      "title": "Путешествия по Сербии",
+      "live_url": "https://rslive.ru/lifestyle/travel/",
+      "summaries": [
+        "Добавили вход в раздел хайкинга и ссылки на пешие маршруты, сохранив разделы городских и природных поездок."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/fruska-gora-sremski-karlovci/index.mdx",
+      "title": "Фрушка-гора и Сремски-Карловци",
+      "live_url": "https://rslive.ru/lifestyle/travel/fruska-gora-sremski-karlovci/",
+      "summaries": [
+        "Добавили ссылку на общий раздел пеших маршрутов Сербии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/ovcar-kablar-cacak/index.mdx",
+      "title": "Овчарско-Кабларское ущелье и Чачак",
+      "live_url": "https://rslive.ru/lifestyle/travel/ovcar-kablar-cacak/",
+      "summaries": [
+        "Добавили ссылку на общий раздел пеших маршрутов Сербии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/rtanj/index.mdx",
+      "title": "Ртань: маршруты на вершину Шиляк",
+      "live_url": "https://rslive.ru/lifestyle/travel/rtanj/",
+      "summaries": [
+        "Добавили ссылку на общий раздел пеших маршрутов Сербии."
       ]
     }
   ]
