@@ -1,9 +1,9 @@
 {
   "date": "2026-12-28",
   "hours": 24,
-  "generated_at": "2026-12-28T10:40:05+01:00",
-  "commit_count": 4,
-  "article_count": 25,
+  "generated_at": "2026-12-28T10:53:02+01:00",
+  "commit_count": 5,
+  "article_count": 27,
   "articles": [
     {
       "repo_path": "src/content/docs/en/serbian-fortresses/index.mdx",
@@ -166,11 +166,27 @@
       ]
     },
     {
+      "repo_path": "src/content/docs/adaptation/russians/business-market/index.mdx",
+      "title": "Русскоязычный бизнес в Сербии: рынок и покупка готового бизнеса",
+      "live_url": "https://rslive.ru/adaptation/russians/business-market/",
+      "summaries": [
+        "Добавили сведения о числе компаний и предпринимателей из России в реестре APR на январь 2024 года, обзор продажи готовых проектов и проверку финансов, аренды, сотрудников и банковских расчётов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/suspend/index.mdx",
+      "title": "Заморозка ИП в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/suspend/",
+      "summaries": [
+        "Добавили пошаговую электронную подачу в APR с иллюстрациями, действия после решения и порядок разморозки."
+      ]
+    },
+    {
       "repo_path": "src/content/docs/arrival/bank/index.mdx",
       "title": "Банки и финансы",
       "live_url": "https://rslive.ru/arrival/bank/",
       "summaries": [
-        "Добавили рейтинг 19 банков по активам на 30 июня 2026 года, сведения о владельцах и системных буферах, обновили информацию об ограничениях API Bank и сделке Addiko."
+        "Добавили рейтинг 19 банков по активам на 30 июня 2026 года, владельцев и системные буферы, обновили сведения об API Bank, сделке Addiko и праве сменить банк с действующим счётом."
       ]
     },
     {
@@ -194,7 +210,7 @@
       "title": "API Banka",
       "live_url": "https://rslive.ru/arrival/bank/apibanka/",
       "summaries": [
-        "Добавили разбор анкеты открытия счёта и примеры заполнения; предупредили о приостановке открытия новых счетов 24 декабря и ограничениях Visa в ЕС."
+        "Обновили статью о санкциях ЕС против API Bank: ограничения с декабря, порядок смены банка и закрытия счёта, переходный срок; прежнюю процедуру и анкеты сохранили в архиве."
       ]
     },
     {
