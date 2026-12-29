@@ -1,9 +1,9 @@
 {
   "date": "2026-12-29",
   "hours": 24,
-  "generated_at": "2026-12-29T12:35:10.806502+00:00",
-  "commit_count": 6,
-  "article_count": 19,
+  "generated_at": "2026-12-29T14:12:55.437848+00:00",
+  "commit_count": 7,
+  "article_count": 30,
   "articles": [
     {
       "repo_path": "src/content/docs/move/housing/heating/belgrade/index.mdx",
@@ -155,6 +155,94 @@
       "live_url": "https://rslive.ru/drive/cost-of-ownership/",
       "summaries": [
         "Добавили методику годового бюджета автомобиля, пример расходов, ставки государственного налога и пределы муниципальных сборов, страхование и амортизацию."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/outdoor-rules/index.mdx",
+      "title": "Отдых на природе: костры, палатки, кемпинг и сбор грибов",
+      "live_url": "https://rslive.ru/lifestyle/travel/outdoor-rules/",
+      "summaries": [
+        "Добавили правила доступа в леса, установки палаток, костров, кемпинга и сбора грибов, ягод и растений; условия парков Тара и Фрушка-гора, тариф кемпинга Златибор."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/vratna-negotin/index.mdx",
+      "title": "Вратна и Неготин: каменные арки, монастырь и винные сёла",
+      "live_url": "https://rslive.ru/lifestyle/travel/vratna-negotin/",
+      "summaries": [
+        "Добавили маршруты к трём аркам Вратны, монастырь, природоохранный режим и отдельный поход по каньону Замны."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/swimming/index.mdx",
+      "title": "Где купаться в Сербии: пляжи, озёра и качество воды",
+      "live_url": "https://rslive.ru/lifestyle/travel/swimming/",
+      "summaries": [
+        "Добавили семь направлений для купания, санитарные анализы Бора и Белой Стены, правила безопасности и запреты."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/active-recreation/index.mdx",
+      "title": "Активный отдых в Сербии: рафтинг, полёты, скалолазание и другие виды спорта",
+      "live_url": "https://rslive.ru/lifestyle/travel/active-recreation/",
+      "summaries": [
+        "Добавили справочник активного отдыха: рафтинг, полёты, скалолазание, выбор инструктора, разрешения и безопасность."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/aquaparks/index.mdx",
+      "title": "Аквапарки и термальные бассейны Сербии",
+      "live_url": "https://rslive.ru/lifestyle/travel/aquaparks/",
+      "summaries": [
+        "Добавили 12 аквапарков и термальных комплексов, цены и сезонность; обновили тарифы Panonske Terme, Ягодины, Sand City и Fruške Terme."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/uvac-zlatar/index.mdx",
+      "title": "Увац и Златар: каньон, смотровые площадки и прогулки на лодке",
+      "live_url": "https://rslive.ru/lifestyle/travel/uvac-zlatar/",
+      "summaries": [
+        "Добавили точки старта, пешие маршруты Уваца, официальные цены лодочных экскурсий и правила заповедника."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/danube-viminacium/index.mdx",
+      "title": "Подунавье и Джердап: Виминациум, Голубац и Лепенски-Вир",
+      "live_url": "https://rslive.ru/lifestyle/travel/danube-viminacium/",
+      "summaries": [
+        "Добавили маршрут по Дунаю: Виминациум, Голубац, Лепенски-Вир и Джердап; тарифы, график и порядок посещения."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/toplica-caricin-grad/index.mdx",
+      "title": "Топлица и Царичин град: Дьявольский город и ранневизантийское наследие",
+      "live_url": "https://rslive.ru/lifestyle/travel/toplica-caricin-grad/",
+      "summaries": [
+        "Добавили двухдневную поездку в Дьявольский город, Пролом-Баню и Царичин град, режим музея и порядок записи."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/banje/index.mdx",
+      "title": "Бани Сербии: куда ехать за термами и спокойным отдыхом",
+      "live_url": "https://rslive.ru/lifestyle/travel/banje/",
+      "summaries": [
+        "Добавили термальные комплексы Врдника, Палич и Panonske Terme с дневными тарифами и ссылкой на справочник."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/resava/index.mdx",
+      "title": "Ресава: Манасия, Ресавская пещера и Лисине",
+      "live_url": "https://rslive.ru/lifestyle/travel/resava/",
+      "summaries": [
+        "Добавили Крупайско-Врело и водопад Прскало, варианты отдельных маршрутов по Хомолью и Кучаю."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/short-nature-trips/index.mdx",
+      "title": "Короткие природные поездки по Сербии",
+      "live_url": "https://rslive.ru/lifestyle/travel/short-nature-trips/",
+      "summaries": [
+        "Добавили пещеру Стопича с зимним режимом и тарифом, Росомачки-Лонци и сведения о подходе."
       ]
     }
   ]
