@@ -1,9 +1,9 @@
 {
   "date": "2026-12-29",
   "hours": 24,
-  "generated_at": "2026-12-29T09:29:00Z",
-  "commit_count": 2,
-  "article_count": 4,
+  "generated_at": "2026-12-29T09:52:41.959421+00:00",
+  "commit_count": 3,
+  "article_count": 7,
   "articles": [
     {
       "repo_path": "src/content/docs/move/housing/heating/belgrade/index.mdx",
@@ -19,6 +19,30 @@
       "live_url": "https://rslive.ru/integration/properties/",
       "summaries": [
         "Добавили расчёт расходов при покупке жилья за 50, 100 и 200 тысяч евро, нотариальные и кадастровые тарифы, различия налога на передачу прав и НДС, условия льгот первого жилья и ежегодный налог."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/post/domestic/index.mdx",
+      "title": "Курьерская доставка и посылки внутри Сербии",
+      "live_url": "https://rslive.ru/arrival/post/domestic/",
+      "summaries": [
+        "Добавили сравнение тарифов пяти операторов для посылок 1, 2 и 5 кг, условия наложенного платежа, доставки в постаматы и порядок рекламаций с компенсациями."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/serbian-food/index.mdx",
+      "title": "Сербская еда: что заказывать и как читать меню",
+      "live_url": "https://rslive.ru/lifestyle/serbian-food/",
+      "summaries": [
+        "Добавили справочник постных и растительных продуктов, обозначения на упаковке, магазины, блюда и сербские фразы для уточнения аллергенов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/shops/index.mdx",
+      "title": "Покупка товаров первой необходимости",
+      "live_url": "https://rslive.ru/arrival/shops/",
+      "summaries": [
+        "Добавили сведения о магазинах Fix Price, доставке через Glovo и новой программе лояльности."
       ]
     },
     {
