@@ -1,9 +1,9 @@
 {
   "date": "2026-12-29",
   "hours": 24,
-  "generated_at": "2026-12-29T16:23:43.693398+00:00",
-  "commit_count": 9,
-  "article_count": 37,
+  "generated_at": "2026-12-29T18:08:05.543826+00:00",
+  "commit_count": 10,
+  "article_count": 41,
   "articles": [
     {
       "repo_path": "src/content/docs/move/housing/heating/belgrade/index.mdx",
@@ -50,7 +50,8 @@
       "title": "Школьные ресурсы",
       "live_url": "https://rslive.ru/edu/school/resources/",
       "summaries": [
-        "Добавили поиск школ по нескольким критериям, сравнение двух учреждений, группы показателей и ограничения данных за 2024/2025 учебный год."
+        "Добавили поиск школ по нескольким критериям, сравнение двух учреждений, группы показателей и ограничения данных за 2024/2025 учебный год.",
+        "Добавили порядок участия в олимпиадах, правила категорий русского языка и школьного этапа 2026/27."
       ]
     },
     {
@@ -299,6 +300,38 @@
       "live_url": "https://rslive.ru/lifestyle/travel/ovcar-kablar-cacak/",
       "summaries": [
         "Добавили Kablar Skywalk, зимнее закрытие площадки и отдельное ограничение тропы Sveti Sava, тариф первого сезона."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/fun/gyms/index.mdx",
+      "title": "Тренажёрные залы Белграда и FitPass",
+      "live_url": "https://rslive.ru/lifestyle/fun/gyms/",
+      "summaries": [
+        "Добавили сравнение девяти фитнес-клубов, тарифы Mega Gym, FitPass и WellnessLand, условия годовых абонементов, заморозки и отмены."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/fun/children-sports/index.mdx",
+      "title": "Детские спортивные секции в Белграде",
+      "live_url": "https://rslive.ru/lifestyle/fun/children-sports/",
+      "summaries": [
+        "Добавили детские спортивные секции, бесплатную лёгкую атлетику, цены школ плавания, условия членства и квалификации тренеров."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/edu/school/secondary-admission/index.mdx",
+      "title": "Поступление в среднюю школу",
+      "live_url": "https://rslive.ru/edu/school/secondary-admission/",
+      "summaries": [
+        "Уточнили олимпиадные баллы по предметам, правила для специализированных филологических, математических, двуязычных и спортивных классов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/edu/university/index.mdx",
+      "title": "Высшее образование в Сербии",
+      "live_url": "https://rslive.ru/edu/university/",
+      "summaries": [
+        "Добавили правила зачёта олимпиад при поступлении в ETF, MATF и PMF Niš."
       ]
     }
   ]
