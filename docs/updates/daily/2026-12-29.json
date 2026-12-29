@@ -1,9 +1,9 @@
 {
   "date": "2026-12-29",
   "hours": 24,
-  "generated_at": "2026-12-29T10:07:03.499230+00:00",
-  "commit_count": 4,
-  "article_count": 11,
+  "generated_at": "2026-12-29T11:48:07.289Z",
+  "commit_count": 5,
+  "article_count": 12,
   "articles": [
     {
       "repo_path": "src/content/docs/move/housing/heating/belgrade/index.mdx",
@@ -91,6 +91,14 @@
       "live_url": "https://rslive.ru/drive/register_auto/",
       "summaries": [
         "Добавили сведения о тестировании цифрового техосмотра CISTEP и условно запланированном переходе в 2027 году."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/tito-route/index.mdx",
+      "title": "По следам Тито: путешествие по бывшей Югославии",
+      "live_url": "https://rslive.ru/lifestyle/travel/tito-route/",
+      "summaries": [
+        "Добавили тематический путеводитель с картой 16 объектов в шести странах: Голубой поезд, Дом цветов, корабль Galeb, родной дом, резиденции, музеи и памятники; указали доступ, билеты, запись и варианты поездок."
       ]
     }
   ]
