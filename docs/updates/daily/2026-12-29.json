@@ -1,9 +1,9 @@
 {
   "date": "2026-12-29",
   "hours": 24,
-  "generated_at": "2026-12-29T09:52:41.959421+00:00",
-  "commit_count": 3,
-  "article_count": 7,
+  "generated_at": "2026-12-29T10:28:15.465465+00:00",
+  "commit_count": 4,
+  "article_count": 10,
   "articles": [
     {
       "repo_path": "src/content/docs/move/housing/heating/belgrade/index.mdx",
@@ -59,6 +59,30 @@
       "live_url": "https://rslive.ru/lifestyle/culture/books/",
       "summaries": [
         "Обновили адрес цифровой НБС, добавили коллекции сербской литературы и детских книг, условия доступа и сведения об историческом проекте ASK."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/license/index.mdx",
+      "title": "Лицензированная деятельность",
+      "live_url": "https://rslive.ru/gov/law/license/",
+      "summaries": [
+        "Добавили условия регистрации иностранных адвокатов в списках A и B, требования к штатным бухгалтерам и поставщикам бухгалтерских услуг, назначению судебных переводчиков."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/russian-procedures/index.mdx",
+      "title": "Российские документы и административные процедуры из Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/russian-procedures/",
+      "summaries": [
+        "Уточнили сроки и способы снятия с регистрационного и воинского учёта, документы для выхода из гражданства РФ, выпуск подписи в Госключе и статус эксперимента «Карта Родина»."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/passport/index.mdx",
+      "title": "Гражданство и паспорт",
+      "live_url": "https://rslive.ru/integration/passport/",
+      "summaries": [
+        "Уточнили федеральный консульский сбор за выход из гражданства РФ и необходимость сверки местного тарифа, сохранили предупреждение о риске безгражданства."
       ]
     }
   ]
