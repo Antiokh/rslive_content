@@ -1,9 +1,9 @@
 {
   "date": "2026-12-29",
   "hours": 24,
-  "generated_at": "2026-12-29T18:36:11.024596+00:00",
+  "generated_at": "2026-12-29T19:43:58.298378+00:00",
   "commit_count": 11,
-  "article_count": 42,
+  "article_count": 44,
   "articles": [
     {
       "repo_path": "src/content/docs/move/housing/heating/belgrade/index.mdx",
@@ -340,6 +340,22 @@
       "live_url": "https://rslive.ru/lifestyle/familiar-foods/",
       "summaries": [
         "Добавили поставщиков красной и чёрной икры, цены, доставку, каталоги восьми Mix Markt и различия натуральной икры и имитации."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/familiar-foods-and-alternatives/index.mdx",
+      "title": "Foods familiar to Russians: alternatives and where to buy them in Serbia",
+      "live_url": "https://rslive.ru/en/familiar-foods-and-alternatives/",
+      "summaries": [
+        "Added suppliers of red roe and black caviar, prices, delivery options, catalogues for eight Mix Markt stores and the difference between genuine caviar and imitations. Explained how to distinguish sweetened condensed milk from evaporated milk."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/ruske-namirnice-i-zamene/index.mdx",
+      "title": "Намирнице на које су Руси навикли: замене и места куповине у Србији",
+      "live_url": "https://rslive.ru/sr/ruske-namirnice-i-zamene/",
+      "summaries": [
+        "Додали смо понуду црвене икре и црног кавијара, цене, доставу, каталоге осам продавница Mix Markt и објашњење разлике између правог кавијара и имитације. Објаснили смо разлику између заслађеног и незаслађеног кондензованог млека."
       ]
     }
   ]
