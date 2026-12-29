@@ -1,9 +1,9 @@
 {
   "date": "2026-12-29",
   "hours": 24,
-  "generated_at": "2026-12-29T14:12:55.437848+00:00",
-  "commit_count": 7,
-  "article_count": 30,
+  "generated_at": "2026-12-29T15:03:11.446296+00:00",
+  "commit_count": 8,
+  "article_count": 33,
   "articles": [
     {
       "repo_path": "src/content/docs/move/housing/heating/belgrade/index.mdx",
@@ -155,6 +155,30 @@
       "live_url": "https://rslive.ru/drive/cost-of-ownership/",
       "summaries": [
         "Добавили методику годового бюджета автомобиля, пример расходов, ставки государственного налога и пределы муниципальных сборов, страхование и амортизацию."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/ecology/air-quality/index.mdx",
+      "title": "Качество воздуха и экологические карты Сербии",
+      "live_url": "https://rslive.ru/lifestyle/ecology/air-quality/",
+      "summaries": [
+        "Добавили карту SEPA, правила чтения индекса, сравнение нормативов и фактических показателей, экологические карты при выборе жилья."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/med/pollen-allergy/index.mdx",
+      "title": "Пыльца, амброзия и сезонная аллергия в Сербии",
+      "live_url": "https://rslive.ru/med/pollen-allergy/",
+      "summaries": [
+        "Добавили календарь цветения, станции мониторинга, статистику амброзии и рекомендации при сезонной аллергии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/housing/choose-city/index.mdx",
+      "title": "Как выбрать город и район для жизни в Сербии",
+      "live_url": "https://rslive.ru/move/housing/choose-city/",
+      "summaries": [
+        "Добавили сравнение шести городов по населению, занятости, зарплатам, ценам квартир и практический порядок выбора района и жилья."
       ]
     },
     {
