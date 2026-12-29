@@ -1,0 +1,430 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "schema": 1,
+    "datasetId": "tito-route",
+    "title": "По следам Тито",
+    "kind": "poi",
+    "regionId": "former-yugoslavia",
+    "snapshotAt": "2026-12-29",
+    "attribution": "RSLive; © OpenStreetMap contributors · ODbL (where indicated); individual source links retained."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.44475,
+          44.760267
+        ]
+      },
+      "properties": {
+        "id": "blue-train",
+        "name": "Голубой поезд — Белград",
+        "category": "historic-site",
+        "country": "RS",
+        "markerIcon": "culture",
+        "description": "Осмотр вагонов, запись за 48 часов.",
+        "descriptionEn": "Blue Train: book 48 hours ahead.",
+        "descriptionSr": "Плави воз: најава 48 сати унапред.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://srbijavoz.rs/ponude/plavi-voz/",
+        "coordinateSourceUrl": "https://www.atlasobscura.com/places/titos-blue-train",
+        "coordinatePrecision": "site",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Plavi%20voz%20Bulevar%20Patrijarha%20Pavla%208a%20Beograd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.45163,
+          44.78676
+        ]
+      },
+      "properties": {
+        "id": "house-of-flowers",
+        "name": "Дом цветов — Белград",
+        "category": "historic-site",
+        "country": "RS",
+        "markerIcon": "culture",
+        "description": "Мавзолей и Музей Югославии.",
+        "descriptionEn": "Mausoleum and Museum of Yugoslavia.",
+        "descriptionSr": "Кућа цвећа и Музеј Југославије.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://muzej-jugoslavije.org/posetite-nas/",
+        "coordinateSourceUrl": "https://mapcarta.com/W146656819",
+        "coordinatePrecision": "site",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ku%C4%87a%20cve%C4%87a%2C%20Beograd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.846338,
+          43.854032
+        ]
+      },
+      "properties": {
+        "id": "uzice",
+        "name": "Народный музей Ужице",
+        "category": "historic-site",
+        "country": "RS",
+        "markerIcon": "culture",
+        "description": "История Ужицкой республики и бывший штаб.",
+        "descriptionEn": "Užice Republic and former headquarters.",
+        "descriptionSr": "Ужичка република и некадашњи штаб.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://www.turizamuzica.org.rs/narodni-muzej/",
+        "coordinateSourceUrl": "https://www.coe.int/tr/web/cultural-routes/-/national-museum-uzice-nmu",
+        "coordinatePrecision": "site",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Narodni%20muzej%20U%C5%BEice"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7063,
+          43.73547
+        ]
+      },
+      "properties": {
+        "id": "zlatibor",
+        "name": "Вилла Тито — Златибор",
+        "category": "historic-site",
+        "country": "RS",
+        "markerIcon": "culture",
+        "description": "Исторический особняк, сейчас ресторан.",
+        "descriptionEn": "Historic villa, now a restaurant.",
+        "descriptionSr": "Историјска вила, данас ресторан.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://www.zlatibor.org.rs/sr/gde-jesti/restorani/Restoran-Titova-vila/",
+        "coordinateSourceUrl": "https://mapcarta.com/W1051014858",
+        "coordinatePrecision": "site",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Restoran%20Titova%20vila%20Kirid%C5%BEijska%2037%20Zlatibor"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.67735,
+          46.07631
+        ]
+      },
+      "properties": {
+        "id": "kumrovec",
+        "name": "Родной дом Тито — Кумровец",
+        "category": "historic-site",
+        "country": "HR",
+        "markerIcon": "culture",
+        "description": "Дом в этнографическом музее Staro selo.",
+        "descriptionEn": "Birth house in Staro selo open-air museum.",
+        "descriptionSr": "Родна кућа у музеју Старо село.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://www.mss.mhz.hr/stranica/muzej-danas",
+        "coordinateSourceUrl": "https://mapcarta.com/W131409817",
+        "coordinatePrecision": "site",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Staro%20selo%20Kumrovec"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.42891,
+          45.32546
+        ]
+      },
+      "properties": {
+        "id": "rijeka",
+        "name": "Корабль Galeb — Риека",
+        "category": "historic-site",
+        "country": "HR",
+        "markerIcon": "culture",
+        "description": "Ориентир на молу Molo Longo; точный причал № 33 проверяйте при бронировании.",
+        "descriptionEn": "Approximate breakwater location; confirm berth 33 when booking.",
+        "descriptionSr": "Оријентир на лукобрану; проверите вез 33 приликом резервације.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://www.rijeka.hr/konferencija-za-medije-povodom-otvorenja-broda-muzeja-galeb/",
+        "coordinateSourceUrl": "https://mapcarta.com/36523904",
+        "coordinatePrecision": "approximate",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Brod%20muzej%20Galeb%20Rije%C4%8Dki%20lukobran%20vez%2033%20Rijeka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.76728,
+          44.91865
+        ]
+      },
+      "properties": {
+        "id": "brijuni",
+        "name": "Бриони — музейная зона",
+        "category": "historic-site",
+        "country": "HR",
+        "markerIcon": "culture",
+        "description": "Экспозиция о Тито рядом с историческим Cadillac (ориентир).",
+        "descriptionEn": "Tito exhibition near the historic Cadillac (landmark).",
+        "descriptionSr": "Изложба о Титу код историјског кадилака (оријентир).",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://np-brijuni.hr/hr/stalni-postavi",
+        "coordinateSourceUrl": "https://mapcarta.com/N7619275091",
+        "coordinatePrecision": "approximate",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Josip%20Broz%20Tito%20on%20Brioni%20exhibition%20Veliki%20Brijun"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.12042,
+          43.03656
+        ]
+      },
+      "properties": {
+        "id": "vis",
+        "name": "Пещера Тито — остров Вис",
+        "category": "historic-site",
+        "country": "HR",
+        "markerIcon": "culture",
+        "description": "Историческая пещера у горы Хум, подъём по ступеням.",
+        "descriptionEn": "Historic cave near Hum; stone steps.",
+        "descriptionSr": "Историјска пећина код Хума, приступ степеницама.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://www.vis-tourism.com/en/discover/titos-cave/",
+        "coordinateSourceUrl": "https://www.wikidata.org/wiki/Q48254",
+        "coordinatePrecision": "site",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Titova%20%C5%A1pilja%20Vis%20Croatia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.26801,
+          44.33813
+        ]
+      },
+      "properties": {
+        "id": "jajce",
+        "name": "Музей АВНОЮ — Яйце",
+        "category": "historic-site",
+        "country": "BA",
+        "markerIcon": "culture",
+        "description": "Зал заседания 1943 года.",
+        "descriptionEn": "1943 assembly hall.",
+        "descriptionSr": "Сала заседања 1943. године.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://www.agencija-jajce.ba/en/the-museum-of-second-avnoj-session/",
+        "coordinateSourceUrl": "https://mapcarta.com/W192508340",
+        "coordinatePrecision": "site",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Muzej%20AVNOJ-a%20Jajce"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.38723,
+          44.38088
+        ]
+      },
+      "properties": {
+        "id": "drvar",
+        "name": "Пещера Тито — Дрвар",
+        "category": "historic-site",
+        "country": "BA",
+        "markerIcon": "culture",
+        "description": "Мемориальный комплекс 25 мая; уточните доступ.",
+        "descriptionEn": "25 May memorial complex; confirm access.",
+        "descriptionSr": "Меморијални комплекс 25. мај; проверите приступ.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://www.opstinadrvar.net/titova-pecina/",
+        "coordinateSourceUrl": "https://mapcarta.com/N945324713",
+        "coordinatePrecision": "site",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Titova%20pe%C4%87ina%20Drvar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.994946,
+          43.63425
+        ]
+      },
+      "properties": {
+        "id": "konjic",
+        "name": "Бункер Тито — Кониц",
+        "category": "historic-site",
+        "country": "BA",
+        "markerIcon": "culture",
+        "description": "Музей холодной войны; экскурсия по записи, нужен документ.",
+        "descriptionEn": "Cold War museum; book a tour and bring ID.",
+        "descriptionSr": "Музеј Хладног рата; резервација и лични документ.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://titosbunker.ba/en/plan-your-visit/",
+        "coordinateSourceUrl": "https://www.atlasobscura.com/places/ark-d-0-tito-s-nuclear-bunker",
+        "coordinatePrecision": "site",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Titov%20bunker%20Ljuta%20Konjic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.61945,
+          46.035536
+        ]
+      },
+      "properties": {
+        "id": "podsreda",
+        "name": "Дом семьи Явершек — Подсреда",
+        "category": "historic-site",
+        "country": "SI",
+        "markerIcon": "culture",
+        "description": "Дом матери Тито и его детства; согласуйте посещение.",
+        "descriptionEn": "Tito's mother's family home; arrange a visit.",
+        "descriptionSr": "Дом Титове мајке и његовог детињства; договорите посету.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://kozjanski-park.si/kulturne-zanimivosti/javerskova-domacija/",
+        "coordinateSourceUrl": "https://commons.wikimedia.org/wiki/Category:Javer%C5%A1ek%27s_Homestead",
+        "coordinatePrecision": "site",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Javer%C5%A1kova%20doma%C4%8Dija%20Podsreda%2093"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.114417,
+          46.359083
+        ]
+      },
+      "properties": {
+        "id": "velenje",
+        "name": "Памятник Тито — Веленье",
+        "category": "historic-site",
+        "country": "SI",
+        "markerIcon": "culture",
+        "description": "Монумент 1977 года на Titov trg.",
+        "descriptionEn": "1977 monument on Titov trg.",
+        "descriptionSr": "Споменик из 1977. на Титовом тргу.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://www.zb-nob-velenje.si/portfolio/spomenik-marsala-josipa-broza-tita/",
+        "coordinateSourceUrl": "https://www.zb-nob-velenje.si/portfolio/spomenik-marsala-josipa-broza-tita/",
+        "coordinatePrecision": "site",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Titov%20trg%20Velenje"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.09353,
+          46.35929
+        ]
+      },
+      "properties": {
+        "id": "bled",
+        "name": "Вилла Блед",
+        "category": "historic-site",
+        "country": "SI",
+        "markerIcon": "culture",
+        "description": "Бывшая резиденция, сейчас отель.",
+        "descriptionEn": "Former residence, now a hotel.",
+        "descriptionSr": "Некадашња резиденција, сада хотел.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://brdo.si/en/objekti/vila-bled-estate/",
+        "coordinateSourceUrl": "https://mapcarta.com/W424352191",
+        "coordinatePrecision": "site",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vila%20Bled%20Cesta%20svobode%2018"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.507,
+          42.4555
+        ]
+      },
+      "properties": {
+        "id": "igalo",
+        "name": "Вилла Galeb — Игало",
+        "category": "historic-site",
+        "country": "ME",
+        "markerIcon": "culture",
+        "description": "Резиденция; сезон 2026 завершён, уточните точку сбора у организатора.",
+        "descriptionEn": "Former residence; 2026 season ended, confirm meeting point.",
+        "descriptionSr": "Резиденција; сезона 2026 је завршена, проверите место окупљања.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://igalospa.com/en/additional-offer/titos-villa-galeb/",
+        "coordinateSourceUrl": "https://emontenegro.com/en/monuments/vila-galeb-igalo/",
+        "coordinatePrecision": "approximate",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Titova%20vila%20Galeb%20Igalo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.42615,
+          41.99522
+        ]
+      },
+      "properties": {
+        "id": "skopje",
+        "name": "Памятник Тито — Скопье",
+        "category": "historic-site",
+        "country": "MK",
+        "markerIcon": "culture",
+        "description": "Памятник у школы имени Тито, осмотр с улицы.",
+        "descriptionEn": "Statue by the Tito high school; view from the street.",
+        "descriptionSr": "Споменик код гимназије Јосип Броз Тито; са улице.",
+        "sourceId": "manual:web-research:2026-12-29",
+        "provenanceUrl": "https://www.spomenikdatabase.org/post/a-history-of-tito-s-most-famous-statue",
+        "coordinateSourceUrl": "https://mapcarta.com/N3713662739",
+        "coordinatePrecision": "site",
+        "articleUrl": "/lifestyle/travel/tito-route/",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Josip%20Broz%20Tito%20High%20School%20Skopje"
+      }
+    }
+  ]
+}
