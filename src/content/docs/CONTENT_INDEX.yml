@@ -1490,6 +1490,16 @@ pages:
       - "запрос связан с темой: Как правильно указать адрес в Сербии, получить или отправить посылку, проверить таможенные начисления и отличить сборы таможни от услуг почты и курьера."
       - "нужна информация по теме «Почта, международные посылки и таможня»"
     anchors: []
+  - url: "/arrival/post/domestic/"
+    title: "Курьерская доставка и посылки внутри Сербии"
+    description: "Сравнение тарифов Post Express, D Express, AKS, BEX и City Express, отправка посылки физическим лицом, наложенный платёж и рекламации в Сербии."
+    keywords: ["курьерская доставка Сербия", "посылка внутри Сербии", "Post Express", "AKS", "BEX", "D Express", "City Express", "paketomat", "otkupnina", "reklamacija"]
+    tags: ["переезд", "первые шаги", "курьерская доставка Сербия", "посылка внутри Сербии", "Post Express", "AKS", "BEX", "D Express", "City Express", "paketomat", "otkupnina", "reklamacija"]
+    aliases: []
+    link_when:
+      - "запрос связан с темой: Сравнение тарифов Post Express, D Express, AKS, BEX и City Express, отправка посылки физическим лицом, наложенный платёж и рекламации в Сербии."
+      - "нужна информация по теме «Курьерская доставка и посылки внутри Сербии»"
+    anchors: []
   - url: "/arrival/prevoz/"
     title: "Общественный транспорт в Белграде и Нови-Саде"
     description: "Практический гид по городскому транспорту Белграда и Нови-Сада: бесплатный проезд, аэропорт, официальное такси, Beograd Plus, JGSP и NSMART."
@@ -4022,8 +4032,8 @@ pages:
   - url: "/lifestyle/serbian-food/"
     title: "Сербская еда: что заказывать и как читать меню"
     description: "Практический словарь сербской кухни: burek, gibanica, komplet lepinja, kajmak, ajvar, ćevapi, pljeskavica, pršuta, knedle и региональные различия."
-    keywords: ["сербская кухня", "сербская еда", "burek Сербия", "komplet lepinja", "pljeskavica", "ćevapi", "kajmak", "ajvar", "gibanica", "knedle gomboce"]
-    tags: ["жизнь в Сербии", "сербская кухня", "сербская еда", "burek Сербия", "komplet lepinja", "pljeskavica", "ćevapi", "kajmak", "ajvar", "gibanica", "knedle gomboce"]
+    keywords: ["сербская кухня", "сербская еда", "burek Сербия", "komplet lepinja", "pljeskavica", "ćevapi", "kajmak", "ajvar", "gibanica", "knedle gomboce", "веганство в Сербии", "постная еда", "posno", "zdrava hrana"]
+    tags: ["жизнь в Сербии", "сербская кухня", "сербская еда", "burek Сербия", "komplet lepinja", "pljeskavica", "ćevapi", "kajmak", "ajvar", "gibanica", "knedle gomboce", "веганство в Сербии", "постная еда", "posno", "zdrava hrana"]
     aliases: ["что попробовать в Сербии", "словарь сербских блюд"]
     link_when:
       - "нужно понять сербское меню и заказать местные блюда"
