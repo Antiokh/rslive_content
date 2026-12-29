@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-29",
+  "hours": 24,
+  "generated_at": "2026-12-29T18:36:11.024596+00:00",
+  "commit_count": 11,
+  "article_count": 42,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/move/housing/heating/belgrade/index.mdx",
+      "title": "Центральное отопление Белграда: тарифы и расчёт по потреблению",
+      "live_url": "https://rslive.ru/move/housing/heating/belgrade/",
+      "summaries": [
+        "Добавили расчёт центрального отопления по площади и потреблению, годовые примеры, порядок распределения тепла и проверку счетов; отдельно указали предложение об изменении тарифов в 2027 году."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/properties/index.mdx",
+      "title": "Недвижимость в Сербии",
+      "live_url": "https://rslive.ru/integration/properties/",
+      "summaries": [
+        "Добавили расчёт расходов при покупке жилья за 50, 100 и 200 тысяч евро, нотариальные и кадастровые тарифы, различия налога на передачу прав и НДС, условия льгот первого жилья и ежегодный налог."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/post/domestic/index.mdx",
+      "title": "Курьерская доставка и посылки внутри Сербии",
+      "live_url": "https://rslive.ru/arrival/post/domestic/",
+      "summaries": [
+        "Добавили сравнение тарифов пяти операторов для посылок 1, 2 и 5 кг, условия наложенного платежа, доставки в постаматы и порядок рекламаций с компенсациями."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/serbian-food/index.mdx",
+      "title": "Сербская еда: что заказывать и как читать меню",
+      "live_url": "https://rslive.ru/lifestyle/serbian-food/",
+      "summaries": [
+        "Добавили справочник постных и растительных продуктов, обозначения на упаковке, магазины, блюда и сербские фразы для уточнения аллергенов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/shops/index.mdx",
+      "title": "Покупка товаров первой необходимости",
+      "live_url": "https://rslive.ru/arrival/shops/",
+      "summaries": [
+        "Добавили сведения о магазинах Fix Price, доставке через Glovo и новой программе лояльности."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/edu/school/resources/index.mdx",
+      "title": "Школьные ресурсы",
+      "live_url": "https://rslive.ru/edu/school/resources/",
+      "summaries": [
+        "Добавили поиск школ по нескольким критериям, сравнение двух учреждений, группы показателей и ограничения данных за 2024/2025 учебный год.",
+        "Добавили порядок участия в олимпиадах, правила категорий русского языка и школьного этапа 2026/27."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/culture/books/index.mdx",
+      "title": "Книги, библиотеки и книжная жизнь в Сербии",
+      "live_url": "https://rslive.ru/lifestyle/culture/books/",
+      "summaries": [
+        "Обновили адрес цифровой НБС, добавили коллекции сербской литературы и детских книг, условия доступа и сведения об историческом проекте ASK."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/finance/index.mdx",
+      "title": "Финансовые вопросы",
+      "live_url": "https://rslive.ru/move/finance/",
+      "summaries": [
+        "Уточнили реестр участников SEPA, различие SCT и SCT Inst и сравнение банковских комиссий с учётом категории клиента, направления и канала платежа."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/med/medications/index.mdx",
+      "title": "Лекарства и рецепты в Сербии",
+      "live_url": "https://rslive.ru/med/medications/",
+      "summaries": [
+        "Добавили перечни RFZO A, A1, B, C и D, виды доплат, порядок проверки назначения и изменения августа 2026 года."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/stalni/index.mdx",
+      "title": "Постоянное проживание",
+      "live_url": "https://rslive.ru/integration/stalni/",
+      "summaries": [
+        "Уточнили сроки изменения данных в APR и налоговой, подтверждение CROSO, проверки страхования, пенсионного стажа и центрального регистра после смены EBS."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/drive/register_auto/index.mdx",
+      "title": "Регистрация автомобиля",
+      "live_url": "https://rslive.ru/drive/register_auto/",
+      "summaries": [
+        "Добавили сведения о тестировании цифрового техосмотра CISTEP и условно запланированном переходе в 2027 году."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/license/index.mdx",
+      "title": "Лицензированная деятельность",
+      "live_url": "https://rslive.ru/gov/law/license/",
+      "summaries": [
+        "Добавили условия регистрации иностранных адвокатов в списках A и B, требования к штатным бухгалтерам и поставщикам бухгалтерских услуг, назначению судебных переводчиков."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/russian-procedures/index.mdx",
+      "title": "Российские документы и административные процедуры из Сербии",
+      "live_url": "https://rslive.ru/adaptation/russians/russian-procedures/",
+      "summaries": [
+        "Уточнили сроки и способы снятия с регистрационного и воинского учёта, документы для выхода из гражданства РФ, выпуск подписи в Госключе и статус эксперимента «Карта Родина»."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/passport/index.mdx",
+      "title": "Гражданство и паспорт",
+      "live_url": "https://rslive.ru/integration/passport/",
+      "summaries": [
+        "Уточнили федеральный консульский сбор за выход из гражданства РФ и необходимость сверки местного тарифа, сохранили предупреждение о риске безгражданства."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/drive/parking/index.mdx",
+      "title": "Парковка в Сербии",
+      "live_url": "https://rslive.ru/drive/parking/",
+      "summaries": [
+        "Добавили тарифы и ограничения зон Ниша, условия оформления карты жителя и способы оплаты."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/prevoz/index.mdx",
+      "title": "Общественный транспорт в Белграде и Нови-Саде",
+      "live_url": "https://rslive.ru/arrival/prevoz/",
+      "summaries": [
+        "Добавили порядок жалоб на городской транспорт Белграда и варианты трансфера между аэропортом и Нови-Садом."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/travel/index.mdx",
+      "title": "Как добраться до Сербии",
+      "live_url": "https://rslive.ru/move/travel/",
+      "summaries": [
+        "Добавили семейную стойку регистрации Air Serbia в аэропорту Белграда и сроки регистрации на рейс."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/business/business-trips/index.mdx",
+      "title": "Командировки и компенсация расходов в Сербии",
+      "live_url": "https://rslive.ru/arrival/business/business-trips/",
+      "summaries": [
+        "Добавили условия корпоративных поездок через Yandex Go, порядок подключения, оплаты и отчётные документы."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/drive/cost-of-ownership/index.mdx",
+      "title": "Стоимость владения автомобилем в Сербии",
+      "live_url": "https://rslive.ru/drive/cost-of-ownership/",
+      "summaries": [
+        "Добавили методику годового бюджета автомобиля, пример расходов, ставки государственного налога и пределы муниципальных сборов, страхование и амортизацию."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/ecology/air-quality/index.mdx",
+      "title": "Качество воздуха и экологические карты Сербии",
+      "live_url": "https://rslive.ru/lifestyle/ecology/air-quality/",
+      "summaries": [
+        "Добавили карту SEPA, правила чтения индекса, сравнение нормативов и фактических показателей, экологические карты при выборе жилья."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/med/pollen-allergy/index.mdx",
+      "title": "Пыльца, амброзия и сезонная аллергия в Сербии",
+      "live_url": "https://rslive.ru/med/pollen-allergy/",
+      "summaries": [
+        "Добавили календарь цветения, станции мониторинга, статистику амброзии и рекомендации при сезонной аллергии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/housing/choose-city/index.mdx",
+      "title": "Как выбрать город и район для жизни в Сербии",
+      "live_url": "https://rslive.ru/move/housing/choose-city/",
+      "summaries": [
+        "Добавили сравнение шести городов по населению, занятости, зарплатам, ценам квартир и практический порядок выбора района и жилья."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/outdoor-rules/index.mdx",
+      "title": "Отдых на природе: костры, палатки, кемпинг и сбор грибов",
+      "live_url": "https://rslive.ru/lifestyle/travel/outdoor-rules/",
+      "summaries": [
+        "Добавили правила доступа в леса, установки палаток, костров, кемпинга и сбора грибов, ягод и растений; условия парков Тара и Фрушка-гора, тариф кемпинга Златибор."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/vratna-negotin/index.mdx",
+      "title": "Вратна и Неготин: каменные арки, монастырь и винные сёла",
+      "live_url": "https://rslive.ru/lifestyle/travel/vratna-negotin/",
+      "summaries": [
+        "Добавили маршруты к трём аркам Вратны, монастырь, природоохранный режим и отдельный поход по каньону Замны."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/swimming/index.mdx",
+      "title": "Где купаться в Сербии: пляжи, озёра и качество воды",
+      "live_url": "https://rslive.ru/lifestyle/travel/swimming/",
+      "summaries": [
+        "Добавили семь направлений для купания, санитарные анализы Бора и Белой Стены, правила безопасности и запреты."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/active-recreation/index.mdx",
+      "title": "Активный отдых в Сербии: рафтинг, полёты, скалолазание и другие виды спорта",
+      "live_url": "https://rslive.ru/lifestyle/travel/active-recreation/",
+      "summaries": [
+        "Добавили справочник активного отдыха: рафтинг, полёты, скалолазание, выбор инструктора, разрешения и безопасность."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/aquaparks/index.mdx",
+      "title": "Аквапарки и термальные бассейны Сербии",
+      "live_url": "https://rslive.ru/lifestyle/travel/aquaparks/",
+      "summaries": [
+        "Добавили 12 аквапарков и термальных комплексов, цены и сезонность; обновили тарифы Panonske Terme, Ягодины, Sand City и Fruške Terme."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/uvac-zlatar/index.mdx",
+      "title": "Увац и Златар: каньон, смотровые площадки и прогулки на лодке",
+      "live_url": "https://rslive.ru/lifestyle/travel/uvac-zlatar/",
+      "summaries": [
+        "Добавили точки старта, пешие маршруты Уваца, официальные цены лодочных экскурсий и правила заповедника."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/danube-viminacium/index.mdx",
+      "title": "Подунавье и Джердап: Виминациум, Голубац и Лепенски-Вир",
+      "live_url": "https://rslive.ru/lifestyle/travel/danube-viminacium/",
+      "summaries": [
+        "Добавили маршрут по Дунаю: Виминациум, Голубац, Лепенски-Вир и Джердап; тарифы, график и порядок посещения."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/toplica-caricin-grad/index.mdx",
+      "title": "Топлица и Царичин град: Дьявольский город и ранневизантийское наследие",
+      "live_url": "https://rslive.ru/lifestyle/travel/toplica-caricin-grad/",
+      "summaries": [
+        "Добавили двухдневную поездку в Дьявольский город, Пролом-Баню и Царичин град, режим музея и порядок записи."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/banje/index.mdx",
+      "title": "Бани Сербии: куда ехать за термами и спокойным отдыхом",
+      "live_url": "https://rslive.ru/lifestyle/travel/banje/",
+      "summaries": [
+        "Добавили термальные комплексы Врдника, Палич и Panonske Terme с дневными тарифами и ссылкой на справочник."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/resava/index.mdx",
+      "title": "Ресава: Манасия, Ресавская пещера и Лисине",
+      "live_url": "https://rslive.ru/lifestyle/travel/resava/",
+      "summaries": [
+        "Добавили Крупайско-Врело и водопад Прскало, варианты отдельных маршрутов по Хомолью и Кучаю."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/short-nature-trips/index.mdx",
+      "title": "Короткие природные поездки по Сербии",
+      "live_url": "https://rslive.ru/lifestyle/travel/short-nature-trips/",
+      "summaries": [
+        "Добавили пещеру Стопича с зимним режимом и тарифом, Росомачки-Лонци и сведения о подходе."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/fortresses/index.mdx",
+      "title": "Крепости Сербии: куда ехать и с чем совмещать",
+      "live_url": "https://rslive.ru/lifestyle/travel/fortresses/",
+      "summaries": [
+        "Добавили крепость Ужице: зимний график, бесплатные экскурсии, карта и контакты; ночной режим ворот Верхнего города Белграда."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/belgrade-viewpoints/index.mdx",
+      "title": "Панорамы Белграда: смотровые площадки и Авала",
+      "live_url": "https://rslive.ru/lifestyle/travel/belgrade-viewpoints/",
+      "summaries": [
+        "Добавили семь смотровых точек Белграда и Авалы, цены башен Кула и Авала, транспорт, карты и условия посещения террас."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/culture/belgrade-neighborhoods/index.mdx",
+      "title": "Архитектура Белграда: четыре прогулки по районам",
+      "live_url": "https://rslive.ru/lifestyle/culture/belgrade-neighborhoods/",
+      "summaries": [
+        "Добавили маршруты к муралам с авторами и адресами, портрет Елизаветы Начич, дворцовый комплекс Дединья с порядком записи и тарифом."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/ovcar-kablar-cacak/index.mdx",
+      "title": "Овчарско-Кабларское ущелье и Чачак",
+      "live_url": "https://rslive.ru/lifestyle/travel/ovcar-kablar-cacak/",
+      "summaries": [
+        "Добавили Kablar Skywalk, зимнее закрытие площадки и отдельное ограничение тропы Sveti Sava, тариф первого сезона."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/fun/gyms/index.mdx",
+      "title": "Тренажёрные залы Белграда и FitPass",
+      "live_url": "https://rslive.ru/lifestyle/fun/gyms/",
+      "summaries": [
+        "Добавили сравнение девяти фитнес-клубов, тарифы Mega Gym, FitPass и WellnessLand, условия годовых абонементов, заморозки и отмены."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/fun/children-sports/index.mdx",
+      "title": "Детские спортивные секции в Белграде",
+      "live_url": "https://rslive.ru/lifestyle/fun/children-sports/",
+      "summaries": [
+        "Добавили детские спортивные секции, бесплатную лёгкую атлетику, цены школ плавания, условия членства и квалификации тренеров."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/edu/school/secondary-admission/index.mdx",
+      "title": "Поступление в среднюю школу",
+      "live_url": "https://rslive.ru/edu/school/secondary-admission/",
+      "summaries": [
+        "Уточнили олимпиадные баллы по предметам, правила для специализированных филологических, математических, двуязычных и спортивных классов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/edu/university/index.mdx",
+      "title": "Высшее образование в Сербии",
+      "live_url": "https://rslive.ru/edu/university/",
+      "summaries": [
+        "Добавили правила зачёта олимпиад при поступлении в ETF, MATF и PMF Niš."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/familiar-foods/index.mdx",
+      "title": "Привычные продукты в Сербии: чем заменить и где купить",
+      "live_url": "https://rslive.ru/lifestyle/familiar-foods/",
+      "summaries": [
+        "Добавили поставщиков красной и чёрной икры, цены, доставку, каталоги восьми Mix Markt и различия натуральной икры и имитации."
+      ]
+    }
+  ]
+}
