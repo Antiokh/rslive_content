@@ -1,9 +1,9 @@
 {
   "date": "2026-12-30",
   "hours": 24,
-  "generated_at": "2026-12-30T20:36:14.990048+00:00",
-  "commit_count": 5,
-  "article_count": 28,
+  "generated_at": "2026-12-30T21:52:09.106088+00:00",
+  "commit_count": 6,
+  "article_count": 34,
   "articles": [
     {
       "repo_path": "src/content/docs/lifestyle/familiar-foods/index.mdx",
@@ -227,6 +227,54 @@
       "live_url": "https://rslive.ru/lifestyle/ecology/recycling/",
       "summaries": [
         "Разграничили возврат оборотной тары, добровольные автоматы и планируемую депозитную систему для одноразовой упаковки."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/drones/index.mdx",
+      "title": "Дроны в Сербии: разрешения, ввоз и правила полётов",
+      "live_url": "https://rslive.ru/gov/law/drones/",
+      "summaries": [
+        "Добавили действующие требования к гражданским дронам, разрешения на полёт и аэросъёмку, таможенные формальности и календарь перехода на новые правила в 2027 году."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/lavender-fields/index.mdx",
+      "title": "Лавандовые поля Сербии: сезон, посещение и фотосессии",
+      "live_url": "https://rslive.ru/lifestyle/travel/lavender-fields/",
+      "summaries": [
+        "Добавили лавандовые поля Сербии и окрестностей, карты Темерина и Сремских-Карловцев, условия сезонного посещения, сбор и фотосессии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/index.mdx",
+      "title": "Законы Республики Сербия",
+      "live_url": "https://rslive.ru/gov/law/",
+      "summaries": [
+        "Добавили переход к правилам гражданских дронов и аэросъёмки."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/photography/index.mdx",
+      "title": "Фотосъёмка людей в Сербии: закон, дети, соцсети и судебная практика",
+      "live_url": "https://rslive.ru/gov/law/photography/",
+      "summaries": [
+        "Добавили ссылку на отдельные требования к аэросъёмке."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/index.mdx",
+      "title": "Путешествия по Сербии",
+      "live_url": "https://rslive.ru/lifestyle/travel/",
+      "summaries": [
+        "Добавили тематический маршрут по лавандовым полям."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/travel/fruska-gora-sremski-karlovci/index.mdx",
+      "title": "Фрушка-гора и Сремски-Карловци",
+      "live_url": "https://rslive.ru/lifestyle/travel/fruska-gora-sremski-karlovci/",
+      "summaries": [
+        "Добавили сезонный вариант поездки на лавандовые плантации."
       ]
     }
   ]
