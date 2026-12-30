@@ -1,9 +1,9 @@
 {
   "date": "2026-12-30",
   "hours": 24,
-  "generated_at": "2026-12-30T13:30:37.833424+00:00",
-  "commit_count": 2,
-  "article_count": 12,
+  "generated_at": "2026-12-30T13:54:42.061860+00:00",
+  "commit_count": 3,
+  "article_count": 18,
   "articles": [
     {
       "repo_path": "src/content/docs/lifestyle/familiar-foods/index.mdx",
@@ -99,6 +99,54 @@
       "live_url": "https://rslive.ru/sr/beli-karton/",
       "summaries": [
         "Појаснили смо пријаву боравишта код страног домаћина и подношење пријаве у полицији у року од 24 часа ако електронска услуга није доступна."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/finance/index.mdx",
+      "title": "Финансовые вопросы",
+      "live_url": "https://rslive.ru/move/finance/",
+      "summaries": [
+        "Уточнили доступность KoronaPay и Unistream, условия PostCash и переводов на карту и счёт, ограничения Банка России и проверку комиссий."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/sanctions/index.mdx",
+      "title": "Санкции против России и ограничения для россиян в Сербии",
+      "live_url": "https://rslive.ru/gov/sanctions/",
+      "summaries": [
+        "Добавили санкции ЕС от 23 июля в отношении оператора системы «Золотая Корона», отсутствие Сербии в списке направлений и сообщение европейского оператора."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/russians-in-serbia/sanctions/index.mdx",
+      "title": "Sanctions against Russia and restrictions affecting Russian citizens in Serbia",
+      "live_url": "https://rslive.ru/en/russians-in-serbia/sanctions/",
+      "summaries": [
+        "Added the EU listing of the Zolotaya Korona system operator on 23 July 2026, Serbia’s absence from the public destination list and the European operator’s notice."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/rusi-u-srbiji/sankcije/index.mdx",
+      "title": "Санкције против Русије и ограничења за руске држављане у Србији",
+      "live_url": "https://rslive.ru/sr/rusi-u-srbiji/sankcije/",
+      "summaries": [
+        "Додали смо санкције ЕУ од 23. јула према оператеру система „Золотая Корона”, одсуство Србије са списка одредишта и обавештење европског оператера."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/euprava/index.mdx",
+      "title": "Портал eUprava (сербские Госуслуги)",
+      "live_url": "https://rslive.ru/integration/euprava/",
+      "summaries": [
+        "Добавили оплату административных сборов через ePlati, Apple Pay и Google Pay, электронную проверку платежей и запланированное автозаполнение с 1 января 2027 года."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/taxes/index.mdx",
+      "title": "Налоги и пошлины",
+      "live_url": "https://rslive.ru/gov/taxes/",
+      "summaries": [
+        "Добавили ePlati в перечень государственных платёжных сервисов с разделением назначения ePlati, ePorezi и LPA."
       ]
     }
   ]
