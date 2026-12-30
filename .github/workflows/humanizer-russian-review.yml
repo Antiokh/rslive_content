@@ -61,15 +61,21 @@ jobs:
                 (pr.base?.ref !== 'main' ||
                  pr.head?.repo?.full_name !== context.repo.owner + '/' + context.repo.repo ||
                  pr.user?.login === 'dependabot[bot]')) return;
+            const baseTip = await github.rest.git.getRef({
+              owner: context.repo.owner, repo: context.repo.repo,
+              ref: 'heads/' + pr.base.ref,
+            });
+            const baseSha = baseTip.data.object.sha;
+            if (!/^[a-f0-9]{40}$/.test(baseSha)) throw new Error('Invalid base branch SHA');
             core.setOutput('active', 'true');
             core.setOutput('number', String(number));
-            core.setOutput('base_sha', pr.base.sha);
+            core.setOutput('base_sha', baseSha);
             core.setOutput('head_sha', pr.head.sha);
             core.setOutput('head_repo', pr.head.repo.full_name);
             core.setOutput('author', pr.user?.login || '');
             core.setOutput('target', JSON.stringify({
               head: { sha: pr.head.sha },
-              base: { ref: pr.base.ref, sha: pr.base.sha },
+              base: { ref: pr.base.ref, sha: baseSha },
             }));
       - name: Уведомление при недоступности исходного PR
         if: >-
@@ -264,11 +270,15 @@ jobs:
             const fs = require('fs');
             const number = Number(process.env.REVIEW_PR_NUMBER);
             const expected = JSON.parse(process.env.REVIEW_TARGET);
-            const isCurrent = pr =>
-              pr.state === 'open' &&
-              pr.head?.sha === expected.head.sha &&
-              pr.base?.ref === expected.base.ref &&
-              pr.base?.sha === expected.base.sha;
+            const isCurrent = async pr => {
+              if (pr.state !== 'open' || pr.head?.sha !== expected.head.sha ||
+                  pr.base?.ref !== expected.base.ref) return false;
+              const baseTip = await github.rest.git.getRef({
+                owner: context.repo.owner, repo: context.repo.repo,
+                ref: 'heads/' + pr.base.ref,
+              });
+              return baseTip.data.object.sha === expected.base.sha;
+            };
             const getPr = async () => {
               for (let attempt = 1; attempt <= 3; attempt++) {
                 try {
@@ -298,6 +308,7 @@ jobs:
             const ledgerBody = text => text.trimEnd() + '\n\n<!-- humanizer-inline-ledger:v1 ' +
               reserved + ' ' + [...seen].sort().join(',') + ' -->\n';
             let summaryId = existing?.id;
+            let lastWrittenBody = null;
             const writeSummary = async text => {
               const params = { owner: context.repo.owner, repo: context.repo.repo, body: ledgerBody(text) };
               if (summaryId != null) await github.rest.issues.updateComment({ ...params, comment_id: summaryId });
@@ -305,14 +316,18 @@ jobs:
                 const result = await github.rest.issues.createComment({ ...params, issue_number: number });
                 summaryId = result?.data?.id;
               }
+              lastWrittenBody = params.body;
             };
-            const stillCurrent = async () => {
+            const warning = markers[0] + '\n## 📝 Отзыв редколлегии\n\n' +
+              '⚠️ Проверка не завершилась: не удалось подтвердить актуальные refs PR. Прежний отчёт не подтверждает текущую версию.';
+            const stillCurrent = async (onFailure = null) => {
               try {
-                return isCurrent(await getPr());
+                const current = await isCurrent(await getPr());
+                if (!current && onFailure) await onFailure();
+                return current;
               } catch (error) {
-                const warning = markers[0] + '\n## 📝 Отзыв редколлегии\n\n' +
-                  '⚠️ Проверка не завершилась: не удалось подтвердить актуальные refs PR. Прежний отчёт не подтверждает текущую версию.';
-                await writeSummary(warning);
+                if (onFailure) await onFailure();
+                else await writeSummary(warning);
                 core.setFailed('Unable to confirm PR refs: ' + error.message);
                 return false;
               }
@@ -325,6 +340,7 @@ jobs:
             // GitHub supports inline review comments only on actual diff lines.
             // Never guess the location from the Humanizer synthetic text line.
             let reviewComments = [];
+            let newIds = [];
             try {
               const suggested = fs.existsSync(process.env.INLINE_PATH)
                 ? JSON.parse(fs.readFileSync(process.env.INLINE_PATH, 'utf8')) : [];
@@ -395,18 +411,41 @@ jobs:
                 return { path: first.path, line: first.line, side: 'RIGHT',
                   body: commentBody + '\n\n<!-- humanizer-inline-ids:' + ids.join(',') + ' -->' };
               });
-              // Persist the reservation before attempting a write. A timeout
-              // may follow a successful POST, and deleted review comments must
-              // never release the lifetime budget. Uncertain slots remain used.
-              for (const group of candidates) for (const item of group) seen.add(item.id);
-              reserved += candidates.length;
+              // No reservation until the base/head refs are checked.
+              newIds = candidates.flatMap(group => group.map(item => item.id));
             } catch (error) {
               reviewComments = [];
               core.warning('Unable to prepare inline review: ' + error.message);
             }
             if (!await stillCurrent()) return;
+            if (!reviewComments.length) {
+              await writeSummary(body);
+              return;
+            }
+            // Reserve before POST: a timeout can follow a successful request.
+            // If refs cannot be verified before the POST, release only our own
+            // reservation; never overwrite any newer run's summary.
+            const previousReserved = reserved;
+            const previousSeen = new Set(seen);
+            reserved += reviewComments.length;
+            for (const id of newIds) seen.add(id);
             await writeSummary(body);
-            if (reviewComments.length && await stillCurrent()) {
+            const rollbackUnstarted = async () => {
+              reserved = previousReserved;
+              seen.clear();
+              for (const id of previousSeen) seen.add(id);
+              if (summaryId == null || lastWrittenBody == null) return;
+              try {
+                const live = (await github.rest.issues.getComment({
+                  owner: context.repo.owner, repo: context.repo.repo, comment_id: summaryId,
+                })).data;
+                if (live.user?.login === 'github-actions[bot]' && live.body === lastWrittenBody)
+                  await writeSummary(warning);
+              } catch (error) {
+                core.warning('Unable to release unstarted inline reservation safely: ' + error.message);
+              }
+            };
+            if (await stillCurrent(rollbackUnstarted)) {
               try {
                 await github.rest.pulls.createReview({
                   owner: context.repo.owner, repo: context.repo.repo,

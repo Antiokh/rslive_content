@@ -170,30 +170,52 @@ _WEB_ADDRESS_RE = re.compile(
 
 
 def _mask_markdown_destinations(chars: list[str], text: str) -> None:
-    """Mask balanced inline link destinations; preserve the preceding label."""
-    for match in re.finditer(r"(?<!\\)\]\(", text):
-        start = match.end()
-        depth = 1
-        cursor = start
-        while cursor < len(text) and text[cursor] != "\n":
-            if text[cursor] == "\\":
-                cursor += 2
-                continue
-            if text[cursor] == "(":
-                depth += 1
-            elif text[cursor] == ")":
-                depth -= 1
-                if depth == 0:
-                    _mask_span(chars, start, cursor)
-                    break
-            cursor += 1
+    """Scan each line once; mask only closed, balanced link destinations."""
+    stack: list[tuple[int, bool]] = []
+    intervals: list[tuple[int, int]] = []
+    escaped = False
+    previous_unescaped_bracket = False
+    for index, char in enumerate(text):
+        if char == "\n":
+            stack.clear()
+            escaped = False
+            previous_unescaped_bracket = False
+            continue
+        if escaped:
+            escaped = False
+            previous_unescaped_bracket = False
+            continue
+        if char == "\\":
+            escaped = True
+            previous_unescaped_bracket = False
+            continue
+        if char == "(":
+            stack.append((index + 1, previous_unescaped_bracket))
+        elif char == ")" and stack:
+            start, is_destination = stack.pop()
+            if is_destination:
+                intervals.append((start, index))
+        previous_unescaped_bracket = char == "]"
+    # Merge nested closed ranges before masking; avoid rescanning a nested
+    # destination once per opener. An unclosed opener cannot hide body prose.
+    merged: list[tuple[int, int]] = []
+    for start, end in sorted(intervals):
+        if merged and start <= merged[-1][1]:
+            merged[-1] = (merged[-1][0], max(end, merged[-1][1]))
+        else:
+            merged.append((start, end))
+    for start, end in merged:
+        _mask_span(chars, start, end)
 
 
 def mask_editorial_addresses(text: str) -> str:
     chars = list(text)
     _mask_markdown_destinations(chars, text)
     for regex in (_EMAIL_RE, _WEB_ADDRESS_RE):
-        for match in regex.finditer(text):
+        # Do not rescan a masked Markdown destination; it must not swallow
+        # ordinary visible prose immediately following the closing parenthesis.
+        masked_text = "".join(chars)
+        for match in regex.finditer(masked_text):
             value = match.group(0).rstrip(".,;:!?")
             # Keep unmatched closing parentheses and terminal punctuation.
             # Count once; even a long, malformed URL is processed linearly.
@@ -1398,6 +1420,15 @@ description: Описание программы и условия участи�
         "Почта: " + " " * len("name+alias@example.org")
         + ".\nСайт: (" + " " * len("https://example.org/a(b)") + "), далее."
     ), repr(masked)
+    adjacent = "[ссылка](https://example.org)workshop — обычное слово."
+    assert mask_editorial_addresses(adjacent) == (
+        "[ссылка](" + " " * len("https://example.org") + ")workshop — обычное слово."
+    )
+    malformed = "](" * 10000 + "видимый текст"
+    assert mask_editorial_addresses(malformed) == malformed
+    assert mask_editorial_addresses("[текст](/a(b(c))/)следом") == (
+        "[текст](" + " " * len("/a(b(c))/") + ")следом"
+    )
     # If a title shares a line with actual prose it is not an isolated rubric.
     shared_text, shared_scope = editorial_input(
         '<Aside title="Выбор процедуры">Текст в той же строке.</Aside>'

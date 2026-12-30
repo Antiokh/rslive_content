@@ -52,10 +52,14 @@ const pr = {
 };
 
 (async () => {
-  async function resolvePr(prData, eventName = "workflow_dispatch") {
+  async function resolvePr(prData, eventName = "workflow_dispatch", baseTip = expected.base.sha) {
     const outputs = {};
     await resolve(
-      { rest: { pulls: { get: async () => ({ data: prData }) } } },
+      { rest: { pulls: { get: async () => ({ data: prData }) },
+        git: { getRef: async args => {
+          assert.equal(args.ref, "heads/" + prData.base.ref);
+          return {data: {object: {sha: baseTip}}};
+        } } } },
       { eventName, repo: { owner: "Antiokh", repo: "rslive_content" } },
       { setOutput: (k, v) => { outputs[k] = v; }, info: () => {} },
       { env: { REVIEW_PR_NUMBER: "7" } },
@@ -65,6 +69,10 @@ const pr = {
 
   assert.equal((await resolvePr(pr)).active, "true");
   assert.deepEqual(JSON.parse((await resolvePr(pr)).target), expected);
+  const staleBaseMetadata = {...pr, base: {...pr.base, sha: "c".repeat(40)}};
+  const fresh = await resolvePr(staleBaseMetadata);
+  assert.equal(fresh.base_sha, expected.base.sha);
+  assert.deepEqual(JSON.parse(fresh.target), expected);
   for (const excluded of [
     { ...pr, state: "closed" },
     { ...pr, base: { ...pr.base, ref: "release" } },
@@ -187,10 +195,13 @@ const pr = {
 
   async function run({ current = pr, comments = [], oldInline = [],
                        patch = "@@ -1 +1,2 @@\n context\n+новая строка",
-                       changedAfter = null, notes = defaultNotes, lookupFailsAt = null } = {}) {
+                       changedAfter = null, notes = defaultNotes, lookupFailsAt = null,
+                       tipChangesAt = null, newerSummary = false, postFails = false } = {}) {
     fs.writeFileSync(inlineFile, JSON.stringify(notes));
     const writes = [];
     let reads = 0;
+    let tipReads = 0;
+    let liveBody = null;
     const github = {
       rest: {
         pulls: {
@@ -201,12 +212,27 @@ const pr = {
           },
           listFiles: async () => {},
           listReviewComments: async () => {},
-          createReview: async args => writes.push({ kind: "review", args }),
+          createReview: async args => {
+            writes.push({ kind: "review", args });
+            if (postFails) throw new Error("Ambiguous POST outcome");
+          },
         },
+        git: { getRef: async args => {
+          assert.equal(args.ref, "heads/main");
+          return {data: {object: {sha: tipChangesAt !== null && tipReads++ >= tipChangesAt
+            ? "c".repeat(40) : expected.base.sha}}};
+        }},
         issues: {
           listComments: async () => {},
-          createComment: async args => writes.push({ kind: "comment", args }),
-          updateComment: async args => writes.push({ kind: "update", args }),
+          getComment: async () => ({data: { user: {login: "github-actions[bot]"},
+            body: newerSummary ? "newer run report" : liveBody }}),
+          createComment: async args => {
+            liveBody = args.body; writes.push({ kind: "comment", args });
+            return { data: {id: 12} };
+          },
+          updateComment: async args => {
+            liveBody = args.body; writes.push({ kind: "update", args });
+          },
         },
       },
       paginate: async fn => {
@@ -220,7 +246,7 @@ const pr = {
     };
     await publish(github,
       { repo: { owner: "Antiokh", repo: "rslive_content" } },
-      { info: () => {}, warning: msg => { throw new Error(msg); },
+      { info: () => {}, warning: msg => writes.push({ kind: "warning", msg }),
         setFailed: msg => writes.push({ kind: "failed", msg }) },
       { env: {
         COMMENT_PATH: commentFile, INLINE_PATH: inlineFile,
@@ -243,8 +269,10 @@ const pr = {
     }] })).map(x => x.kind), ["comment"]);
     assert.deepEqual((await run({ current: { ...pr, state: "closed" } })).map(x => x.kind), []);
     assert.deepEqual((await run({ changedAfter: {
-      ...pr, base: { ...pr.base, sha: "c".repeat(40) },
+      ...pr, base: { ...pr.base, ref: "other" },
     } })).map(x => x.kind), []);
+    assert.deepEqual((await run({ current: staleBaseMetadata })).map(x => x.kind), ["comment", "review"]);
+    assert.deepEqual((await run({ tipChangesAt: 1 })).map(x => x.kind), []);
     // A contributor cannot spoof ownership by pasting the hidden summary marker.
     assert.deepEqual((await run({ comments: [{
       id: 10, user: { login: "contributor" },
@@ -261,7 +289,19 @@ const pr = {
       assert.ok(failed.some(x => x.kind === "failed"));
       assert.ok(failed.filter(x => x.kind === "update").at(-1).args.body.includes("не удалось подтвердить"));
       assert.ok(!failed.some(x => x.kind === "review"));
+      const saved = failed.filter(x => x.kind === "update").at(-1).args.body;
+      assert.match(saved, /humanizer-inline-ledger:v1 0  -->/);
+      const retry = await run({ comments: [{ ...existingSummary, body: saved }] });
+      assert.ok(retry.some(x => x.kind === "review"));
     }
+    const movedAfterReservation = await run({ comments: [existingSummary], tipChangesAt: 2 });
+    assert.deepEqual(movedAfterReservation.map(x => x.kind), ["update", "update"]);
+    assert.match(movedAfterReservation.at(-1).args.body, /humanizer-inline-ledger:v1 0  -->/);
+    const newer = await run({comments: [existingSummary], tipChangesAt: 2, newerSummary: true});
+    assert.deepEqual(newer.map(x => x.kind), ["update"]);
+    const uncertain = await run({comments: [existingSummary], postFails: true});
+    assert.deepEqual(uncertain.map(x => x.kind), ["update", "review", "warning"]);
+    assert.match(uncertain[0].args.body, /humanizer-inline-ledger:v1 1 /);
     const quotedId = await run({ oldInline: [{
       user: { login: "github-actions[bot]" },
       body: "> Ложный маркер humanizer-inline:" + id + " здесь лишь цитируется.",
