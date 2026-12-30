@@ -2,8 +2,8 @@
   "date": "2026-12-30",
   "hours": 24,
   "generated_at": "2026-12-30T07:36:24.578695+00:00",
-  "commit_count": 1,
-  "article_count": 3,
+  "commit_count": 2,
+  "article_count": 5,
   "articles": [
     {
       "repo_path": "src/content/docs/lifestyle/familiar-foods/index.mdx",
@@ -27,6 +27,22 @@
       "live_url": "https://rslive.ru/sr/ruske-namirnice-i-zamene/",
       "summaries": [
         "Додали смо понуду црвене икре и црног кавијара, цене, доставу, каталоге осам продавница Mix Markt и објашњење разлике између правог кавијара и имитације. Објаснили смо разлику између заслађеног и незаслађеног кондензованог млека."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/passport/index.mdx",
+      "title": "Гражданство и паспорт",
+      "live_url": "https://rslive.ru/integration/passport/",
+      "summaries": [
+        "Уточнили пределы усмотрения МВД по статье 41 при общем приёме и браке, добавили ссылку на сравнение европейских стран."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/passport/europe/index.mdx",
+      "title": "Гражданство в Европе: право и усмотрение",
+      "live_url": "https://rslive.ru/integration/passport/europe/",
+      "summaries": [
+        "Сравнили законодательство 51 европейской и трансконтинентальной юрисдикции: обычную натурализацию и гражданство по браку, право на приём и усмотрение государства."
       ]
     }
   ]
