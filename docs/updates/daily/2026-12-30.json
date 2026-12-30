@@ -1,9 +1,9 @@
 {
   "date": "2026-12-30",
   "hours": 24,
-  "generated_at": "2026-12-30T13:54:42.061860+00:00",
-  "commit_count": 3,
-  "article_count": 18,
+  "generated_at": "2026-12-30T17:44:27.584430+00:00",
+  "commit_count": 4,
+  "article_count": 22,
   "articles": [
     {
       "repo_path": "src/content/docs/lifestyle/familiar-foods/index.mdx",
@@ -147,6 +147,38 @@
       "live_url": "https://rslive.ru/gov/taxes/",
       "summaries": [
         "Добавили ePlati в перечень государственных платёжных сервисов с разделением назначения ePlati, ePorezi и LPA."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/boravak/volontiranje/expo-playmakers/index.mdx",
+      "title": "Волонтёрство на EXPO 2027 в Белграде",
+      "live_url": "https://rslive.ru/arrival/boravak/volontiranje/expo-playmakers/",
+      "summaries": [
+        "Добавили условия участия иностранцев в EXPO 2027, порядок регистрации, календарь отбора, льготы, договор и миграционные требования."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/boravak/volontiranje/index.mdx",
+      "title": "РВП по волонтёрству",
+      "live_url": "https://rslive.ru/arrival/boravak/volontiranje/",
+      "summaries": [
+        "Добавили отдельный путь к участию в Expo Playmakers и разграничили краткосрочное участие и долгосрочную волонтёрскую программу."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/corruption-reporting/index.mdx",
+      "title": "Как сообщить о коррупции и злоупотреблениях в Сербии",
+      "live_url": "https://rslive.ru/gov/law/corruption-reporting/",
+      "summaries": [
+        "Добавили порядок обращения в прокуратуру и Агентство по предотвращению коррупции, защиту информаторов и историю закрытого портала Ko si bre ti на основе шести ответов государственных органов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/ombudsman/index.mdx",
+      "title": "Защитник граждан: жалоба на государственный орган",
+      "live_url": "https://rslive.ru/gov/ombudsman/",
+      "summaries": [
+        "Добавили навигацию по процедурам сообщения о коррупции, злоупотреблениях и защиты информаторов."
       ]
     }
   ]
