@@ -37,9 +37,9 @@ const publish = new AsyncFunction("github", "context", "core", "process", "requi
   extract(workflow, "Комментарий и замечания в diff"));
 const resolve = new AsyncFunction("github", "context", "core", "process",
   extract(workflow, "Получение текущих refs PR"));
-const refresh = new AsyncFunction("github", "context", "core",
+const refresh = new AsyncFunction("github", "context", "core", "setTimeout",
   extract(dispatcher, "Повторная проверка открытых PR к main"));
-const lookupFailure = new AsyncFunction("github", "context", "core",
+const lookupFailure = new AsyncFunction("github", "context", "core", "process",
   extract(workflow, "Уведомление при недоступности исходного PR"));
 
 const expected = {
@@ -89,7 +89,7 @@ const pr = {
   assert.equal(seenDispatch[0].workflow_id, "humanizer-russian-review.yml");
 
   // One rejected dispatch must not suppress all later PRs.
-  const attempted = [], messages = [];
+  const attempted = [], warnings = [], failures = [];
   await refresh({
     paginate: async () => [
       { number: 10, ...pr },
@@ -107,10 +107,31 @@ const pr = {
       } },
     },
   }, { repo: { owner: "Antiokh", repo: "rslive_content" } },
-  { info: () => {}, warning: msg => messages.push(msg),
-    setFailed: msg => messages.push(msg) });
+  { info: () => {}, warning: msg => warnings.push(msg),
+    setFailed: msg => failures.push(msg) });
   assert.deepEqual(attempted, ["10", "11"]);
-  assert.ok(messages.some(x => x.includes("10")));
+  assert.ok(warnings.some(x => x.includes("10")));
+  assert.ok(failures.some(x => x.includes("10")));
+
+  const retryDelays = [], throttleAttempts = [];
+  await refresh({
+    paginate: async () => [{number: 7, ...pr}, {number: 8, ...pr}],
+    rest: { pulls: { list: async () => {} }, actions: {
+      createWorkflowDispatch: async args => {
+        throttleAttempts.push(args.inputs.pr_number);
+        if (throttleAttempts.length === 1) {
+          const error = new Error("Secondary rate limit");
+          error.status = 403;
+          error.response = { headers: {"retry-after": "30"} };
+          throw error;
+        }
+      },
+    } },
+  }, { repo: { owner: "Antiokh", repo: "rslive_content" } },
+  { info: () => {}, warning: () => {}, setFailed: msg => { throw new Error(msg); } },
+  (callback, ms) => { retryDelays.push(ms); callback(); });
+  assert.deepEqual(throttleAttempts, ["7", "7", "8"]);
+  assert.deepEqual(retryDelays, [30000]);
 
   // If the initial API lookup fails, invalidate a bot-owned summary only,
   // using the GitHub pull_request event identity (no unconfirmed SHA).
@@ -133,6 +154,25 @@ const pr = {
   assert.equal(failureWrites[0].kind, "update");
   assert.ok(failureWrites[0].args.body.includes("Прежний отчёт не подтверждает"));
 
+  // A manually dispatched run cannot establish refs on an API failure.
+  // It may invalidate an existing bot-owned summary, not create a new one.
+  const dispatchedContext = { eventName: "workflow_dispatch",
+    repo: { owner: "Antiokh", repo: "rslive_content" } };
+  const reservedLedger = "<!-- humanizer-inline-ledger:v1 8 " + "a".repeat(20) + " -->";
+  failureGithub.paginate = async () => [{
+    id: 42, user: { login: "github-actions[bot]" },
+    body: "<!-- humanizer-russian-review -->\n" + reservedLedger,
+  }];
+  await lookupFailure(failureGithub, dispatchedContext, {},
+    { env: { REVIEW_PR_NUMBER: "7" } });
+  assert.equal(failureWrites.at(-1).kind, "update");
+  assert.ok(failureWrites.at(-1).args.body.includes(reservedLedger));
+  const before = failureWrites.length;
+  failureGithub.paginate = async () => [];
+  await lookupFailure(failureGithub, dispatchedContext, {},
+    { env: { REVIEW_PR_NUMBER: "7" } });
+  assert.equal(failureWrites.length, before);
+
 
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), "rslive-humanizer-"));
   const commentFile = path.join(temp, "comment.md");
@@ -147,14 +187,18 @@ const pr = {
 
   async function run({ current = pr, comments = [], oldInline = [],
                        patch = "@@ -1 +1,2 @@\n context\n+новая строка",
-                       changedAfter = null, notes = defaultNotes } = {}) {
+                       changedAfter = null, notes = defaultNotes, lookupFailsAt = null } = {}) {
     fs.writeFileSync(inlineFile, JSON.stringify(notes));
     const writes = [];
     let reads = 0;
     const github = {
       rest: {
         pulls: {
-          get: async () => ({ data: changedAfter && reads++ >= 1 ? changedAfter : current }),
+          get: async () => {
+            const call = reads++;
+            if (lookupFailsAt === call) throw Object.assign(new Error("Lookup failed"), { status: 404 });
+            return { data: changedAfter && call >= 1 ? changedAfter : current };
+          },
           listFiles: async () => {},
           listReviewComments: async () => {},
           createReview: async args => writes.push({ kind: "review", args }),
@@ -176,7 +220,8 @@ const pr = {
     };
     await publish(github,
       { repo: { owner: "Antiokh", repo: "rslive_content" } },
-      { info: () => {}, warning: msg => { throw new Error(msg); } },
+      { info: () => {}, warning: msg => { throw new Error(msg); },
+        setFailed: msg => writes.push({ kind: "failed", msg }) },
       { env: {
         COMMENT_PATH: commentFile, INLINE_PATH: inlineFile,
         REVIEW_PR_NUMBER: "7", REVIEW_TARGET: JSON.stringify(expected),
@@ -209,6 +254,27 @@ const pr = {
       id: 12, user: { login: "github-actions[bot]" },
       body: "<!-- humanizer-russian-review -->",
     }] })).map(x => x.kind), ["update", "review"]);
+    const existingSummary = { id: 12, user: { login: "github-actions[bot]" },
+      body: "<!-- humanizer-russian-review -->" };
+    for (const lookupFailsAt of [0, 1, 2]) {
+      const failed = await run({ comments: [existingSummary], lookupFailsAt });
+      assert.ok(failed.some(x => x.kind === "failed"));
+      assert.ok(failed.filter(x => x.kind === "update").at(-1).args.body.includes("не удалось подтвердить"));
+      assert.ok(!failed.some(x => x.kind === "review"));
+    }
+    const quotedId = await run({ oldInline: [{
+      user: { login: "github-actions[bot]" },
+      body: "> Ложный маркер humanizer-inline:" + id + " здесь лишь цитируется.",
+    }]});
+    assert.ok(quotedId.some(x => x.kind === "review"));
+    const groupNew = await run({ oldInline: [{
+      user: { login: "github-actions[bot]" },
+      body: "<!-- humanizer-inline:" + id + " -->",
+    }], notes: [defaultNotes[0], {...defaultNotes[0], id: "b".repeat(20), body: "Новое"}] });
+    const newBody = groupNew.find(x => x.kind === "review").args.comments[0].body;
+    assert.ok(newBody.includes("Новое"));
+    assert.ok(!newBody.includes(id));
+
 
     // Source lines beginning "++" arrive as "+++" in Git's hunk; counting
     // them is necessary to anchor subsequent lines correctly.
@@ -239,6 +305,16 @@ const pr = {
     const followUp = await run({ notes: manyNotes, patch: manyPatch,
       oldInline: alreadyPublished.slice(0, 2) });
     assert.equal(followUp.find(x => x.kind === "review").args.comments.length, 6);
+    // A deleted inline comment does not refund a reserved slot; the summary
+    // ledger is written before createReview and is independent of deletions.
+    const savedSummary = firstBatch.find(x => x.kind === "comment").args.body;
+    assert.match(savedSummary, /humanizer-inline-ledger:v1 8 /);
+    const afterDeletion = await run({ notes: manyNotes, patch: manyPatch,
+      comments: [{ ...existingSummary, body: savedSummary }],
+      oldInline: alreadyPublished.slice(0, 2) });
+    assert.deepEqual(afterDeletion.map(x => x.kind), ["update"]);
+    assert.match(afterDeletion[0].args.body, /humanizer-inline-ledger:v1 8 /);
+
 
     console.log("Humanizer inline publication, ref checks, spoofing and dispatch: OK");
   } finally {

@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-26",
+  "hours": 24,
+  "generated_at": "2026-12-26T14:12:33.431Z",
+  "commit_count": 3,
+  "article_count": 4,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/integration/driver_license/index.mdx",
+      "title": "Замена водительских прав РФ на сербские",
+      "live_url": "https://rslive.ru/integration/driver_license/",
+      "summaries": [
+        "Разъяснили, когда постоянно проживающие в Сербии граждане России могут водить в РФ по сербским правам без восстановления российских: постановление КС РФ от 7 апреля 2026 года, порог 183 дня за 12 месяцев и ограничения для работы водителем."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/psy/index.mdx",
+      "title": "Психологическая помощь",
+      "live_url": "https://rslive.ru/adaptation/psy/",
+      "summaries": [
+        "Добавили к самооценке пять вопросов о психологическом благополучии WHO-5 и перешли на апробированные русские версии шкал психологической и социокультурной адаптации."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/med/doctors/index.mdx",
+      "title": "Русскоязычные врачи",
+      "live_url": "https://rslive.ru/med/doctors/",
+      "summaries": [
+        "Добавили каталог медицинских учреждений и дополнительные фильтры врачей по языку, формату приёма, возрастным группам и клиникам; сведения о лицензиях показаны с датой сверки."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/psy/specialists/index.mdx",
+      "title": "Где найти специалиста",
+      "live_url": "https://rslive.ru/adaptation/psy/specialists/",
+      "summaries": [
+        "Добавили дополнительные фильтры психологов, психотерапевтов и психиатров по языку, формату приёма, возрасту и клиникам."
+      ]
+    }
+  ]
+}

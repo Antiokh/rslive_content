@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-13",
+  "hours": 24,
+  "generated_at": "2026-12-13T22:56:00+01:00",
+  "commit_count": 3,
+  "article_count": 7,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/arrival/business/fairs/index.mdx",
+      "title": "Торговля на ярмарках, базарах и фестивалях",
+      "live_url": "https://rslive.ru/arrival/business/fairs/",
+      "summaries": [
+        "Добавили инструкцию по законной продаже личных вещей, хендмейда, продуктов и других товаров, регистрации на короткий срок, фискализации и обязанностям организаторов после изменений закона в 2026 году."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/blog/zajedno-za-baric/index.mdx",
+      "title": "Вместе за Барич: как русскоязычное сообщество Сербии помогает пострадавшим",
+      "live_url": "https://rslive.ru/blog/zajedno-za-baric/",
+      "summaries": [
+        "Рассказали об участии русскоязычных волонтёров и общественных пространств в помощи Баричу и собрали проверенные способы пожертвовать деньги, сдать кровь и подключиться к восстановлению."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/solidarity-with-baric/index.mdx",
+      "title": "Solidarity with Barič: how Serbia’s Russian-speaking community is helping",
+      "live_url": "https://rslive.ru/en/solidarity-with-baric/",
+      "summaries": [
+        "Published an account of Russian-speaking volunteers and community spaces supporting Barič, with verified information on donations, blood donation and coordinated rebuilding."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/solidarnost-sa-baricem/index.mdx",
+      "title": "Солидарност са Баричем: како рускојезична заједница у Србији помаже угроженима",
+      "live_url": "https://rslive.ru/sr/solidarnost-sa-baricem/",
+      "summaries": [
+        "Објавили смо текст о учешћу рускојезичних волонтера и културних простора у помоћи Баричу, са провереним информацијама о донацијама, давању крви и обнови."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/about/index.mdx",
+      "title": "О проекте RSLive",
+      "live_url": "https://rslive.ru/about/",
+      "summaries": [
+        "Расширили историю RSLive: восстановили даты первых онлайн-форм, создания энциклопедии, развития справочников, карт, языковых версий и офлайн-доступа с 2023 по 2026 год."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/about/index.mdx",
+      "title": "About RSLive",
+      "live_url": "https://rslive.ru/en/about/",
+      "summaries": [
+        "Expanded the history of RSLive, tracing its early online forms, the creation of the encyclopedia, and the development of directories, maps, language editions and offline access from 2023 to 2026."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/about/index.mdx",
+      "title": "О RSLive",
+      "live_url": "https://rslive.ru/sr/about/",
+      "summaries": [
+        "Допунили смо историју RSLive датумима настанка првих онлајн образаца и енциклопедије, као и развоја именика, мапа, језичких издања и приступа без интернета од 2023. до 2026. године."
+      ]
+    }
+  ]
+}

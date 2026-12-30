@@ -337,6 +337,63 @@ async function checkRentalBlacklistPoi() {
   if (document.properties?.sourceId) {
     fail(`Черный список аренды: root properties.sourceId не должен содержать provider sourceId в first-party runtime copy; найден ${document.properties.sourceId}`);
   }
+  for (const feature of document.features) {
+    const p = feature.properties || {};
+    const name = p.name || '(без названия)';
+    const status = p.reviewStatus;
+    const isDate = (date) => typeof date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(date) && !Number.isNaN(Date.parse(date)) && new Date(date).toISOString().slice(0, 10) === date;
+    for (const key of ['reviewDate', 'reviewArchiveDate']) {
+      if (p[key] !== undefined && !isDate(p[key])) fail(`Черный список аренды: ${name}: некорректная ${key}`);
+    }
+    if (p.reviewDate && p.reviewArchiveDate && p.reviewDate > p.reviewArchiveDate) fail(`Черный список аренды: ${name}: дата отзыва позднее архивной даты`);
+    for (const key of ['reviewAuthorContactUrl', 'reviewOwnerContactUrl']) {
+      if (p[key] === undefined) continue;
+      let url;
+      try { if (typeof p[key] === 'string') url = new URL(p[key]); } catch {}
+      if (!url || url.protocol !== 'https:' || url.username || url.password) fail(`Черный список аренды: ${name}: некорректный контакт ${key}`);
+    }
+    if (p.reviewOwnerContactViaEditor !== undefined && (typeof p.reviewOwnerContactViaEditor !== 'boolean' || !p.reviewOwnerContactUrl)) {
+      fail(`Черный список аренды: ${name}: некорректный признак связи через редакцию`);
+    }
+    const responseFields = ['reviewResponse', 'reviewResponseEn', 'reviewResponseSr', 'reviewResponseDate'];
+    const scopeFields = ['reviewScope', 'reviewScopeEn', 'reviewScopeSr'];
+    if (status === undefined) {
+      if ([...responseFields, ...scopeFields, 'reviewDisputePoints'].some((key) => p[key] !== undefined)) fail(`Черный список аренды: ${name}: ответ без статуса`);
+      continue;
+    }
+    const colors = { disputed: '#e0aa24', resolved: '#37945b' };
+    if (!Object.hasOwn(colors, status)) {
+      fail(`Черный список аренды: ${name}: неизвестный статус ${status}`);
+      continue;
+    }
+    if (p.markerColor !== colors[status]) fail(`Черный список аренды: ${name}: цвет не соответствует статусу`);
+    for (const key of responseFields) {
+      if (typeof p[key] !== 'string' || !p[key].trim()) fail(`Черный список аренды: ${name}: отсутствует ${key}`);
+    }
+    if (scopeFields.some((key) => p[key] !== undefined)) {
+      for (const key of scopeFields) {
+        if (typeof p[key] !== 'string' || !p[key].trim()) fail(`Черный список аренды: ${name}: отсутствует ${key}`);
+      }
+    }
+    if (p.reviewDisputePoints !== undefined) {
+      const points = p.reviewDisputePoints;
+      if (!Array.isArray(points) || points.length === 0) {
+        fail(`Черный список аренды: ${name}: reviewDisputePoints должен быть непустым массивом`);
+      } else {
+        for (const [index, point] of points.entries()) {
+          for (const key of ['claim', 'response', 'claimEn', 'responseEn', 'claimSr', 'responseSr']) {
+            if (typeof point?.[key] !== 'string' || !point[key].trim()) {
+              fail(`Черный список аренды: ${name}: reviewDisputePoints[${index}].${key} отсутствует`);
+            }
+          }
+        }
+      }
+    }
+    const date = p.reviewResponseDate;
+    if (!isDate(date) || (p.reviewDate && date < p.reviewDate)) {
+      fail(`Черный список аренды: ${name}: некорректная дата ответа`);
+    }
+  }
   return { features: document.features.length };
 }
 

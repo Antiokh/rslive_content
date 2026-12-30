@@ -6,22 +6,22 @@
   "upstreamUrl": "https://www.google.com/maps/d/viewer?mid=1qkPRUNRiCqA-uFugbcuVy9INXgw",
   "acquisition": "supabase-http-kml",
   "exportUrl": "https://www.google.com/maps/d/kml?mid=1qkPRUNRiCqA-uFugbcuVy9INXgw&forcekml=1",
-  "snapshotAt": "2026-11-08T05:45:05.279Z",
+  "snapshotAt": "2026-12-06T05:45:07.390Z",
   "contentType": "text/xml; charset=utf-8",
-  "bytes": 56121,
-  "sha256": "c6130017acfe4bc0892ed575e0b9baf1a088acc291e313bc92854b0d1b9b45e8",
-  "semanticHash": "4d2da04594692477cf902b50fe2c2e26c99dbd72949e76172d148fc31e65c3f0",
-  "generation": 2,
-  "sourceJobId": "a5d8fcd1-051c-4a4b-88f3-1d2854e0691f",
+  "bytes": 56740,
+  "sha256": "2f59a8d12a4e88a4a4bc785c1d1e51262ffc856dac6e53313e6bfb40090df73e",
+  "semanticHash": "86d0be7a7ebd9823c10177b56acd1284a5ad8cbe5942b8e3f1b343fe9f6b6004",
+  "generation": 3,
+  "sourceJobId": "693d6414-5a50-4070-9f16-188eed69c3f9",
   "counts": {
-    "placemarks": 208,
+    "placemarks": 210,
     "folders": 3,
-    "points": 208,
+    "points": 210,
     "lineStrings": 0,
     "polygons": 0,
     "multiGeometries": 0,
-    "geometries": 208
+    "geometries": 210
   },
-  "geojsonFeatures": 208,
+  "geojsonFeatures": 210,
   "dataFile": "1qkPRUNRiCqA-uFugbcuVy9INXgw.kml"
 }

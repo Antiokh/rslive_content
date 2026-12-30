@@ -152,6 +152,71 @@ def _mask_span(chars: list[str], start: int, end: int) -> None:
             chars[index] = " "
 
 
+# A contact or a network address is not a lexical borrowing. Keep punctuation
+# and line/column offsets; do not hide the human-readable Markdown link label.
+_EMAIL_RE = re.compile(
+    r"(?<![\w@])(?:mailto:)?[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@"
+    r"(?:[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?\.)+"
+    r"[A-Za-z]{2,63}(?![A-Za-z0-9-])",
+    re.I,
+)
+_WEB_ADDRESS_RE = re.compile(
+    r"""(?<![\w@])(?:https?://|www\.)[^\s<>\[\]{}"'«»]+"""
+    r"|(?<![\w@])(?:[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?\.)+"
+    r"(?:[a-z]{2}|com|org|net|gov|edu|info|biz|online|site|app|dev|travel|museum)"
+    r"""(?![\w-]|\.[a-z0-9])(?::[0-9]+)?(?:[/?#][^\s<>\[\]{}"'«»]*)?""",
+    re.I,
+)
+
+
+def _mask_markdown_destinations(chars: list[str], text: str) -> None:
+    """Mask balanced inline link destinations; preserve the preceding label."""
+    for match in re.finditer(r"(?<!\\)\]\(", text):
+        start = match.end()
+        depth = 1
+        cursor = start
+        while cursor < len(text) and text[cursor] != "\n":
+            if text[cursor] == "\\":
+                cursor += 2
+                continue
+            if text[cursor] == "(":
+                depth += 1
+            elif text[cursor] == ")":
+                depth -= 1
+                if depth == 0:
+                    _mask_span(chars, start, cursor)
+                    break
+            cursor += 1
+
+
+def mask_editorial_addresses(text: str) -> str:
+    chars = list(text)
+    _mask_markdown_destinations(chars, text)
+    for regex in (_EMAIL_RE, _WEB_ADDRESS_RE):
+        for match in regex.finditer(text):
+            value = match.group(0).rstrip(".,;:!?")
+            # Keep unmatched closing parentheses and terminal punctuation.
+            # Count once; even a long, malformed URL is processed linearly.
+            excess = max(0, value.count(")") - value.count("("))
+            trailing = len(value) - len(value.rstrip(")"))
+            end = match.start() + len(value) - min(excess, trailing)
+            _mask_span(chars, match.start(), end)
+    return "".join(chars)
+
+
+def _standalone_title_line(chars: list[str], source: str, start: int, end: int) -> int | None:
+    """Identify a line whose only reader-visible text is a static component title."""
+    if "\n" in source[start:end]:
+        return None
+    line_start = source.rfind("\n", 0, start) + 1
+    line_end = source.find("\n", end)
+    if line_end == -1:
+        line_end = len(source)
+    if "".join(chars[line_start:start]).strip() or "".join(chars[end:line_end]).strip():
+        return None
+    return source.count("\n", 0, line_start) + 1
+
+
 def _restore_ranges(
     chars: list[str],
     source: str,
@@ -563,10 +628,11 @@ def _visible_prop_ranges(
     return sorted(set(result))
 
 
-def editorial_mdx_text(text: str) -> tuple[str, int]:
+def editorial_mdx_text(text: str, heading_lines: set[int] | None = None) -> tuple[str, int]:
     """Маскирует MDX/JSX-код, сохраняя видимый статический текст компонентов."""
     chars = list(text)
     visible_prop_chars = 0
+    static_titles: list[tuple[int, int]] = []
     index = 0
 
     while index < len(text):
@@ -584,6 +650,15 @@ def editorial_mdx_text(text: str) -> tuple[str, int]:
             keep = _visible_prop_ranges(text, component, attributes)
             _mask_span(chars, index, end)
             visible_prop_chars += _restore_ranges(chars, text, keep)
+            # Only an already visible, quoted title can be a structural heading.
+            # Delay until the line is fully scanned (e.g. adjacent closing tag).
+            static_titles.extend(
+                (value_start, value_end)
+                for name, value_start, value_end, kind in attributes
+                if name == "title" and kind == "quoted"
+                and value_start is not None and value_end is not None
+                and (value_start, value_end) in keep
+            )
             index = end
             continue
 
@@ -595,6 +670,11 @@ def editorial_mdx_text(text: str) -> tuple[str, int]:
 
         index += 1
 
+    if heading_lines is not None:
+        for start, end in static_titles:
+            line = _standalone_title_line(chars, text, start, end)
+            if line is not None:
+                heading_lines.add(line)
     return "".join(chars), visible_prop_chars
 
 
@@ -606,18 +686,32 @@ def editorial_input(raw: str) -> tuple[str, dict]:
         extract_frontmatter_text(frontmatter, "description") if had_frontmatter else ""
     )
 
-    review_body, visible_prop_chars = editorial_mdx_text(body)
+    body_heading_lines: set[int] = set()
+    review_body, visible_prop_chars = editorial_mdx_text(body, body_heading_lines)
 
     parts: list[str] = []
+    structural_heading_lines: set[int] = set()
     if title:
+        # Keep the actual prose for all eight reviewers. Markdown H1 syntax
+        # would make the pinned Ilyakhov library skip legitimate title findings.
+        structural_heading_lines.update(range(1, title.count("\n") + 2))
         parts.extend([title, ""])
     if description:
         parts.extend([description, ""])
+    body_offset = sum(part.count("\n") + 1 for part in parts)
+    structural_heading_lines.update(body_offset + line for line in body_heading_lines)
     parts.append(review_body.rstrip())
-    text = "\n".join(parts).strip() + "\n"
+    combined = "\n".join(parts)
+    stripped_prefix_lines = combined[:len(combined) - len(combined.lstrip())].count("\n")
+    structural_heading_lines = {
+        line - stripped_prefix_lines for line in structural_heading_lines
+        if line > stripped_prefix_lines
+    }
+    text = mask_editorial_addresses(combined.strip()) + "\n"
 
     return text, {
         "scope": "whole_article",
+        "structural_heading_lines": sorted(structural_heading_lines),
         "frontmatter_excluded": had_frontmatter,
         "mdx_syntax_excluded": review_body != body,
         "visible_prop_chars": visible_prop_chars,
@@ -676,13 +770,25 @@ def read_paths(path: Path) -> list[str]:
     return result
 
 
-def run_report(humanizer, text: str) -> dict:
-    return humanizer.run_review(
+def run_report(humanizer, text: str, scope: dict | None = None) -> dict:
+    report = humanizer.run_review(
         text,
         style_id=STYLE_ID,
         evidence_ids=EVIDENCE_REQUEST,
         register=REGISTER,
     )
+    # The adapter knows the actual AST/MDX structure. Suppress only the
+    # pseudoheading rule on explicitly identified titles, not any other rule,
+    # and not the same finding on actual unmarked body text.
+    structural = set((scope or {}).get("structural_heading_lines", []))
+    report["findings"] = [
+        finding for finding in report.get("findings", [])
+        if not (
+            finding.get("rule_id") == "RU-STYLE-UNMARKED-HEADING"
+            and finding.get("line") in structural
+        )
+    ]
+    return report
 
 
 def delta_findings(head_report: dict, base_report: dict | None) -> list[dict]:
@@ -806,8 +912,9 @@ def locate_inline_line(raw: str, reviewed: str, excerpt: str) -> int | None:
         return None
     if raw.casefold().count(needle.casefold()) != 1:
         return None
-    index = raw.casefold().find(needle.casefold())
-    return raw.count("\n", 0, index) + 1
+    folded_raw = raw.casefold()
+    index = folded_raw.find(needle.casefold())
+    return folded_raw.count("\n", 0, index) + 1
 
 
 def inline_suggestion(path: str, finding: dict, raw: str, reviewed: str) -> dict | None:
@@ -820,16 +927,15 @@ def inline_suggestion(path: str, finding: dict, raw: str, reviewed: str) -> dict
     reason = visible_reason(finding)
     fingerprint = hashlib.sha256(
         (path + "\0" + editor + "\0" + str(finding.get("rule_id", "")) +
-         "\0" + normalize_excerpt(finding.get("excerpt", ""))).encode("utf-8")
+         "\0" + re.sub(r"\s+", " ", str(finding.get("excerpt", "")).strip()).casefold()).encode("utf-8")
     ).hexdigest()[:20]
     return {
         "path": path,
         "line": line,
         "id": fingerprint,
         "body": (
-            f"**{title}**\\n\\n> {excerpt}\\n\\n{reason}\\n\\n"
-            f"<!-- humanizer-inline:{fingerprint} -->"
-        ).replace("\\n", "\n"),
+            f"**{title}**\n\n> {excerpt}\n\n{reason}"
+        ),
     }
 
 
@@ -862,7 +968,7 @@ def build_comment(
         checked.append(rel)
         head_text, head_scope = editorial_input(head_raw)
         scopes[rel] = head_scope
-        head_report = run_report(humanizer, head_text)
+        head_report = run_report(humanizer, head_text, head_scope)
         libraries_seen.update(head_report.get("metrics", {}).keys())
 
         base_path = base_root / rel
@@ -870,7 +976,7 @@ def build_comment(
         if base_path.is_file():
             base_raw = base_path.read_text(encoding="utf-8")
             base_text, _base_scope = editorial_input(base_raw)
-            base_report = run_report(humanizer, base_text)
+            base_report = run_report(humanizer, base_text, _base_scope)
 
         new_findings = delta_findings(head_report, base_report)
         board = humanizer.build_board(
@@ -1211,11 +1317,11 @@ ogSticker: "Командой осуществляется проведение �
 """
         )[0],
     )
-    title_report = run_report(humanizer, title_text)
-    description_report = run_report(humanizer, description_text)
-    metadata_report = run_report(humanizer, metadata_text)
-    technical_props_report = run_report(humanizer, technical_props_text)
-    visible_props_report = run_report(humanizer, visible_props_text)
+    title_report = run_report(humanizer, title_text, title_scope)
+    description_report = run_report(humanizer, description_text, description_scope)
+    metadata_report = run_report(humanizer, metadata_text, metadata_scope)
+    technical_props_report = run_report(humanizer, technical_props_text, technical_props_scope)
+    visible_props_report = run_report(humanizer, visible_props_text, visible_props_scope)
 
     assert title_report.get("mode") == "editorial_board"
     assert title_report.get("style", {}).get("id") == STYLE_ID
@@ -1243,6 +1349,62 @@ ogSticker: "Командой осуществляется проведение �
         item.get("rule_id") == "ILY-M01" for item in visible_props_delta
     ), visible_props_delta
 
+    # Regression from #684: Starlight frontmatter and an Aside title
+    # are already structured; the same words in ordinary prose still count.
+    structural_case = """---
+title: Волонтёрство на EXPO 2027 в Белграде
+description: Описание программы и условия участия.
+---
+
+## Направления работы
+
+Волонтёрство на EXPO 2027 в Белграде
+Здесь находится достаточно длинная фраза для проверки заголовка.
+
+<Aside type="caution" title="Выбор процедуры">
+  Здесь можно найти порядок обращения в государственные органы.
+</Aside>
+
+- Электронная почта: playmakers+test@expobelgrade2027.org.
+- Сведения доступны на kosibreti.rs и example.org/volontiranju.
+- [Видимый текст workshop](/guide/hidden(term)/).
+- [Контакт](mailto:playmakers@expobelgrade2027.org).
+- [Описание программы](https://example.org/volontiranju).
+- Запись на приём: https://example.org/appointments.
+"""
+    structural_text, structural_scope = editorial_input(structural_case)
+    structural_report = run_report(humanizer, structural_text, structural_scope)
+    false_heading_candidates = [
+        f for f in structural_report["findings"]
+        if f["rule_id"] == "RU-STYLE-UNMARKED-HEADING"
+    ]
+    assert [f["excerpt"] for f in false_heading_candidates] == [
+        "Волонтёрство на EXPO 2027 в Белграде"
+    ], false_heading_candidates
+    assert false_heading_candidates[0]["line"] not in structural_scope["structural_heading_lines"]
+    latin_candidates = [
+        f["excerpt"] for f in structural_report["findings"]
+        if f["rule_id"] == "RU-LEX-LATIN-IN-RUSSIAN"
+    ]
+    assert latin_candidates == ["workshop"], latin_candidates
+    assert "Видимый текст workshop" in structural_text
+    assert "playmakers" not in structural_text
+    assert "kosibreti" not in structural_text
+    assert "hidden(term)" not in structural_text
+    masked = mask_editorial_addresses(
+        "Почта: name+alias@example.org.\nСайт: (https://example.org/a(b)), далее."
+    )
+    assert masked == (
+        "Почта: " + " " * len("name+alias@example.org")
+        + ".\nСайт: (" + " " * len("https://example.org/a(b)") + "), далее."
+    ), repr(masked)
+    # If a title shares a line with actual prose it is not an isolated rubric.
+    shared_text, shared_scope = editorial_input(
+        '<Aside title="Выбор процедуры">Текст в той же строке.</Aside>'
+    )
+    assert not shared_scope["structural_heading_lines"], shared_scope
+    assert "Текст в той же строке." in shared_text
+
     sample = {
         "path": "src/content/docs/test/index.mdx",
         "finding": {
@@ -1266,6 +1428,21 @@ ogSticker: "Командой осуществляется проведение �
     assert "### 3. 🪶 Корней Чуковский" in rendered
     assert locate_inline_line("Служебный текст.\nФраза для проверки 123.\n", "Фраза для проверки 123.", "Фраза для проверки 123.") == 2
     assert locate_inline_line("Фраза для проверки 123.\nФраза для проверки 123.", "Фраза для проверки 123.", "Фраза для проверки 123.") is None
+    assert locate_inline_line("ß" * 40 + "\nФраза для проверки 123.\nТретья строка.", "Фраза для проверки 123.", "Фраза для проверки 123.") == 2
+    common = "Начало длинного замечания " * 10
+    notes = []
+    for suffix in ("первое", "второе"):
+        snippet = common + suffix
+        notes.append(inline_suggestion(
+            "src/content/docs/example.mdx",
+            {**sample["finding"], "excerpt": snippet},
+            snippet, snippet,
+        ))
+    assert notes[0]["id"] != notes[1]["id"]
+    literal = r"Текст с литералом \n в примере."
+    note = inline_suggestion("src/content/docs/example.mdx",
+        {**sample["finding"], "excerpt": literal}, literal, literal)
+    assert literal in note["body"]
     assert "Тяжёлая конструкция" in rendered
     assert "SINGLE_REVIEW" not in rendered
     assert "→ REVIEW" not in rendered
@@ -1282,6 +1459,10 @@ ogSticker: "Командой осуществляется проведение �
         "detected_rule": "ILY-M01",
         "title_test_rule": "ILY-M01",
         "description_test_rule": "ILY-M01",
+        "structured_heading_false_positive": False,
+        "address_false_positive": False,
+        "unmarked_body_heading_preserved": True,
+        "visible_link_text_preserved": True,
         "metadata_false_positive": False,
         "mdx_syntax_excluded": visible_props_scope["mdx_syntax_excluded"],
         "technical_props_false_positive": False,

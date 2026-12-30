@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-04",
+  "hours": 24,
+  "generated_at": "2026-12-04T22:09:00+01:00",
+  "commit_count": 6,
+  "article_count": 8,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/lifestyle/history/index.mdx",
+      "title": "История Сербии",
+      "live_url": "https://rslive.ru/lifestyle/history/",
+      "summaries": [
+        "Добавили краткий обзор основных этапов истории Сербии от древности до современной республики, перенесли и дополнили хронологию, пояснили различие между историческими событиями и национальной памятью и добавили ссылки на подробные материалы и историческую карту."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/fun/indoor-pools/index.mdx",
+      "title": "Спортивные и крытые бассейны Белграда",
+      "live_url": "https://rslive.ru/lifestyle/fun/indoor-pools/",
+      "summaries": [
+        "Добавили каталог спортивных и крытых бассейнов Белграда с расписаниями, характеристиками чаш, билетами, абонементами, FitPass и условиями городских и муниципальных льгот; отделили сезонные объекты и занятия без свободного входа."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/med/doctors/index.mdx",
+      "title": "Русскоязычные врачи",
+      "live_url": "https://rslive.ru/med/doctors/",
+      "summaries": [
+        "Добавили рекомендации по поиску врача, записи на русскоязычный приём и проверке действующей лицензии через официальный список Врачебной палаты Сербии."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/adaptation/russians/russian-house/index.mdx",
+      "title": "Русский дом в Белграде",
+      "live_url": "https://rslive.ru/adaptation/russians/russian-house/",
+      "summaries": [
+        "Добавили подтверждённые библиотекой условия записи: загранпаспорт без ВНЖ и регистрации пребывания, годовой взнос, возвратный залог, сроки выдачи, дистанционное продление и семейное посещение."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/culture/books/index.mdx",
+      "title": "Книги, библиотеки и книжная жизнь в Сербии",
+      "live_url": "https://rslive.ru/lifestyle/culture/books/",
+      "summaries": [
+        "Добавили официальные правила библиотеки Русского дома: документы, стоимость абонемента, условия возврата залога, штрафы, ограничения выдачи и возможность разового посещения читального зала без годового взноса."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/lifestyle/history/nicholas-ii/index.mdx",
+      "title": "Памятник Николаю II",
+      "live_url": "https://rslive.ru/lifestyle/history/nicholas-ii/",
+      "summaries": [
+        "Добавили отдельную статью о памятнике Николаю II в Белграде: дипломатическая переписка 1914 года, помощь России, эвакуация сербской армии, вклад союзников и проверка версии об ультиматуме с источниками на шести языках."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/nicholas-ii-monument/index.mdx",
+      "title": "Monument to Nicholas II",
+      "live_url": "https://rslive.ru/en/nicholas-ii-monument/",
+      "summaries": [
+        "Added a full English article on the Nicholas II monument in Belgrade, Russian assistance to Serbia during the First World War, the evacuation of the Serbian army and the disputed ultimatum account, with 19 references."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/spomenik-nikolaju-ii/index.mdx",
+      "title": "Споменик цару Николају II",
+      "live_url": "https://rslive.ru/sr/spomenik-nikolaju-ii/",
+      "summaries": [
+        "Додали смо чланак на српском о споменику цару Николају II у Београду, руској помоћи Србији у Првом светском рату, евакуацији српске војске и спорној причи о ултиматуму савезницима, са 19 референци."
+      ]
+    }
+  ]
+}

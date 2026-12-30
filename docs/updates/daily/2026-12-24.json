@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-24",
+  "hours": 24,
+  "generated_at": "2026-12-24T11:45:00.000Z",
+  "commit_count": 1,
+  "article_count": 5,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/arrival/boravak/index.mdx",
+      "title": "РВП и ВНЖ в Сербии",
+      "live_url": "https://rslive.ru/arrival/boravak/",
+      "summaries": [
+        "Разъяснили, почему нужно собирать документы по актуальному основанию на официальном портале, а не объединять старые списки и чужие дозапросы."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/stalni/index.mdx",
+      "title": "Постоянное проживание",
+      "live_url": "https://rslive.ru/integration/stalni/",
+      "summaries": [
+        "Отделили обязательные документы для ПМЖ от индивидуальных дозапросов МВД и справок, сведения из которых ведомство получает самостоятельно."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/jedinstvena-dozvola/index.mdx",
+      "title": "Единое разрешение на проживание и работу",
+      "live_url": "https://rslive.ru/arrival/jedinstvena-dozvola/",
+      "summaries": [
+        "Уточнили, что электронный пакет определяется конкретным рабочим подоснованием, а дополнительные документы подаются по запросу."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/map/upravazastrance/index.mdx",
+      "title": "Адреса отделений по делам иностранцев",
+      "live_url": "https://rslive.ru/map/upravazastrance/",
+      "summaries": [
+        "Добавили рекомендацию сотрудников МВД не приносить лишние документы и объяснили порядок межведомственного получения сведений."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/law_changes_2024/index.mdx",
+      "title": "Изменения миграционного законодательства в 2023–2024 годах",
+      "live_url": "https://rslive.ru/integration/law_changes_2024/",
+      "summaries": [
+        "Объяснили, почему дореформенные перечни документов нельзя автоматически применять к процедурам после 1 февраля 2024 года."
+      ]
+    }
+  ]
+}

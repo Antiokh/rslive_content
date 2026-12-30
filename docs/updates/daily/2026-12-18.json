@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-18",
+  "hours": 24,
+  "generated_at": "2026-12-18T10:30:57.593Z",
+  "commit_count": 1,
+  "article_count": 3,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/map/russian-businesses/index.mdx",
+      "title": "Карта русскоязычных бизнесов в Сербии",
+      "live_url": "https://rslive.ru/map/russian-businesses/",
+      "summaries": [
+        "Вместо отдельной карты «Ковчег Бизнес» оставили общую карту русскоязычных бизнесов. Фильтр «Только с ALTA» показывает точки с подтверждённой связью с банком."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/russian-businesses-serbia/index.mdx",
+      "title": "Map of Russian-speaking businesses in Serbia",
+      "live_url": "https://rslive.ru/en/russian-businesses-serbia/",
+      "summaries": [
+        "The separate Ark Business page now leads to the main business map. Select “With ALTA only” to see businesses with a documented connection to the bank."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/ruskojezicni-biznisi-u-srbiji/index.mdx",
+      "title": "Мапа рускојезичних бизниса у Србији",
+      "live_url": "https://rslive.ru/sr/ruskojezicni-biznisi-u-srbiji/",
+      "summaries": [
+        "Уместо засебне мапе пројекта „Ковчег Бизнес“ сада се отвара заједничка мапа. Изаберите „Само са ALTA“ за приказ бизниса са потврђеном везом са банком."
+      ]
+    }
+  ]
+}

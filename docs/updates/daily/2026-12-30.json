@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-30",
+  "hours": 24,
+  "generated_at": "2026-12-30T17:44:27.584430+00:00",
+  "commit_count": 4,
+  "article_count": 22,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/lifestyle/familiar-foods/index.mdx",
+      "title": "Привычные продукты в Сербии: чем заменить и где купить",
+      "live_url": "https://rslive.ru/lifestyle/familiar-foods/",
+      "summaries": [
+        "Добавили поставщиков красной и чёрной икры, цены, доставку, каталоги восьми Mix Markt и различия натуральной икры и имитации."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/familiar-foods-and-alternatives/index.mdx",
+      "title": "Foods familiar to Russians: alternatives and where to buy them in Serbia",
+      "live_url": "https://rslive.ru/en/familiar-foods-and-alternatives/",
+      "summaries": [
+        "Added suppliers of red roe and black caviar, prices, delivery options, catalogues for eight Mix Markt stores and the difference between genuine caviar and imitations. Explained how to distinguish sweetened condensed milk from evaporated milk."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/ruske-namirnice-i-zamene/index.mdx",
+      "title": "Намирнице на које су Руси навикли: замене и места куповине у Србији",
+      "live_url": "https://rslive.ru/sr/ruske-namirnice-i-zamene/",
+      "summaries": [
+        "Додали смо понуду црвене икре и црног кавијара, цене, доставу, каталоге осам продавница Mix Markt и објашњење разлике између правог кавијара и имитације. Објаснили смо разлику између заслађеног и незаслађеног кондензованог млека."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/visa/other-countries/index.mdx",
+      "title": "Визы других стран из Сербии",
+      "live_url": "https://rslive.ru/move/visa/other-countries/",
+      "summaries": [
+        "Добавили порядок подачи на японскую визу для резидентов Сербии и Черногории и четыре списка документов; статистику 23 шенгенских консульств за 2025 год, правила мультивиз и актуальные условия Черногории и ETIAS."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/visarun/index.mdx",
+      "title": "Визаран",
+      "live_url": "https://rslive.ru/arrival/visarun/",
+      "summaries": [
+        "Уточнили визовый режим Черногории с 1 ноября и перечень действующих виз и ВНЖ третьих стран, с которыми возможен въезд."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/pets/index.mdx",
+      "title": "Переезд и поездки с домашними животными",
+      "live_url": "https://rslive.ru/move/pets/",
+      "summaries": [
+        "Уточнили требования к некоммерческому ввозу собак, кошек и хорьков из России, июльское разъяснение ветеринарного ведомства и различия сроков титрования и транзита в Сербии и ЕС."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/prijavastranca/index.mdx",
+      "title": "Регистрация иностранца через eUprava",
+      "live_url": "https://rslive.ru/integration/prijavastranca/",
+      "summaries": [
+        "Уточнили условия регистрации гостей иностранным резидентом, различия адресов РВП и ПМЖ, право уполномочить другое лицо и порядок регистрации в полиции при недоступности услуги."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/beli-karton/index.mdx",
+      "title": "Белый картон: регистрация иностранца в Сербии",
+      "live_url": "https://rslive.ru/arrival/beli-karton/",
+      "summaries": [
+        "Уточнили условия регистрации иностранного гостя частным хозяином, право передать подачу уполномоченному лицу и регистрацию в полиции при недоступности eUprava."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/foreigner-residence-registration/index.mdx",
+      "title": "How to register a foreigner's stay through eUprava",
+      "live_url": "https://rslive.ru/en/foreigner-residence-registration/",
+      "summaries": [
+        "Clarified registration by foreign resident hosts, eligible addresses, authorised filing and the police registration route during service interruptions."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/beli-karton/index.mdx",
+      "title": "Beli karton: registering a foreigner's stay in Serbia",
+      "live_url": "https://rslive.ru/en/beli-karton/",
+      "summaries": [
+        "Clarified stay registration by foreign resident hosts and the 24-hour police registration fallback if the online service is unavailable."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/prijava-boravista-stranca/index.mdx",
+      "title": "Како пријавити боравиште странца преко еУправе",
+      "live_url": "https://rslive.ru/sr/prijava-boravista-stranca/",
+      "summaries": [
+        "Појаснили смо пријаву госта код страног домаћина, услове за адресу, подношење преко овлашћеног лица и пријаву у полицији ако услуга еУправе није доступна."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/beli-karton/index.mdx",
+      "title": "Бели картон: пријава боравишта странца у Србији",
+      "live_url": "https://rslive.ru/sr/beli-karton/",
+      "summaries": [
+        "Појаснили смо пријаву боравишта код страног домаћина и подношење пријаве у полицији у року од 24 часа ако електронска услуга није доступна."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/move/finance/index.mdx",
+      "title": "Финансовые вопросы",
+      "live_url": "https://rslive.ru/move/finance/",
+      "summaries": [
+        "Уточнили доступность KoronaPay и Unistream, условия PostCash и переводов на карту и счёт, ограничения Банка России и проверку комиссий."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/sanctions/index.mdx",
+      "title": "Санкции против России и ограничения для россиян в Сербии",
+      "live_url": "https://rslive.ru/gov/sanctions/",
+      "summaries": [
+        "Добавили санкции ЕС от 23 июля в отношении оператора системы «Золотая Корона», отсутствие Сербии в списке направлений и сообщение европейского оператора. Уточнили 22-й пакет ЕС, ограничения API Bank и срок лицензии NIS."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/russians-in-serbia/sanctions/index.mdx",
+      "title": "Sanctions against Russia and restrictions affecting Russian citizens in Serbia",
+      "live_url": "https://rslive.ru/en/russians-in-serbia/sanctions/",
+      "summaries": [
+        "Added the EU listing of the Zolotaya Korona system operator on 23 July 2026, Serbia’s absence from the public destination list and the European operator’s notice. Updated the 22nd EU package, API Bank restrictions and NIS licence expiry."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/rusi-u-srbiji/sankcije/index.mdx",
+      "title": "Санкције против Русије и ограничења за руске држављане у Србији",
+      "live_url": "https://rslive.ru/sr/rusi-u-srbiji/sankcije/",
+      "summaries": [
+        "Додали смо санкције ЕУ од 23. јула према оператеру система „Золотая Корона”, одсуство Србије са списка одредишта и обавештење европског оператера. Ажурирали смо 22. пакет ЕУ, ограничења за API Bank и рок лиценце НИС-а."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/integration/euprava/index.mdx",
+      "title": "Портал eUprava (сербские Госуслуги)",
+      "live_url": "https://rslive.ru/integration/euprava/",
+      "summaries": [
+        "Добавили оплату административных сборов через ePlati, Apple Pay и Google Pay, электронную проверку платежей и запланированное автозаполнение с 1 января 2027 года."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/taxes/index.mdx",
+      "title": "Налоги и пошлины",
+      "live_url": "https://rslive.ru/gov/taxes/",
+      "summaries": [
+        "Добавили ePlati в перечень государственных платёжных сервисов с разделением назначения ePlati, ePorezi и LPA."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/boravak/volontiranje/expo-playmakers/index.mdx",
+      "title": "Волонтёрство на EXPO 2027 в Белграде",
+      "live_url": "https://rslive.ru/arrival/boravak/volontiranje/expo-playmakers/",
+      "summaries": [
+        "Добавили условия участия иностранцев в EXPO 2027, порядок регистрации, календарь отбора, льготы, договор и миграционные требования."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/arrival/boravak/volontiranje/index.mdx",
+      "title": "РВП по волонтёрству",
+      "live_url": "https://rslive.ru/arrival/boravak/volontiranje/",
+      "summaries": [
+        "Добавили отдельный путь к участию в Expo Playmakers и разграничили краткосрочное участие и долгосрочную волонтёрскую программу."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/law/corruption-reporting/index.mdx",
+      "title": "Как сообщить о коррупции и злоупотреблениях в Сербии",
+      "live_url": "https://rslive.ru/gov/law/corruption-reporting/",
+      "summaries": [
+        "Добавили порядок обращения в прокуратуру и Агентство по предотвращению коррупции, защиту информаторов и историю закрытого портала Ko si bre ti на основе шести ответов государственных органов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/gov/ombudsman/index.mdx",
+      "title": "Защитник граждан: жалоба на государственный орган",
+      "live_url": "https://rslive.ru/gov/ombudsman/",
+      "summaries": [
+        "Добавили навигацию по процедурам сообщения о коррупции, злоупотреблениях и защиты информаторов."
+      ]
+    }
+  ]
+}

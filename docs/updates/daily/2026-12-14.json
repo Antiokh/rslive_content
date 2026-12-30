@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-14",
+  "hours": 24,
+  "generated_at": "2026-12-14T16:21:00+01:00",
+  "commit_count": 1,
+  "article_count": 3,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/map/russian-businesses/index.mdx",
+      "title": "Карта русскоязычных бизнесов в Сербии",
+      "live_url": "https://rslive.ru/map/russian-businesses/",
+      "summaries": [
+        "Закрыли отдельную страницу старой внешней карты «Маленькая РФ»: вместо неё доступна общая редакционная карта кафе, магазинов, услуг и других русскоязычных бизнесов."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/en/russian-businesses-serbia/index.mdx",
+      "title": "Map of Russian-speaking businesses in Serbia",
+      "live_url": "https://rslive.ru/en/russian-businesses-serbia/",
+      "summaries": [
+        "Retired the old external Little Russia map page in favour of the RSLive editorial map of Russian-speaking cafés, shops, services and other businesses."
+      ]
+    },
+    {
+      "repo_path": "src/content/docs/sr/ruskojezicni-biznisi-u-srbiji/index.mdx",
+      "title": "Мапа рускојезичних бизниса у Србији",
+      "live_url": "https://rslive.ru/sr/ruskojezicni-biznisi-u-srbiji/",
+      "summaries": [
+        "Уместо странице старе спољне мапе „Мала РФ“ доступна је редакцијска мапа RSLive-а са рускојезичним кафићима, продавницама, услугама и другим предузећима."
+      ]
+    }
+  ]
+}
