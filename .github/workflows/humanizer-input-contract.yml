@@ -5,6 +5,8 @@ on:
     paths:
       - '.github/scripts/humanizer_pr_review.py'
       - '.github/workflows/humanizer-russian-review.yml'
+      - '.github/workflows/humanizer-base-refresh.yml'
+      - '.github/scripts/test_humanizer_pr_publish.cjs'
       - '.github/workflows/humanizer-input-contract.yml'
       - 'docs/HUMANIZER_REVIEW.md'
 
@@ -48,6 +50,10 @@ jobs:
           assert data['frontmatter_excluded'] is True
           assert data['title_test_rule'] == 'ILY-M01'
           assert data['description_test_rule'] == 'ILY-M01'
+          assert data['structured_heading_false_positive'] is False
+          assert data['address_false_positive'] is False
+          assert data['unmarked_body_heading_preserved'] is True
+          assert data['visible_link_text_preserved'] is True
           assert data['metadata_false_positive'] is False
           assert data['mdx_syntax_excluded'] is True
           assert data['technical_props_false_positive'] is False
@@ -63,6 +69,8 @@ jobs:
           assert data['public_machine_status_exposed'] is False
           print('Оценка всей статьи: OK')
           PY
+      - name: Регрессия публикации inline-замечаний
+        run: node .github/scripts/test_humanizer_pr_publish.cjs
 
       - name: Проверка SAR через действующий адаптер MDX
         run: |
@@ -80,7 +88,8 @@ jobs:
 
           Честная оговорка. Проверили 12 сценариев.
           """
-          report = module.run_report(humanizer, module.editorial_input(raw)[0])
+          text, scope = module.editorial_input(raw)
+          report = module.run_report(humanizer, text, scope)
           sar = [row for row in report["findings"] if row["rule_id"].startswith("SAR-")]
           assert [row["rule_id"] for row in sar] == ["SAR-R05"], sar
           row = sar[0]
