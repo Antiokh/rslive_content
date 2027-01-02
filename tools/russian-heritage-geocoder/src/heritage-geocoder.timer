@@ -1,0 +1,10 @@
+[Unit]
+Description=Run RSLive heritage geocoder periodically
+
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=5min
+Unit=heritage-geocoder.service
+
+[Install]
+WantedBy=timers.target
