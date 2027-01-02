@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-02",
+  "hours": 24,
+  "generated_at": "2027-01-02T00:18:27+00:00",
+  "commit_count": 1,
+  "article_count": 1,
+  "articles": [
+    {
+      "repo_path": "src/content/docs/adaptation/srpski/index.mdx",
+      "title": "Изучение сербского языка",
+      "live_url": "https://rslive.ru/adaptation/srpski/",
+      "summaries": [
+        "Добавили Polako — тренажёр сербской грамматики с озвученными упражнениями, объяснениями и видеоуроками."
+      ]
+    }
+  ]
+}
